@@ -480,6 +480,86 @@ function footInStride(p, stride, liftH) {
   return [stride * (-1 + 2 * e), Math.sin(Math.PI * k) * liftH];
 }
 
+
+// ---------- Hiding places (body positions from the narration) ----------
+// Things a character hides behind, drawn in front of them (character box: 400 x 900, floor at 858)
+function Cover({ kind }) {
+  const s = { stroke: INK, strokeWidth: 6, strokeLinejoin: "round" };
+  switch (kind) {
+    case "sofa": return (
+      <g {...s}>
+        <rect x="-90" y="560" width="580" height="300" rx="50" fill="#5E7FB8" />
+        <rect x="-70" y="540" width="540" height="70" rx="35" fill="#6F90C9" />
+        <line x1="110" y1="610" x2="110" y2="850" stroke="#4C6A9E" />
+        <line x1="290" y1="610" x2="290" y2="850" stroke="#4C6A9E" />
+      </g>
+    );
+    case "desk": return (
+      <g {...s}>
+        <rect x="-90" y="580" width="580" height="36" rx="8" fill="#A0693F" />
+        <rect x="-70" y="616" width="540" height="244" fill="#8A5A3C" />
+        <line x1="-70" y1="700" x2="470" y2="700" stroke="#6B4E3A" />
+      </g>
+    );
+    case "car": return (
+      <g {...s}>
+        <path d="M-120 860 L-120 640 Q-110 590 -40 590 L460 590 Q520 600 520 660 L520 860 Z" fill="#3A3D45" />
+        <circle cx="20" cy="840" r="56" fill={INK} /><circle cx="380" cy="840" r="56" fill={INK} />
+        <circle cx="20" cy="840" r="22" fill="#9AA5AA" /><circle cx="380" cy="840" r="22" fill="#9AA5AA" />
+        <line x1="200" y1="600" x2="200" y2="790" stroke="#2B2D33" />
+      </g>
+    );
+    case "bush": return (
+      <g {...s} fill="#4CA14F">
+        <circle cx="20" cy="720" r="140" /><circle cx="200" cy="660" r="150" /><circle cx="380" cy="720" r="140" />
+        <rect x="-110" y="720" width="620" height="140" stroke="none" />
+      </g>
+    );
+    case "door": return (
+      <g {...s}>
+        <rect x="292" y="40" width="220" height="820" fill="#9A6B47" />
+        <rect x="318" y="80" width="168" height="300" rx="6" fill="#8A5A3C" strokeWidth="4" />
+        <rect x="318" y="430" width="168" height="380" rx="6" fill="#8A5A3C" strokeWidth="4" />
+        <circle cx="312" cy="470" r="12" fill="#E8C35A" strokeWidth="4" />
+      </g>
+    );
+    default: return (
+      <g {...s}>
+        <rect x="-40" y="590" width="480" height="270" fill="#B98A5C" />
+        <line x1="-40" y1="680" x2="440" y2="680" />
+        <line x1="-40" y1="770" x2="440" y2="770" />
+      </g>
+    );
+  }
+}
+
+// What a character lies under: the object over them and the dark gap they peek out of
+function Overhead({ kind, front }) {
+  const s = { stroke: INK, strokeWidth: 6, strokeLinejoin: "round" };
+  if (!front) return <rect x="-170" y="700" width="740" height="160" fill="#1A1620" opacity="0.88" />;
+  if (kind === "car") return (
+    <g {...s}>
+      <path d="M-170 700 L-170 560 Q-150 500 -60 500 L470 500 Q560 510 570 580 L570 700 Z" fill="#3A3D45" />
+      <circle cx="-90" cy="800" r="58" fill={INK} /><circle cx="490" cy="800" r="58" fill={INK} />
+    </g>
+  );
+  if (kind === "table" || kind === "desk" || kind === "bench" || kind === "counter") return (
+    <g {...s}>
+      <rect x="-170" y="660" width="740" height="40" rx="8" fill="#A0693F" />
+      <rect x="-150" y="700" width="30" height="160" fill="#8A5A3C" /><rect x="520" y="700" width="30" height="160" fill="#8A5A3C" />
+    </g>
+  );
+  // bed: mattress, blanket hanging over the side, wooden frame and legs
+  return (
+    <g {...s}>
+      <rect x="-170" y="560" width="740" height="110" rx="24" fill="#F2F2F2" />
+      <path d="M-170 590 L570 590 L570 712 Q520 730 470 712 Q420 732 370 712 Q320 730 270 712 Q220 732 170 712 Q120 730 70 712 Q20 732 -30 712 Q-80 730 -130 712 L-170 712 Z" fill="#5B7DB1" />
+      <rect x="-170" y="712" width="740" height="26" fill="#8A5A3C" />
+      <rect x="-160" y="738" width="28" height="122" fill="#6B4E3A" /><rect x="532" y="738" width="28" height="122" fill="#6B4E3A" />
+    </g>
+  );
+}
+
 // Slim body layout (SVG units, 400 x 900, feet at ~850). The face artwork is drawn at its original
 // size (head centre 200,210, radius 150) and scaled down onto the neck.
 const HEAD_SCALE = 0.72;
@@ -505,7 +585,9 @@ function Limb({ points, color, width }) {
  */
 export function Character({ who, frame, talk, emotion, hooded = false, gesture = talk, pose = null, prevPose = null,
   poseK = 1, voice = null, listening = false, seated = false, desk = false, lookOverride = null,
-  walk = 0, walkPhase = 0, since = 9, run = false, hold = null, holdStyle = "look", holdK = 0 }) {
+  walk = 0, walkPhase = 0, since = 9, run = false, hold = null, holdStyle = "look", holdK = 0, position = null }) {
+  // Body position from the narration: under:bed | behind:sofa | crouch | sitfloor | lie
+  const [posKind, posObj] = String(position || "").split(":");
   // A series can tweak a character's look (skin, hair, clothes colours) without changing the design
   const look = lookOverride ? { ...LOOKS[who], ...lookOverride } : LOOKS[who];
   // Story-built characters: body size (a child is shorter, with a bigger head), build and hair style
@@ -525,7 +607,9 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
   // Fear: a small fast tremble on top of the weight shift
   const tremble = emotion === "scared" ? Math.sin(frame * 2.7 + phase) * 2.5 : 0;
   const shift = (seated ? 0 : Math.sin(frame / 90 + phase) * 5) + tremble;
-  const drop = seated ? SIT_DROP : 0;
+  const crouching = posKind === "crouch" || (posKind === "behind" && posObj !== "door");
+  const onFloor = posKind === "sitfloor";
+  const drop = seated ? SIT_DROP : crouching ? 230 : onFloor ? 320 : 0;
 
   // Body language when a new line starts for this character (since = seconds into it):
   // a hop of surprise, a step back in fear, leaning in when angry, slumping when crying or relieved
@@ -635,6 +719,10 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
   const hips = [[180 + shift, hipY], [220 + shift, hipY]];
   const legs = seated
     ? hips.map(([x, y], i) => [[x, y], [x + 120, y + 8], [x + 110 + i * 10, 845]])
+    : crouching
+    ? hips.map(([x, y], i) => { const foot = [x + 6 + i * 14, 845]; return [[x, y], kneeFor(x, y, foot[0], foot[1]), foot]; })
+    : onFloor
+    ? hips.map(([x, y], i) => [[x, y], [x + 70 + i * 10, y - 120], [x + 130 + i * 10, 845]])
     : [0, 1].map(i => {
         // Standing: feet planted. Walking / running: each foot plants, slides back under the body,
         // then lifts and swings forward; the knee follows from where the hip and foot are
@@ -647,6 +735,112 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
         return [hips[i], kneeFor(hips[i][0], hips[i][1], fx, fy), [fx, fy]];
       });
 
+  const headInner = (
+    <>
+        {hairStyle?.back && <path d={hairStyle.back} fill={look.hair} stroke={INK} strokeWidth="7" strokeLinejoin="round" />}
+        {look.bun && <circle cx="196" cy="54" r="52" fill={look.hair} stroke={INK} strokeWidth="7" />}
+        <circle cx="200" cy="210" r="150" fill={skin} stroke={INK} strokeWidth="7.5" />
+        {/* cel shadow on the back of the head */}
+        {emotion === "angry" && <ellipse cx="210" cy="200" rx="120" ry="60" fill="#ff2a1a" opacity={0.2 + 0.06 * Math.sin(frame * 0.3)} />}
+        {/* fear drains the colour from the lower face (lighter on darker skin so it doesn't look grey) */}
+        {emotion === "scared" && <ellipse cx="210" cy="276" rx="124" ry="70" fill="rgb(150,185,255)" opacity={parseInt(skin.slice(1, 3), 16) > 200 ? 0.14 : 0.07} />}
+        {hairFront && <path d={hairFront} fill={look.hair} stroke={INK} strokeWidth="7" strokeLinejoin="round" />}
+        {look.freckles && [[140, 262], [156, 274], [132, 280], [268, 262], [284, 274], [276, 284]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r="4" fill="#B5653F" opacity="0.6" />)}
+        {look.beard && (
+          <path d="M66 232 Q76 392 210 394 Q344 392 352 232 Q336 292 294 318 Q210 340 128 318 Q86 292 66 232 Z" fill={look.hair} stroke={INK} strokeWidth="6" strokeLinejoin="round" />
+        )}
+        <path d="M110 96 Q170 66 236 72" fill="none" stroke="#fff" strokeOpacity="0.18" strokeWidth="10" strokeLinecap="round" />
+        {look.cap && (
+          <g stroke={INK} strokeWidth="7" strokeLinejoin="round">
+            <path d="M56 170 Q62 34 200 32 Q338 34 344 170 Q200 142 56 170 Z" fill={look.cap} />
+            <path d="M290 150 Q394 144 428 176 Q362 188 296 176 Z" fill={look.cap} />
+            <path d="M200 34 L200 150" stroke="rgba(0,0,0,0.3)" strokeWidth="5" />
+            <circle cx="200" cy="34" r="12" fill={look.cap} />
+          </g>
+        )}
+        <g transform={`translate(0 ${browLift})`}><Brows emotion={emotion} lift={0} /></g>
+        <Eyes emotion={emotion} blinking={blinking} frame={frame} phase={phase} who={who} lookDown={holding && holdStyle === "look" ? holdK : 0} />
+        {look.glasses && (
+          <g fill="none" stroke={INK} strokeWidth="8">
+            <circle cx={EYE_L} cy={EYE_Y} r="40" />
+            <circle cx={EYE_R} cy={EYE_Y} r="40" />
+            <path d={`M${EYE_L + 40} ${EYE_Y - 4} Q${(EYE_L + EYE_R) / 2} ${EYE_Y - 14} ${EYE_R - 40} ${EYE_Y - 4}`} />
+            <path d={`M${EYE_L - 40} ${EYE_Y - 6} L62 ${EYE_Y - 14}`} />
+          </g>
+        )}
+        {look.glasses && <ellipse cx={EYE_L - 14} cy={EYE_Y - 16} rx="10" ry="5" fill="#fff" opacity="0.4" transform={`rotate(-30 ${EYE_L - 14} ${EYE_Y - 16})`} />}
+        {look.wrinkles && (
+          <g stroke={INK} strokeWidth="5" strokeLinecap="round" opacity="0.4" fill="none">
+            <path d="M120 230 Q112 240 120 252" />
+            <path d="M318 230 Q326 240 318 252" />
+            <path d="M160 120 Q210 110 260 120" />
+          </g>
+        )}
+        {look.earrings && <circle cx="66" cy="262" r="13" fill="#F2C14E" stroke={INK} strokeWidth="5" />}
+        {look.mustache && (
+          <path d={`M${MX - 44} ${MY - 18} Q${MX - 20} ${MY - 38} ${MX} ${MY - 22} Q${MX + 20} ${MY - 38} ${MX + 44} ${MY - 18} Q${MX + 32} ${MY - 2} ${MX} ${MY - 10} Q${MX - 32} ${MY - 2} ${MX - 44} ${MY - 18} Z`}
+            fill={look.hair} stroke={INK} strokeWidth="4" />
+        )}
+        {(emotion === "happy" || emotion === "relieved") && (
+          <g fill="#ff6f7d" opacity="0.4">
+            <ellipse cx="136" cy="268" rx="24" ry="13" />
+            <ellipse cx="292" cy="268" rx="24" ry="13" />
+          </g>
+        )}
+        {(emotion === "worried" || emotion === "scared") && (
+          <path d="M318 112 Q338 146 330 162 Q318 178 304 162 Q298 146 318 112 Z" fill="#BFE6FF" stroke={INK} strokeWidth="5" />
+        )}
+        {emotion === "scared" && (
+          <path transform={`translate(0 ${(frame * 2 + phase * 20) % 40})`} d="M96 132 Q110 158 104 172 Q94 184 84 172 Q80 158 96 132 Z" fill="#BFE6FF" stroke={INK} strokeWidth="5" />
+        )}
+        {emotion === "angry" && (
+          // Throbbing cartoon anger mark
+          <g transform={`translate(300 96) scale(${1 + 0.15 * Math.max(0, Math.sin(frame * 0.35))})`} stroke="#D32F2F" strokeWidth="9" strokeLinecap="round" fill="none">
+            <path d="M-26 -8 Q-10 -6 -8 -26 M8 -26 Q10 -6 26 -8 M26 8 Q10 6 8 26 M-8 26 Q-10 6 -26 8" />
+          </g>
+        )}
+        {emotion === "crying" && [EYE_L, EYE_R].map((x, i) => (
+          // Tears: a stream down each cheek with drops sliding along it
+          <g key={x}>
+            <path d={`M${x + (i ? 10 : -10)} ${EYE_Y + 16} Q${x + (i ? 20 : -20)} ${EYE_Y + 70} ${x + (i ? 14 : -14)} ${EYE_Y + 124}`} fill="none" stroke="#7FD3FF" strokeWidth="14" strokeLinecap="round" opacity="0.85" />
+            {[0, 1].map(k => {
+              const p = ((frame * 0.04 + k * 0.5 + i * 0.25) % 1);
+              return <ellipse key={k} cx={x + (i ? 10 + 10 * p : -10 - 10 * p)} cy={EYE_Y + 20 + p * 104} rx="9" ry="13" fill="#B8E6FF" stroke={INK} strokeWidth="3" opacity={1 - p * 0.6} />;
+            })}
+          </g>
+        ))}
+        {emotion === "relieved" && (() => {
+          // "Phew": a little puff of breath drifting away
+          const p = (frame % 60) / 60;
+          return <ellipse cx={262 + p * 60} cy={300 - p * 30} rx={14 + p * 16} ry={10 + p * 10} fill="#fff" stroke={INK} strokeWidth="4" opacity={0.9 * (1 - p)} />;
+        })()}
+        {open > 0.08 ? <OpenMouth emotion={emotion} open={Math.min(1, open)} /> : <ClosedMouth emotion={emotion} />}
+        {hooded && (
+          <g>
+            <circle cx="200" cy="210" r="150" fill="rgba(0,0,0,0.55)" />
+            <path d="M24 240 Q16 10 200 2 Q384 10 376 240 Q372 340 312 380 L300 250 Q298 96 200 92 Q102 96 100 250 L88 380 Q28 340 24 240 Z"
+              fill={CLOAK} stroke={INK} strokeWidth="6" strokeLinejoin="round" />
+          </g>
+        )}
+    </>
+  );
+
+  // Lying under a bed / table / car: only the head and hands peek out of the dark gap below it
+  if (posKind === "under") {
+    const heldEl = hold && HELD[hold] && holdK > 0 ? HELD[hold](since) : null;
+    return (
+      <svg viewBox="0 0 400 900" width="100%" height="100%" style={{ overflow: "visible" }}>
+        <Overhead kind={posObj} front={false} />
+        <g transform={`translate(${250 + Math.sin(frame / 40 + phase) * 2} ${800 + breath * 0.6})`}>
+          {heldEl && <g transform="translate(118 24) scale(0.85)">{heldEl}</g>}
+          {[-52, 52].map(dx => <ellipse key={dx} cx={dx} cy="62" rx="26" ry="18" fill={skin} stroke={INK} strokeWidth="5" />)}
+          <g transform={`rotate(${headTilt * 0.5}) scale(${headScale * 0.92}) translate(-200 -210)`}>{headInner}</g>
+        </g>
+        <Overhead kind={posObj} front />
+      </svg>
+    );
+  }
+
   const torsoTop = 262 + drop + breath;
   const tY = (y) => y + drop + breath; // shift torso details with the body
   const torsoH = hipY + 20 - torsoTop;
@@ -655,7 +849,7 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
     <svg viewBox="0 0 400 900" width="100%" height="100%" style={{ overflow: "visible" }}>
       <g transform={size !== 1 ? `translate(200 858) scale(${size}) translate(-200 -858)` : undefined}>
       <ellipse cx={200 + step} cy="858" rx={110 - hop * 0.8} ry="16" fill="rgba(0,0,0,0.25)" />
-      <g transform={`translate(${step} ${-hop}) rotate(${lean} 200 850)`}>
+      <g transform={posKind === "lie" ? "translate(0 250) rotate(-90 200 540)" : `translate(${step} ${-hop}) rotate(${lean} 200 850)`}>
       {seated && (
         <g stroke={INK} strokeWidth="6" strokeLinejoin="round">
           {/* office chair */}
@@ -774,94 +968,11 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
       {/* neck + head */}
       <rect x={188 + shift} y={headY + 70 + drop + breath} width="24" height={56 + (HEAD_Y - headY)} fill={skin} stroke={INK} strokeWidth="5" />
       <g transform={`translate(${200 + shift} ${headY + drop + breath + nod}) rotate(${headTilt}) scale(${headScale}) translate(-200 -210)`}>
-        {hairStyle?.back && <path d={hairStyle.back} fill={look.hair} stroke={INK} strokeWidth="7" strokeLinejoin="round" />}
-        {look.bun && <circle cx="196" cy="54" r="52" fill={look.hair} stroke={INK} strokeWidth="7" />}
-        <circle cx="200" cy="210" r="150" fill={skin} stroke={INK} strokeWidth="7.5" />
-        {/* cel shadow on the back of the head */}
-        {emotion === "angry" && <ellipse cx="210" cy="200" rx="120" ry="60" fill="#ff2a1a" opacity={0.2 + 0.06 * Math.sin(frame * 0.3)} />}
-        {/* fear drains the colour from the lower face (lighter on darker skin so it doesn't look grey) */}
-        {emotion === "scared" && <ellipse cx="210" cy="276" rx="124" ry="70" fill="rgb(150,185,255)" opacity={parseInt(skin.slice(1, 3), 16) > 200 ? 0.14 : 0.07} />}
-        {hairFront && <path d={hairFront} fill={look.hair} stroke={INK} strokeWidth="7" strokeLinejoin="round" />}
-        {look.freckles && [[140, 262], [156, 274], [132, 280], [268, 262], [284, 274], [276, 284]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r="4" fill="#B5653F" opacity="0.6" />)}
-        {look.beard && (
-          <path d="M66 232 Q76 392 210 394 Q344 392 352 232 Q336 292 294 318 Q210 340 128 318 Q86 292 66 232 Z" fill={look.hair} stroke={INK} strokeWidth="6" strokeLinejoin="round" />
-        )}
-        <path d="M110 96 Q170 66 236 72" fill="none" stroke="#fff" strokeOpacity="0.18" strokeWidth="10" strokeLinecap="round" />
-        {look.cap && (
-          <g stroke={INK} strokeWidth="7" strokeLinejoin="round">
-            <path d="M56 170 Q62 34 200 32 Q338 34 344 170 Q200 142 56 170 Z" fill={look.cap} />
-            <path d="M290 150 Q394 144 428 176 Q362 188 296 176 Z" fill={look.cap} />
-            <path d="M200 34 L200 150" stroke="rgba(0,0,0,0.3)" strokeWidth="5" />
-            <circle cx="200" cy="34" r="12" fill={look.cap} />
-          </g>
-        )}
-        <g transform={`translate(0 ${browLift})`}><Brows emotion={emotion} lift={0} /></g>
-        <Eyes emotion={emotion} blinking={blinking} frame={frame} phase={phase} who={who} lookDown={holding && holdStyle === "look" ? holdK : 0} />
-        {look.glasses && (
-          <g fill="none" stroke={INK} strokeWidth="8">
-            <circle cx={EYE_L} cy={EYE_Y} r="40" />
-            <circle cx={EYE_R} cy={EYE_Y} r="40" />
-            <path d={`M${EYE_L + 40} ${EYE_Y - 4} Q${(EYE_L + EYE_R) / 2} ${EYE_Y - 14} ${EYE_R - 40} ${EYE_Y - 4}`} />
-            <path d={`M${EYE_L - 40} ${EYE_Y - 6} L62 ${EYE_Y - 14}`} />
-          </g>
-        )}
-        {look.glasses && <ellipse cx={EYE_L - 14} cy={EYE_Y - 16} rx="10" ry="5" fill="#fff" opacity="0.4" transform={`rotate(-30 ${EYE_L - 14} ${EYE_Y - 16})`} />}
-        {look.wrinkles && (
-          <g stroke={INK} strokeWidth="5" strokeLinecap="round" opacity="0.4" fill="none">
-            <path d="M120 230 Q112 240 120 252" />
-            <path d="M318 230 Q326 240 318 252" />
-            <path d="M160 120 Q210 110 260 120" />
-          </g>
-        )}
-        {look.earrings && <circle cx="66" cy="262" r="13" fill="#F2C14E" stroke={INK} strokeWidth="5" />}
-        {look.mustache && (
-          <path d={`M${MX - 44} ${MY - 18} Q${MX - 20} ${MY - 38} ${MX} ${MY - 22} Q${MX + 20} ${MY - 38} ${MX + 44} ${MY - 18} Q${MX + 32} ${MY - 2} ${MX} ${MY - 10} Q${MX - 32} ${MY - 2} ${MX - 44} ${MY - 18} Z`}
-            fill={look.hair} stroke={INK} strokeWidth="4" />
-        )}
-        {(emotion === "happy" || emotion === "relieved") && (
-          <g fill="#ff6f7d" opacity="0.4">
-            <ellipse cx="136" cy="268" rx="24" ry="13" />
-            <ellipse cx="292" cy="268" rx="24" ry="13" />
-          </g>
-        )}
-        {(emotion === "worried" || emotion === "scared") && (
-          <path d="M318 112 Q338 146 330 162 Q318 178 304 162 Q298 146 318 112 Z" fill="#BFE6FF" stroke={INK} strokeWidth="5" />
-        )}
-        {emotion === "scared" && (
-          <path transform={`translate(0 ${(frame * 2 + phase * 20) % 40})`} d="M96 132 Q110 158 104 172 Q94 184 84 172 Q80 158 96 132 Z" fill="#BFE6FF" stroke={INK} strokeWidth="5" />
-        )}
-        {emotion === "angry" && (
-          // Throbbing cartoon anger mark
-          <g transform={`translate(300 96) scale(${1 + 0.15 * Math.max(0, Math.sin(frame * 0.35))})`} stroke="#D32F2F" strokeWidth="9" strokeLinecap="round" fill="none">
-            <path d="M-26 -8 Q-10 -6 -8 -26 M8 -26 Q10 -6 26 -8 M26 8 Q10 6 8 26 M-8 26 Q-10 6 -26 8" />
-          </g>
-        )}
-        {emotion === "crying" && [EYE_L, EYE_R].map((x, i) => (
-          // Tears: a stream down each cheek with drops sliding along it
-          <g key={x}>
-            <path d={`M${x + (i ? 10 : -10)} ${EYE_Y + 16} Q${x + (i ? 20 : -20)} ${EYE_Y + 70} ${x + (i ? 14 : -14)} ${EYE_Y + 124}`} fill="none" stroke="#7FD3FF" strokeWidth="14" strokeLinecap="round" opacity="0.85" />
-            {[0, 1].map(k => {
-              const p = ((frame * 0.04 + k * 0.5 + i * 0.25) % 1);
-              return <ellipse key={k} cx={x + (i ? 10 + 10 * p : -10 - 10 * p)} cy={EYE_Y + 20 + p * 104} rx="9" ry="13" fill="#B8E6FF" stroke={INK} strokeWidth="3" opacity={1 - p * 0.6} />;
-            })}
-          </g>
-        ))}
-        {emotion === "relieved" && (() => {
-          // "Phew": a little puff of breath drifting away
-          const p = (frame % 60) / 60;
-          return <ellipse cx={262 + p * 60} cy={300 - p * 30} rx={14 + p * 16} ry={10 + p * 10} fill="#fff" stroke={INK} strokeWidth="4" opacity={0.9 * (1 - p)} />;
-        })()}
-        {open > 0.08 ? <OpenMouth emotion={emotion} open={Math.min(1, open)} /> : <ClosedMouth emotion={emotion} />}
-        {hooded && (
-          <g>
-            <circle cx="200" cy="210" r="150" fill="rgba(0,0,0,0.55)" />
-            <path d="M24 240 Q16 10 200 2 Q384 10 376 240 Q372 340 312 380 L300 250 Q298 96 200 92 Q102 96 100 250 L88 380 Q28 340 24 240 Z"
-              fill={CLOAK} stroke={INK} strokeWidth="6" strokeLinejoin="round" />
-          </g>
-        )}
+        {headInner}
       </g>
       {backPlace === "head" && backArmEl}
       </g>
+      {posKind === "behind" && <Cover kind={posObj} />}
       </g>
     </svg>
   );

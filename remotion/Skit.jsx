@@ -35,6 +35,59 @@ const HOLDABLE = {
   water: ["bottle", "show"], medicine: ["pills", "show"], torch: ["torch", "show"], trophy: ["trophy", "show"],
   bag: ["bag", "carry"],
 };
+// Where the face is for a body position: [x, y] in the character's 400 x 900 drawing, and the screen y to put it at
+const POSITION_HEAD = { under: [250, 800, 1120], crouch: [200, 380, 940], behind: [200, 380, 900], sitfloor: [200, 470, 980], lie: [-130, 790, 1100] };
+
+// Feet close-up from floor level (from under the bed): two legs come down from the bed frame, the feet in
+// slippers / shoes - turned the wrong way round if the script says so. Side view, the body faces right.
+const SLIPPER = { blue: "#5B8FD9", red: "#D63C3C", pink: "#F28AB2", white: "#F2F2F2", black: "#2B2D33", brown: "#7A4A2A", green: "#3F8F5F", yellow: "#F2B83E", grey: "#8A9099", gray: "#8A9099" };
+function FeetShot({ feet, look, who, t, frame, night }) {
+  const pants = look?.pants || LOOKS[who]?.pants || "#3F3550";
+  const skin = look?.skin || LOOKS[who]?.skin || "#E8B48A";
+  const shoe = SLIPPER[feet.color] || (feet.slippers ? "#5B8FD9" : "#2B2D33");
+  const step = Math.min(1, t / 0.6); // the second foot comes down a moment later
+  const back = feet.backwards;
+  const foot = (x, k) => {
+    const lift = (1 - k) * 120;
+    const dir = back ? -1 : 1; // toes point this way
+    return (
+      <g key={x} transform={`translate(${x} ${-lift})`}>
+        {/* leg: calf bulge on the back of the leg (left), whichever way the foot points */}
+        <path d={`M-46 0 L-46 900 Q-70 1000 -40 1120 L-30 1250 L34 1250 L40 1100 Q48 980 46 900 L46 0 Z`} fill={pants} stroke="#262626" strokeWidth="8" strokeLinejoin="round" />
+        <rect x="-32" y="1240" width="62" height="70" fill={skin} stroke="#262626" strokeWidth="7" />
+        <path d={`M${-40 * dir} 1300 Q${-60 * dir} 1300 ${-60 * dir} 1340 L${-60 * dir} 1372 L${190 * dir} 1372 Q${230 * dir} 1366 ${226 * dir} 1336 Q${210 * dir} 1300 ${120 * dir} 1296 Z`}
+          fill={shoe} stroke="#262626" strokeWidth="8" strokeLinejoin="round" />
+        {feet.slippers && <circle cx={170 * dir} cy="1318" r="26" fill="#FFFFFF" opacity="0.85" stroke="#262626" strokeWidth="5" />}
+      </g>
+    );
+  };
+  return (
+    <AbsoluteFill style={{ backgroundColor: "#000" }}>
+      <svg viewBox="0 0 1080 1920" width="1080" height="1920">
+        <rect width="1080" height="1920" fill={night ? "#3A3550" : "#B98A62"} />
+        <rect y="1380" width="1080" height="540" fill={night ? "#2A2640" : "#A47751"} />
+        {[1450, 1560, 1700].map(y => <line key={y} x1="0" x2="1080" y1={y} y2={y} stroke="#000" strokeOpacity="0.18" strokeWidth="5" />)}
+        <ellipse cx="560" cy="1400" rx="360" ry="40" fill="#000" opacity="0.3" />
+        {foot(380, Math.min(1, step * 1.8))}
+        {foot(700, Math.max(0, Math.min(1, step * 1.8 - 0.6)))}
+        {/* we are under the bed: its frame across the top, darkness around the edges */}
+        <rect width="1080" height="560" fill="#14111A" />
+        <rect y="540" width="1080" height="40" fill="#6B4E3A" stroke="#262626" strokeWidth="6" />
+        {[0, 1, 2, 3, 4].map(i => <rect key={i} x={i * 240} y="0" width="140" height="540" fill="#1E1A24" />)}
+        <rect y="1760" width="1080" height="160" fill="#14111A" opacity="0.9" />
+        <rect width="1080" height="1920" fill="url(#feetVignette)" />
+        <defs>
+          <radialGradient id="feetVignette" cx="0.5" cy="0.55" r="0.75">
+            <stop offset="0.55" stopColor="#000" stopOpacity="0" />
+            <stop offset="1" stopColor="#000" stopOpacity="0.75" />
+          </radialGradient>
+        </defs>
+        {back && <text x="540" y="1250" textAnchor="middle" fontSize="0">backwards</text>}
+      </svg>
+    </AbsoluteFill>
+  );
+}
+
 const SHOW_VERBS = /\b(handed|hands|gave|give|gives|offered|held out|holds out|showed|threw|paid|slipped|put)\b/i;
 const CARRYING = /\b(holding|held|carrying|carried|in (his|her|their) arms|hugging|hugged|picked up|cradling)\b/i;
 const LOOK_VERBS =/\b(read|reads|reading|counted|counting|stared at|looked at|checked|opened)\b/i;
@@ -518,6 +571,7 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
         hold={held ? held.item : null}
         holdStyle={held ? held.style : "look"}
         holdK={held ? held.k : 0}
+        position={line.positions?.[who] || null}
         desk={seated && deskScenes.includes(sceneName) ? (shot === "single" ? "wide" : "narrow") : false}
       />
     );
@@ -533,7 +587,10 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
   );
 
   let stage;
-  if (shot === "single") {
+  if (line.feet && line.speaker !== "CARD") {
+    // "Two feet stopped beside the bed": a close-up of the feet, seen from where the hero hides
+    stage = <FeetShot feet={line.feet} look={looks?.[line.feet.of] || null} who={line.feet.of} t={t - line.start} frame={frame} night={night} />;
+  } else if (shot === "single") {
     // The speaker alone, bigger, with the background panned to suggest the camera turned to face them
     const actor = actorOf(line);
     const i = cast.indexOf(actor);
@@ -550,11 +607,14 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
       if (moveKind === "out") { const k = (moveT - 0.3) / 1.7; walkX = forward * 1000 * smooth(k); walk = k > 0 ? walkRamp(Math.min(k, 0.99)) : 0; }
       if (moveKind === "pace") { const k = moveT / moveDur; track = Math.min(230, moveT * (line.run ? 170 : 95)); walk = walkRamp(k); }
     }
-    const charLeft = 540 - w / 2 + (left ? 70 : -70) + walkX;
+    // Lying under a bed, crouching behind something...: frame the close-up on where the face is
+    const posKind = String(line.positions?.[actor] || "").split(":")[0];
+    const posHead = POSITION_HEAD[posKind] || null;
+    const charLeft = posHead ? 540 - (left ? 400 - posHead[0] : posHead[0]) * S + walkX : 540 - w / 2 + (left ? 70 : -70) + walkX;
     const seatedHere1 = (line.seated || []).includes(actor);
     // A shorter (child) character: raise them so the face stays where a close-up puts faces
     const sizeK = looks?.[actor]?.size || 1;
-    const charTop = 860 - 150 * S - (seatedHere1 ? 150 * S : 0) - (858 - 230) * (1 - sizeK) * S;
+    const charTop = posHead ? posHead[2] - posHead[1] * S : 860 - 150 * S - (seatedHere1 ? 150 * S : 0) - (858 - 230) * (1 - sizeK) * S;
     stage = (
       <AbsoluteFill style={{ transform: `translate(${shake.x}px, ${shake.y}px) scale(${z})`, transformOrigin: "50% 45%" }}>
         <AbsoluteFill style={{ transform: `translateX(${(left ? -110 : 110) - forward * track}px) scale(1.25)`, transformOrigin: "50% 50%" }}>

@@ -1,6 +1,6 @@
 const fs = require("fs");
 const path = require("path");
-const { segmentDetails, stickyBefore, lineLight, lineMove } = require("./sceneDetails");
+const { segmentDetails, stickyBefore, lineLight, lineMove, linePosition, lineFeet } = require("./sceneDetails");
 
 // Series scripts live in series/ (hand-written .js files, or .json files saved by the series writer page).
 // series/queue.json is the upload order (file names). Progress is tracked by series id, so series can be
@@ -316,12 +316,29 @@ function buildPart(series, partIndex, branch = null) {
     }
   }
 
+  // Body positions from the narration ("slid under the bed"...): kept on the following lines in the same
+  // place until the narration gets them out again. Lines about feet get a feet close-up.
+  let positions = {}, place = null, lastFeet = null;
+  for (const l of lines) {
+    if (l.scene !== place) { positions = {}; place = l.scene; lastFeet = null; }
+    const actor = l.focus || (l.speaker !== "N" && l.speaker !== "V" && l.speaker !== "CARD" ? l.speaker : null);
+    const pos = linePosition(l.text);
+    if (actor && pos.position) positions = { ...positions, [actor]: pos.position };
+    if (actor && pos.clear && positions[actor]) { positions = { ...positions }; delete positions[actor]; }
+    l.positions = positions;
+    const feet = l.speaker === "CARD" ? null : lineFeet(l.text);
+    if (feet) {
+      lastFeet = { ...(lastFeet || {}), ...Object.fromEntries(Object.entries(feet).filter(([, v]) => v)), backwards: feet.backwards || !!lastFeet?.backwards };
+      l.feet = { ...lastFeet, of: actor };
+    }
+  }
+
   // Interactive series: the narrator asks viewers to choose, and the A/B card stays up to the end
   const choice = part.choice || null;
   if (choice) {
     const last = lines[lines.length - 1];
     lines.push({
-      scene: last.scene, night: last.night, cast: last.cast, seated: last.seated, details: last.details,
+      scene: last.scene, night: last.night, cast: last.cast, seated: last.seated, details: last.details, positions: last.positions,
       speaker: "N", emotion: "neutral", fx: null, voiceOf: null, hooded: false, prop: false,
       // The camera stays on the hero, weighing it up, between the question and the options
       focus: (last.cast || []).includes(series.heroCode || HERO_CODES[series.hero]) ? series.heroCode || HERO_CODES[series.hero] : null,

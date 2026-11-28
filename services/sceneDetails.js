@@ -89,10 +89,47 @@ function lineMove(text) {
   return { move: null, run: false };
 }
 
+// Body positions: "slid under the bed" -> lies under a bed with just the head out; "hid behind the sofa"
+// -> crouches behind it; "fainted" -> lies on the floor... A position lasts until the narration gets them
+// out of it ("crawled out", "stood up", "ran"...).
+const POSITIONS = [
+  ["under", /\b(?:under|underneath|beneath)\s+(?:the|a|his|her|their)?\s*(bed|table|desk|car|truck|bench|counter)\b/i],
+  ["behind", /\b(?:hid|hides|hiding|ducked|crouched|crept|stayed|waited|pressed himself|pressed herself)\b[^.]*?\bbehind\s+(?:the|a|his|her)?\s*(\w+)/i],
+  ["lie", /\b(fainted|collapsed|passed out|lay down|lying on the|lay on the|fell asleep|was asleep|lay still|unconscious)\b/i],
+  ["sitfloor", /\b(sat on the floor|sank to the floor|slid down the wall|hugged (?:his|her) knees|curled up)\b/i],
+  ["crouch", /\b(crouched|crouching|knelt|kneeling|ducked|squatted|dropped to (?:his|her) knees)\b/i],
+];
+const GETS_OUT = /\b(crawled out|climbed out|got out|rolled out|came out|stood up|got up|jumped up|jumped out|sprang up|woke up|scrambled|ran|walked|stepped out)\b/i;
+const COVERS = { sofa: "sofa", couch: "sofa", car: "car", truck: "car", bush: "bush", bushes: "bush", tree: "bush", hedge: "bush",
+  desk: "desk", table: "desk", counter: "desk", door: "door", wall: "door", corner: "door", curtain: "door", curtains: "door" };
+
+/** Position a line puts its character in: { position: "under:bed" | "behind:sofa" | "lie" | ... } or { clear: true } */
+function linePosition(text) {
+  const t = text || "";
+  for (const [k, re] of POSITIONS) {
+    const m = t.match(re);
+    if (!m) continue;
+    if (k === "under") return { position: `under:${m[1].toLowerCase()}` };
+    if (k === "behind") return { position: `behind:${COVERS[(m[1] || "").toLowerCase()] || "box"}` };
+    return { position: k };
+  }
+  return GETS_OUT.test(t) ? { clear: true } : {};
+}
+
+// A close-up of someone's feet ("Two feet stopped beside the bed", "the toes pointed backward")
+const FEET = /\b(feet|foot|slippers?|toes|heels|shoes|boots)\b/i;
+const BACKWARDS = /\b(backwards?|the wrong way|reversed|twisted round)\b/i;
+function lineFeet(text) {
+  const t = text || "";
+  if (!FEET.test(t)) return null;
+  const color = (t.match(/\b(blue|red|pink|white|black|brown|green|yellow|grey|gray)\s+(?:slippers?|shoes|boots)\b/i) || [])[1] || null;
+  return { backwards: BACKWARDS.test(t), color: color && color.toLowerCase(), slippers: /slipper/i.test(t) };
+}
+
 /** Lighting change for one line: "dark" | "warm" | null */
 function lineLight(text) {
   for (const [k, re] of LIGHT) if (re.test(text || "")) return k;
   return null;
 }
 
-module.exports = { segmentDetails, stickyBefore, lineLight, lineMove, detailsFor };
+module.exports = { segmentDetails, stickyBefore, lineLight, lineMove, linePosition, lineFeet, detailsFor };
