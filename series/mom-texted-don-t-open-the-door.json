@@ -76,7 +76,9 @@
         "topColor": "grey",
         "bottom": "pants",
         "bottomColor": "grey",
-        "extras": []
+        "extras": [
+          "creepy"
+        ]
       }
     },
     {
@@ -398,7 +400,8 @@
       "earrings": false,
       "freckles": false,
       "wrinkles": false,
-      "bun": false
+      "bun": false,
+      "creepy": true
     },
     "D": {
       "name": "Leo",

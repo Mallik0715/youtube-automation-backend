@@ -11,7 +11,7 @@ const BUILDS = ["slim", "average", "broad"];
 const HAIR = ["spiky", "messy", "short", "buzz", "sidepart", "slick", "curly", "long", "ponytail", "bob", "bun", "bald", "hijab"];
 const TOPS = ["tee", "hoodie", "shirt", "sweater", "jacket", "coat", "raincoat", "suit", "uniform", "dress", "shawl", "overalls"];
 const BOTTOMS = ["pants", "shorts", "skirt"];
-const EXTRAS = ["glasses", "beard", "moustache", "cap", "earrings", "freckles", "wrinkles"];
+const EXTRAS = ["glasses", "beard", "moustache", "cap", "earrings", "freckles", "wrinkles", "creepy"];
 
 const SKIN = {
   pale: "#F8DCC8", fair: "#F4CFAE", light: "#EDC09A", tan: "#D9A27A", olive: "#C99070",
@@ -82,6 +82,8 @@ function buildLook(spec = {}, name = "") {
     freckles: extras.includes("freckles"),
     wrinkles: extras.includes("wrinkles") || age === "elder",
     bun: hair === "bun",
+    // monsters, impostors, ghosts: red glowing eyes, a too-wide smile, twitches and glitches
+    creepy: extras.includes("creepy"),
   };
 }
 

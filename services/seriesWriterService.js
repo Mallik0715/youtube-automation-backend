@@ -78,7 +78,7 @@ async function writeOutline({ mode, title, story, parts, notes }, onLog) {
 ${STYLE}
 DESIGN THE CAST from the story: 2-6 people who appear on screen. Give each a code (A, B, C, D, E, F - in that order),
 a name, their role, and how they look - pick age, hair, clothes and colours that fit who they are, and make the
-characters easy to tell apart (different hair and clothes colours). A child must be "age": "child".
+characters easy to tell apart (different hair and clothes colours). A child must be "age": "child". A monster, ghost, impostor or anything inhuman gets "creepy" in its extras.
 Each character's ${SPEC_HELP}
 Return JSON only:
 {"title": "series title, max 40 chars",
@@ -131,6 +131,11 @@ ${index === 0
 - Optional on any line: "fx": "shake" for a shock (max 2 per part); "sfx": one of ${SFX.join(", ")}.
 - Length: ${index === 0 ? "8-10 lines, 80-110 words" : "segments 5-8 lines, 60-90 words"}. Short punchy sentences, present the facts cinematically.
 - Mention concrete objects (money, phone, envelope, car, bag, watch, key, police, clock...) - they appear on screen.
+- The picture acts out what the narrator says, so describe actions plainly: walked in / walked away / ran / followed,
+  hid under the bed / behind the sofa, crouched, sat on the floor, fainted / fell, bent down to look under, jumped out
+  of the window, climbed, hugged / grabbed his arm / pushed / fought, ate / drank / typed / wrote, drove the car,
+  opened / slammed / knocked on the door, "Two feet stopped beside the bed" (feet close-up), "The text said: ..."
+  (shown on a phone screen), storm / fog / rain, "the lights went out".
 - Do NOT write the A/B question; it is added automatically after your last line. End right on the cliffhanger.
 ${index === 0 ? "- Part 1: the first line must grab attention immediately." : "- Do NOT recap the vote (an intro line is added automatically)."}
 ${isDaySeries(outline.title) || /^day/i.test(p.beats || "") ? `- The first line of "segments" starts with "Day ${index + 1}."` : ""}

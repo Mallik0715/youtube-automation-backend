@@ -126,10 +126,69 @@ function lineFeet(text) {
   return { backwards: BACKWARDS.test(t), color: color && color.toLowerCase(), slippers: /slipper/i.test(t) };
 }
 
+// ---------- Actions in a line, acted out on screen ----------
+const ACT = {
+  knock: /\b(knock|knocks|knocked|knocking|banged on the door|pounded on the door)\b/i,
+  doorClose: /\b(slammed|shut|closed|locked)\b[^.]*\bdoor\b|\bdoor\b[^.]*\b(slammed|shut|closed|clicked shut)\b/i,
+  doorOpen: /\b(opened|unlocked|kicked open|pushed open|burst through|threw open)\b[^.]*\bdoor\b|\bdoor\b[^.]*\b(creaked|swung|opened|burst|flew) open\b|\bdoor\b[^.]*\b(creaked|opened)\b/i,
+  message: /\b(text|texts|texted|message|messages|messaged|notification|dm|email|whatsapp)\b/i,
+  bend: /\b(bent down|bending down|bends down|leaned down|stooped|crouched down to look|looked under|peered under|peeked under|bending low|bent over|bending to look|started bending)\b/i,
+  jump: /\b(jumped|jumps|leapt|leaped|dove|dived)\b[^.]*\b(out|through|off|over|from|into)\b/i,
+  climb: /\b(climbed|climbing|climbs|scaled|clambered)\b/i,
+  fall: /\b(fell|falls|tripped|slipped|stumbled)\b(?! asleep)/i,
+  hug: /\b(hugged|hugs|hugging|embraced|held (?:him|her|them) tight|wrapped (?:his|her) arms)\b/i,
+  grab: /\b(grabbed|grabs|seized|yanked|pulled|caught) (?:his|her|their|him|them|\w+'s)\b/i,
+  push: /\b(pushed|shoved|shoves|pushes)\b/i,
+  fight: /\b(punched|slapped|fought|fighting|wrestled|tackled|attacked|struggled with|hit (?:him|her))\b/i,
+  eat: /\b(ate|eats|eating|bit into|took a bite|chewed|munched)\b/i,
+  drink: /\b(drank|drinks|drinking|sipped|sips|gulped|took a sip)\b/i,
+  type: /\b(typed|typing|types|texted back|replied|scrolled|scrolling)\b/i,
+  write: /\b(wrote|writes|writing|scribbled|signed|jotted)\b/i,
+  drive: /\b(drove|drives|driving|behind the wheel|sped (?:off|away|down)|got in the car|got into the car|in the car|in (?:his|her|their|mom's|dad's) car|pulled up)\b/i,
+  leaveCar: /\b(got out of the car|stepped out of the car|parked|stopped the car)\b/i,
+};
+
+/** Everything a line acts out, e.g. { door: "open", bend: true, interact: "hug", use: "drink", drive: true } */
+function lineActions(text) {
+  const t = text || "";
+  const a = {};
+  if (ACT.knock.test(t)) a.door = "knock";
+  else if (ACT.doorClose.test(t)) a.door = "close";
+  else if (ACT.doorOpen.test(t)) a.door = "open";
+  if (ACT.bend.test(t)) a.bend = true;
+  if (ACT.jump.test(t)) a.jump = true;
+  else if (ACT.climb.test(t)) a.climb = true;
+  if (ACT.fall.test(t)) a.fall = true;
+  for (const k of ["hug", "fight", "push", "grab"]) if (ACT[k].test(t)) { a.interact = k; break; }
+  for (const k of ["eat", "drink", "type", "write"]) if (ACT[k].test(t)) { a.use = k; break; }
+  if (ACT.drive.test(t)) a.drive = true;
+  if (ACT.leaveCar.test(t)) a.leaveCar = true;
+  return a;
+}
+
+/**
+ * A text message read out in a line -> shown on a phone screen. Returns { from, text } or null.
+ *   "A text from Mom." -> { from: "Mom", text: null }   (new message notification)
+ *   "The text said: Run to the window." -> { from: <last sender>, text: "Run to the window." }
+ */
+function lineMessage(text, via = null, viaName = null) {
+  const t = text || "";
+  if (!via && !ACT.message.test(t)) return null;
+  let from = null;
+  if (/\b(unknown|hidden|private|blocked|strange) number\b/i.test(t)) from = "Unknown number";
+  else { const m = t.match(/\bfrom (?:his |her |their )?([A-Z][\w.]*(?: [A-Z][\w.]*)?)/); if (m) from = m[1].replace(/[.,!?;:]+$/, ""); }
+  if (via && viaName) from = viaName;
+  const colon = t.indexOf(":");
+  const said = t.match(/\b(?:said|read|says|reads)[:,]?\s+(.+)$/i);
+  let body = said ? said[1] : colon >= 0 ? t.slice(colon + 1) : via ? t : null;
+  body = body ? body.trim().replace(/^["']|["']$/g, "") : null;
+  return { from, text: body || null };
+}
+
 /** Lighting change for one line: "dark" | "warm" | null */
 function lineLight(text) {
   for (const [k, re] of LIGHT) if (re.test(text || "")) return k;
   return null;
 }
 
-module.exports = { segmentDetails, stickyBefore, lineLight, lineMove, linePosition, lineFeet, detailsFor };
+module.exports = { segmentDetails, stickyBefore, lineLight, lineMove, linePosition, lineFeet, lineActions, lineMessage, detailsFor };

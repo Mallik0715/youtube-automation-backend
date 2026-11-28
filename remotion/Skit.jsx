@@ -4,6 +4,7 @@ import { Background, FLOOR_Y, NIGHT_OVERLAY, backgroundKey } from "./Background"
 import { Character, LOOKS } from "./Character";
 import { Prop } from "./Props";
 import { VECTOR_SCENES, VectorFront } from "./Scenes";
+import { DoorOverlay, PhoneScreen, PeekShot, CarShot, FightCloud } from "./Actions";
 import { loadFont } from "@remotion/google-fonts/Montserrat";
 
 // Character placement (px on the 1080x1920 canvas). The SVG is 400x900 units, feet at y=868.
@@ -88,6 +89,8 @@ function FeetShot({ feet, look, who, t, frame, night }) {
   );
 }
 
+// eating, drinking, typing, writing: [item drawn in Character.jsx, how it's held]
+const USE_ITEMS = { eat: ["sandwich", "mouth"], drink: ["cup", "mouth"], type: ["phone", "type"], write: ["notepad", "write"] };
 const SHOW_VERBS = /\b(handed|hands|gave|give|gives|offered|held out|holds out|showed|threw|paid|slipped|put)\b/i;
 const CARRYING = /\b(holding|held|carrying|carried|in (his|her|their) arms|hugging|hugged|picked up|cradling)\b/i;
 const LOOK_VERBS =/\b(read|reads|reading|counted|counting|stared at|looked at|checked|opened)\b/i;
@@ -164,6 +167,7 @@ function settingStart(lines, i, scene) {
 function shotType(lines, i, scene) {
   const line = lines[i];
   if (!castOf(line).includes(actorOf(line))) return "wide";
+  if (line.act?.interact && castOf(line).length > 1) return "wide"; // hugging, grabbing, pushing: both in shot
   if (line.choice) return "single"; // the hero, close up, deciding
   const k = i - settingStart(lines, i, scene);
   return k === 0 || k % 4 === 3 ? "wide" : "single";
@@ -523,15 +527,18 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
   const lineEnd = next ? next.start : line.end + 0.3;
   const holdInfo = (() => {
     // "holding his dog" / "carried the dog": the dog is in their arms instead of running around
-    const item = line.prop === "dog" ? (CARRYING.test(line.text) ? ["dog", "hug"] : null) : line.prop && HOLDABLE[line.prop];
+    const use = line.act?.use;
+    const item = use ? USE_ITEMS[use]
+      : line.chat ? null // the message is shown on the phone screen instead
+      : line.prop === "dog" ? (CARRYING.test(line.text) ? ["dog", "hug"] : null) : line.prop && HOLDABLE[line.prop];
     const who = actorOf(line);
     if (!item || !who || !cast.includes(who) || seatedHere.includes(who) || line.recap) return null;
-    const at = line.propAt ?? line.start;
+    const at = use ? line.start : line.propAt ?? line.start;
     if (t < at) return null;
     const keeps = next && next.prop === line.prop && next.propHold && actorOf(next) === who;
     const kIn = line.propHold ? 1 : smooth((t - at) / 0.45);
     const kOut = keeps ? 1 : 1 - smooth((t - (lineEnd - 0.35)) / 0.35);
-    const style = item[1] === "hug" ? "hug" : SHOW_VERBS.test(line.text) ? (item[1] === "carry" ? "carry" : "show")
+    const style = use ? item[1] : item[1] === "hug" ? "hug" : SHOW_VERBS.test(line.text) ? (item[1] === "carry" ? "carry" : "show")
       : LOOK_VERBS.test(line.text) ? "look" : item[1];
     return { who, item: item[0], style, k: Math.min(kIn, kOut) };
   })();
@@ -539,16 +546,40 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
   // Walking from the script: "walked in" / "walked away" / "followed..." (services/sceneDetails.js)
   const mover = line.move && !line.recap && cast.includes(actorOf(line)) && !seatedHere.includes(actorOf(line)) ? actorOf(line) : null;
   // Leaving only makes sense as their last line in this place; otherwise they just walk on
-  const moveKind = mover && line.move === "out" && idx + 1 < nextRun ? "pace" : mover ? line.move : null;
+  const jumper = !line.recap && (line.act?.jump || line.act?.climb) && cast.includes(actorOf(line)) ? actorOf(line) : null;
+  const moveKind = jumper ? (line.act.jump ? "jump" : "climb")
+    : mover && line.move === "out" && idx + 1 < nextRun ? "pace" : mover ? line.move : null;
+  const moverWho = jumper || mover;
   const moveT = t - line.start;
   const moveDur = Math.max(0.6, lineEnd - line.start);
   const walkRamp = (k) => (k <= 0 || k >= 1 ? 0 : Math.min(1, k * 6 + 0.4, (1 - k) * 5));
-  const renderCharacter = (who, i, walk = 0) => {
+  const toucher = line.act?.interact && cast.length > 1 && cast.includes(actorOf(line)) ? actorOf(line) : null;
+  const touched = toucher ? cast[cast.indexOf(toucher) + (cast.indexOf(toucher) < cast.length - 1 ? 1 : -1)] : null;
+  const touchK = toucher ? smooth((t - line.start) / 0.7) : 0;
+  const INTERACT_POSE = { hug: ["hug", "hug"], grab: ["reach", "shock"], push: ["push", "shock"], fight: ["push", "push"] };
+  // How long a body position has lasted (falling over animates from standing)
+  const posSince = (who) => {
+    const pos = line.positions?.[who];
+    if (!pos) return 9;
+    let j = idx;
+    while (j > 0 && lines[j - 1].positions?.[who] === pos && lines[j - 1].scene === line.scene) j--;
+    return t - lines[j].start;
+  };
+  // Creepy characters glitch now and then (colour split + jump sideways)
+  const glitch = (who) => {
+    if (!looks?.[who]?.creepy) return {};
+    const g = (frame + (PHASES[who] || 0) * 13) % 53;
+    if (g > 4) return {};
+    return { filter: "drop-shadow(9px 0 0 rgba(255,0,60,0.75)) drop-shadow(-9px 0 0 rgba(0,240,255,0.75))", marginLeft: (g % 2 ? 14 : -10) };
+  };
+  const renderCharacter = (who, i, walk = 0, posOverride = null) => {
     const ps = poseState(lines, who, t);
+    const touchPose = toucher && touchK > 0.2 ? (who === toucher ? INTERACT_POSE[line.act.interact][0] : who === touched ? INTERACT_POSE[line.act.interact][1] : null) : null;
     const seated = seatedHere.includes(who);
     const own = stateLine(lines, who, t);
     const held = holdInfo && holdInfo.who === who ? holdInfo : null;
-    const running = who === mover && line.run;
+    const running = who === moverWho && line.run;
+    const pos = posOverride || line.positions?.[who] || (line.act?.bend && who === actorOf(line) ? "bend" : null);
     return (
       <Character
         who={who}
@@ -559,9 +590,9 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
         emotion={stateLine(lines, who, t)?.emotion || "neutral"}
         hooded={isHooded(lines, who, t)}
         voice={line.speaker === who ? level : null}
-        pose={ps.pose}
-        prevPose={ps.prevPose}
-        poseK={ps.poseK}
+        pose={touchPose || ps.pose}
+        prevPose={touchPose ? ps.pose : ps.prevPose}
+        poseK={touchPose ? Math.min(1, (touchK - 0.2) / 0.5) : ps.poseK}
         listening={actorOf(line) !== who && cast.includes(actorOf(line))}
         seated={seated}
         since={own && own.start <= t ? t - own.start : 9}
@@ -571,7 +602,8 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
         hold={held ? held.item : null}
         holdStyle={held ? held.style : "look"}
         holdK={held ? held.k : 0}
-        position={line.positions?.[who] || null}
+        position={pos}
+        posSince={posSince(who)}
         desk={seated && deskScenes.includes(sceneName) ? (shot === "single" ? "wide" : "narrow") : false}
       />
     );
@@ -587,7 +619,23 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
   );
 
   let stage;
-  if (line.feet && line.speaker !== "CARD") {
+  const hiderUnder = Object.entries(line.positions || {}).find(([w, ps]) => String(ps).startsWith("under") && w !== actorOf(line));
+  if (line.act?.bend && hiderUnder && cast.includes(actorOf(line))) {
+    // "something started bending down to look underneath": its face appears at the edge of the bed
+    stage = (
+      <PeekShot t={t - line.start} night={night}>
+        {renderCharacter(actorOf(line), cast.indexOf(actorOf(line)), 0, "peek")}
+      </PeekShot>
+    );
+  } else if (line.inCar && line.speaker !== "CARD") {
+    // Driving: side view of the car on the road, the people inside seen through the windows
+    const seats = cast.slice(0, 2).map((who, k) => (
+      <div key={who} style={{ position: "absolute", left: (k === 0 ? 745 : 480) - 200 * 0.9, top: 790 - 150 * 0.9, width: 360, height: 810 }}>
+        {renderCharacter(who, k, 0, "carseat")}
+      </div>
+    ));
+    stage = <CarShot frame={frame} night={night} seats={seats} />;
+  } else if (line.feet && line.speaker !== "CARD") {
     // "Two feet stopped beside the bed": a close-up of the feet, seen from where the hero hides
     stage = <FeetShot feet={line.feet} look={looks?.[line.feet.of] || null} who={line.feet.of} t={t - line.start} frame={frame} night={night} />;
   } else if (shot === "single") {
@@ -601,8 +649,13 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
     // Walking in close-up: "in" walks into frame from behind, "out" walks off ahead,
     // "pace" is a tracking shot - they walk while the place slides past behind them
     const forward = left ? -1 : 1;
-    let walkX = 0, walk = 0, track = 0;
-    if (actor === mover) {
+    let walkX = 0, walk = 0, track = 0, liftY = 0;
+    if (actor === jumper) {
+      // jumping: a crouch, then up and away in an arc / climbing: hand over hand up out of the shot
+      if (moveKind === "jump") { const k = (moveT - 0.25) / 1.0; walkX = forward * 1100 * smooth(k); liftY = k > 0 && k < 1 ? -520 * Math.sin(Math.PI * k) : 0; }
+      if (moveKind === "climb") { const k = moveT / Math.max(1.2, moveDur); liftY = -900 * smooth(k); walk = walkRamp(k); }
+    }
+    if (actor === mover && !jumper) {
       if (moveKind === "in") { const k = moveT / Math.min(1.4, moveDur * 0.7); walkX = -forward * 950 * (1 - smooth(k)); walk = walkRamp(k); }
       if (moveKind === "out") { const k = (moveT - 0.3) / 1.7; walkX = forward * 1000 * smooth(k); walk = k > 0 ? walkRamp(Math.min(k, 0.99)) : 0; }
       if (moveKind === "pace") { const k = moveT / moveDur; track = Math.min(230, moveT * (line.run ? 170 : 95)); walk = walkRamp(k); }
@@ -619,10 +672,11 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
       <AbsoluteFill style={{ transform: `translate(${shake.x}px, ${shake.y}px) scale(${z})`, transformOrigin: "50% 45%" }}>
         <AbsoluteFill style={{ transform: `translateX(${(left ? -110 : 110) - forward * track}px) scale(1.25)`, transformOrigin: "50% 50%" }}>
           <Background scene={sceneName} frame={frame} night={night} images={backgrounds} details={line.details || []} />
+          <DoorOverlay door={line.door} t={t - line.start} night={night} />
         </AbsoluteFill>
         <div style={{
-          position: "absolute", left: charLeft, top: charTop, width: w, height: 900 * S,
-          transform: left ? "scaleX(-1)" : undefined,
+          position: "absolute", left: charLeft, top: charTop + liftY, width: w, height: 900 * S,
+          transform: left ? "scaleX(-1)" : undefined, ...glitch(actor),
         }}>
           {renderCharacter(actor, i, walk)}
         </div>
@@ -637,6 +691,7 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
     stage = (
       <AbsoluteFill style={{ transform: `translate(${shake.x}px, ${shake.y}px) scale(${z})`, transformOrigin: "50% 55%" }}>
         <Background scene={sceneName} frame={frame} night={night} images={backgrounds} details={line.details || []} />
+        <DoorOverlay door={line.door} t={t - line.start} night={night} />
         {people.map((p, i) => {
           const before = prevPeople.find(q => q.who === p.who);
           // Newcomers on the edges walk in from their side; a newcomer in the middle fades in and
@@ -657,7 +712,24 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
           let walk = moving ? Math.min(1, (1 - enter) * 4) : arrive < 1 ? Math.min(1, (1 - arrive) * 3) : 0;
           // The script moves this person: walks in from their side, walks off, or steps forward
           let moveX = 0, flip = facesLeft(p.who, i);
-          if (p.who === mover) {
+          let moveY = 0;
+          if (p.who === jumper) {
+            const side = i < cast.length / 2 ? -1 : 1;
+            if (moveKind === "jump") { const k = (moveT - 0.25) / 1.0; moveX = side * 900 * smooth(k); moveY = k > 0 && k < 1 ? -420 * Math.sin(Math.PI * k) : 0; flip = side < 0; }
+            if (moveKind === "climb") { const k = moveT / Math.max(1.2, moveDur); moveY = -1000 * smooth(k); walk = walkRamp(k); }
+          }
+          // Two people meet: a hug brings both together, a grab / push sends the doer over to the other
+          if (toucher && (p.who === toucher || p.who === touched)) {
+            const a = people.find(q => q.who === toucher), b = people.find(q => q.who === touched);
+            const gap = Math.abs(b.left - a.left) - (line.act.interact === "hug" ? 230 : 330);
+            const dir = Math.sign(b.left - a.left);
+            if (line.act.interact === "hug") moveX += (p.who === toucher ? dir : -dir) * Math.max(0, gap / 2) * touchK;
+            else if (p.who === toucher) moveX += dir * Math.max(0, gap) * touchK;
+            if (line.act.interact === "push" && p.who === touched) moveX += dir * 220 * smooth((t - line.start - 0.6) / 0.35);
+            if (line.act.interact === "fight") moveX += (p.who === toucher ? dir : -dir) * Math.max(0, gap / 2) * touchK + Math.sin(frame * 1.4) * 14;
+            walk = Math.max(walk, touchK > 0.05 && touchK < 0.95 ? 1 : 0);
+          }
+          if (p.who === mover && !jumper) {
             const side = i < cast.length / 2 ? -1 : 1;
             if (moveKind === "in") { const k = moveT / Math.min(1.5, moveDur * 0.7); moveX = side * 800 * (1 - smooth(k)); walk = Math.max(walk, walkRamp(k)); }
             if (moveKind === "out") { const k = (moveT - 0.3) / 1.8; moveX = side * 900 * smooth(k); if (k > 0 && k < 1) { walk = walkRamp(k); flip = side < 0; } }
@@ -665,14 +737,18 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
           }
           return (
             <div key={p.who} style={{
-              position: "absolute", left: pLeft + arriveX + moveX, top: top + rise, width: w, height: h, opacity,
-              transform: flip ? "scaleX(-1)" : undefined,
+              position: "absolute", left: pLeft + arriveX + moveX, top: top + rise + moveY, width: w, height: h, opacity,
+              transform: flip ? "scaleX(-1)" : undefined, ...glitch(p.who),
             }}>
               {renderCharacter(p.who, i, walk)}
             </div>
           );
         })}
         <VectorFront scene={sceneName} frame={frame} night={night} details={line.details || []} />
+        {toucher && line.act.interact === "fight" && touchK > 0.6 && (() => {
+          const a = people.find(q => q.who === toucher), b = people.find(q => q.who === touched);
+          return <FightCloud x={(a.head.x + b.head.x) / 2} y={a.head.y + 260} frame={frame} />;
+        })()}
         {nightOverlay}
       </AbsoluteFill>
     );
@@ -688,7 +764,9 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
       {line.light === "dark" && <AbsoluteFill style={{ backgroundColor: "#03040a", opacity: Math.min(0.82, (t - line.start) / 0.15) * (0.9 + 0.1 * Math.sin(frame * 0.7)) }} />}
       {line.light === "warm" && <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 40%, rgba(255,200,110,0.35), rgba(255,140,40,0.2))", mixBlendMode: "screen", opacity: Math.min(1, (t - line.start) / 0.8) }} />}
       {blackout > 0 && <AbsoluteFill style={{ backgroundColor: `rgba(0,0,0,${blackout})` }} />}
-      {line.prop && line.speaker !== "CARD" && (() => {
+      {line.chat && line.speaker !== "CARD" && <PhoneScreen chat={line.chat} t={t - line.start} />}
+      {line.prop && line.speaker !== "CARD" && !(line.chat && ["phone", "envelope"].includes(line.prop))
+        && !(line.door && line.prop === "door") && !(line.inCar && line.prop === "car") && (() => {
         // Where the object pops up: beside the character in a close shot (on the side they face),
         // between the two people in a two-shot, above whoever the line is about in a three-shot
         const until = next ? next.start : line.end + 0.3;

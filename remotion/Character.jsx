@@ -85,6 +85,10 @@ export const POSES = {
   crossed: { back: [12, 95], front: [-12, -95], backOnTop: true, noGesture: true, hands: ["fist", "fist"] },
   shrug: { back: [-60, -125], front: [60, 125], hands: ["open", "open"] },
   shock: { back: [-120, -170], front: [120, 170], noGesture: true, hands: ["open", "open"] },
+  // two people: arms round each other / reaching to grab / both hands shoving
+  hug: { back: [72, 104], front: [78, 98], backOnTop: true, noGesture: true, hands: ["open", "open"] },
+  reach: { back: [-4, 0], front: [86, 86], noGesture: true, hands: ["relaxed", "open"] },
+  push: { back: [78, 84], front: [84, 88], backOnTop: true, noGesture: true, hands: ["open", "open"] },
   worried: { back: [-155, 170], front: [4, 2], headTop: true, hands: ["open", "relaxed"] },
 };
 // Talking gesture the front arm drifts toward (forward and slightly up) - bent elbow, open hand
@@ -205,7 +209,7 @@ function eyeGeometry(cx, cy, rx, ry, inner, cut) {
   return { d: fmt(out), lid: hits.length === 2 ? hits : null };
 }
 
-function Eyes({ emotion, blinking, frame, phase, who, lookDown = 0 }) {
+function Eyes({ emotion, blinking, frame, phase, who, lookDown = 0, creepy = false }) {
   const arc = (d) => <path d={d} fill="none" stroke={INK} strokeWidth="9" strokeLinecap="round" />;
   if (blinking && emotion !== "relieved" && emotion !== "happy") {
     return <g>{[EYE_L, EYE_R].map(x => <path key={x} d={`M${x - 24} ${EYE_Y + 4} Q${x} ${EYE_Y + 14} ${x + 24} ${EYE_Y + 4}`} fill="none" stroke={INK} strokeWidth="8" strokeLinecap="round" />)}</g>;
@@ -227,7 +231,8 @@ function Eyes({ emotion, blinking, frame, phase, who, lookDown = 0 }) {
             <clipPath id={id}><path d={d} /></clipPath>
             <path d={d} fill="#fff" />
             <g clipPath={`url(#${id})`}>
-              <circle cx={px} cy={py} r={pr} fill={INK} />
+              {creepy && <circle cx={px} cy={py} r={pr * 1.9} fill="#FF2A2A" opacity={0.35 + 0.2 * Math.sin(frame * 0.3)} />}
+              <circle cx={px} cy={py} r={pr} fill={creepy ? "#D11414" : INK} />
               <circle cx={px + pr * 0.35} cy={py - pr * 0.4} r={Math.max(3, pr * 0.3)} fill="#fff" />
               {emotion === "crying" && <ellipse cx={x} cy={EYE_Y + ry * 0.85} rx={rx} ry={ry * 0.5} fill="#8FD3FF" opacity="0.75" />}
             </g>
@@ -452,6 +457,28 @@ HELD.dog = (a) => {
   );
 };
 
+HELD.cup = (a) => (
+  <g stroke={INK} strokeWidth="4" strokeLinejoin="round">
+    <path d="M-22 -30 L22 -30 L18 26 Q0 32 -18 26 Z" fill="#F4F0E6" />
+    <path d="M22 -18 Q40 -16 38 0 Q36 12 20 12" fill="none" strokeWidth="6" />
+    {[0, 1].map(i => <path key={i} d={`M${-8 + i * 14} ${-40 - ((a * 30 + i * 10) % 20)} q8 -10 0 -20`} fill="none" stroke="#bbb" strokeWidth="4" />)}
+  </g>
+);
+HELD.sandwich = () => (
+  <g stroke={INK} strokeWidth="4" strokeLinejoin="round">
+    <path d="M-36 -10 Q0 -40 36 -10 L36 18 L-36 18 Z" fill="#E8C27A" />
+    <path d="M-38 0 L38 0" stroke="#5DB65E" strokeWidth="8" />
+    <path d="M-36 6 L36 6" stroke="#D9574F" strokeWidth="6" />
+  </g>
+);
+HELD.notepad = (a) => (
+  <g stroke={INK} strokeWidth="4" strokeLinejoin="round">
+    <rect x="-30" y="-44" width="60" height="78" rx="4" fill="#FFFDF5" />
+    {[-30, -18, -6, 6].map((y, i) => <line key={y} x1="-20" x2={-20 + Math.min(40, Math.max(0, a * 30 - i * 30))} y1={y} y2={y} stroke="#2B5BA8" strokeWidth="4" />)}
+    <line x1="18" y1="20" x2="44" y2="-24" stroke="#2B5BA8" strokeWidth="7" />
+  </g>
+);
+
 // Arm angles [upper, forearm] for each way of holding something
 const HOLD_ARMS = {
   hug: [8, 112],    // an animal held against the chest
@@ -585,7 +612,7 @@ function Limb({ points, color, width }) {
  */
 export function Character({ who, frame, talk, emotion, hooded = false, gesture = talk, pose = null, prevPose = null,
   poseK = 1, voice = null, listening = false, seated = false, desk = false, lookOverride = null,
-  walk = 0, walkPhase = 0, since = 9, run = false, hold = null, holdStyle = "look", holdK = 0, position = null }) {
+  walk = 0, walkPhase = 0, since = 9, run = false, hold = null, holdStyle = "look", holdK = 0, position = null, posSince = 9 }) {
   // Body position from the narration: under:bed | behind:sofa | crouch | sitfloor | lie
   const [posKind, posObj] = String(position || "").split(":");
   // A series can tweak a character's look (skin, hair, clothes colours) without changing the design
@@ -607,9 +634,9 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
   // Fear: a small fast tremble on top of the weight shift
   const tremble = emotion === "scared" ? Math.sin(frame * 2.7 + phase) * 2.5 : 0;
   const shift = (seated ? 0 : Math.sin(frame / 90 + phase) * 5) + tremble;
-  const crouching = posKind === "crouch" || (posKind === "behind" && posObj !== "door");
+  const crouching = posKind === "crouch" || posKind === "bend" || (posKind === "behind" && posObj !== "door");
   const onFloor = posKind === "sitfloor";
-  const drop = seated ? SIT_DROP : crouching ? 230 : onFloor ? 320 : 0;
+  const drop = seated ? SIT_DROP : posKind === "bend" ? 150 : crouching ? 230 : onFloor ? 320 : 0;
 
   // Body language when a new line starts for this character (since = seconds into it):
   // a hop of surprise, a step back in fear, leaning in when angry, slumping when crying or relieved
@@ -625,6 +652,7 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
     if (emotion === "relieved") sink = 12 * Math.sin(Math.PI * Math.min(1, Math.max(0, since) / 0.9));
     if (emotion === "worried") lean = Math.sin(frame / 20 + phase) * 1.2;
     lean += look.stoop || 0; // elderly: a slight stoop
+    if (posKind === "bend") lean += 18;
   }
   // Walking: legs and arms swing, the body bobs (walk = 0..1 how much, walkPhase advances with time)
   const swing = Math.sin(walkPhase) * walk;
@@ -637,7 +665,9 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
   const emphasis = talk * level * Math.sin(frame * 0.18 + phase) * 3;
   const nodWave = Math.max(0, Math.sin(frame / 26 + phase * 3));
   const nod = listening ? Math.pow(nodWave, 12) * 7 : 0;
-  const headTilt = emphasis + ({ worried: -3, smug: 3, crying: -7, scared: -2, relieved: 5 }[emotion] || 0);
+  // creepy characters twitch their head now and then; bending down tips the head toward the floor
+  const twitch = look.creepy && (frame + (PHASE[who] || 0) * 20) % 67 < 4 ? (Math.floor(frame / 67) % 2 ? 26 : -22) : 0;
+  const headTilt = emphasis + twitch + (posKind === "bend" ? 16 : 0) + ({ worried: -3, smug: 3, crying: -7, scared: -2, relieved: 5 }[emotion] || 0);
 
   // Mouth follows the real voice; otherwise a speech-like rhythm
   const open = talk <= 0.05 ? 0 : talk * Math.min(1, level * 1.25);
@@ -669,7 +699,10 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
   // Holding something: the front arm reaches for it and brings it up / holds it out / carries it
   const holding = hold && HELD[hold] && holdK > 0;
   if (holding) {
-    const target = HOLD_ARMS[holdStyle] || HOLD_ARMS.look;
+    // eating / drinking: the hand goes up to the mouth and back down again
+    const bite = 0.5 + 0.5 * Math.sin(since * 2.4 - 1.2);
+    const target = holdStyle === "mouth" ? lerpArm(HOLD_ARMS.look, [24, 172], bite)
+      : HOLD_ARMS[holdStyle === "type" || holdStyle === "write" ? "look" : holdStyle] || HOLD_ARMS.look;
     // a little life in the held arm: it drifts as they breathe, and while walking a carried bag swings
     const drift = [Math.sin(frame / 30 + phase) * 2, Math.sin(frame / 24 + phase) * 3];
     const sw = holdStyle === "carry" ? -swing * 18 : 0;
@@ -689,7 +722,11 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
       // The object sits upright in the hand (slightly tilted toward the face when looked at),
       // grows in as the hand closes on it, and the fingers wrap over it
       const k = Math.min(1, Math.max(0, (holdK - 0.35) / 0.4));
-      const tilt = holdStyle === "look" ? -12 : holdStyle === "show" ? 6 : Math.sin(walkPhase) * walk * 10;
+      const tilt = holdStyle === "look" ? -12 : holdStyle === "show" ? 6
+        : holdStyle === "type" ? -12 + Math.sin(frame * 1.7) * 3 // thumbs tapping
+        : holdStyle === "write" ? -8 + Math.sin(frame * 0.9) * 2
+        : holdStyle === "mouth" ? -10 - 30 * (0.5 + 0.5 * Math.sin(since * 2.4 - 1.2))
+        : Math.sin(walkPhase) * walk * 10;
       return (
         <g>
           <Limb points={[[sx, sy], [ex, ey], [hx, hy]]} color={color} width={28} />
@@ -759,7 +796,7 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
           </g>
         )}
         <g transform={`translate(0 ${browLift})`}><Brows emotion={emotion} lift={0} /></g>
-        <Eyes emotion={emotion} blinking={blinking} frame={frame} phase={phase} who={who} lookDown={holding && holdStyle === "look" ? holdK : 0} />
+        <Eyes emotion={emotion} blinking={blinking} frame={frame} phase={phase} who={who} lookDown={holding && (holdStyle === "look" || holdStyle === "type" || holdStyle === "write") ? holdK : posKind === "bend" ? 1 : 0} creepy={!!look.creepy} />
         {look.glasses && (
           <g fill="none" stroke={INK} strokeWidth="8">
             <circle cx={EYE_L} cy={EYE_Y} r="40" />
@@ -814,7 +851,15 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
           const p = (frame % 60) / 60;
           return <ellipse cx={262 + p * 60} cy={300 - p * 30} rx={14 + p * 16} ry={10 + p * 10} fill="#fff" stroke={INK} strokeWidth="4" opacity={0.9 * (1 - p)} />;
         })()}
-        {open > 0.08 ? <OpenMouth emotion={emotion} open={Math.min(1, open)} /> : <ClosedMouth emotion={emotion} />}
+        {open > 0.08 ? <OpenMouth emotion={emotion} open={Math.min(1, open)} />
+          : look.creepy && ["neutral", "happy", "smug", "angry"].includes(emotion) ? (
+            // a smile that is too wide, with too many teeth
+            <g>
+              <path d={`M${MX - 70} ${MY - 14} Q${MX} ${MY + 46} ${MX + 70} ${MY - 14} Q${MX} ${MY + 18} ${MX - 70} ${MY - 14} Z`} fill="#fff" stroke={INK} strokeWidth="6" strokeLinejoin="round" />
+              {[-48, -28, -8, 12, 32, 52].map(dx => <line key={dx} x1={MX + dx} y1={MY - 4} x2={MX + dx} y2={MY + 18} stroke={INK} strokeWidth="3" />)}
+            </g>
+          ) : <ClosedMouth emotion={emotion} />}
+        {look.creepy && <ellipse cx="210" cy="230" rx="140" ry="150" fill="#8FA3B8" opacity="0.16" />}
         {hooded && (
           <g>
             <circle cx="200" cy="210" r="150" fill="rgba(0,0,0,0.55)" />
@@ -826,6 +871,15 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
   );
 
   // Lying under a bed / table / car: only the head and hands peek out of the dark gap below it
+  if (posKind === "peek") {
+    return (
+      <svg viewBox="0 0 400 900" width="100%" height="100%" style={{ overflow: "visible" }}>
+        <g transform={`translate(200 ${760 + Math.sin(frame * 0.07) * 6}) rotate(${180 + Math.sin(frame * 0.05) * 6}) scale(${headScale * 1.15}) translate(-200 -210)`}>{headInner}</g>
+        {[-120, 120].map(dx => <ellipse key={dx} cx={200 + dx} cy="600" rx="34" ry="22" fill={skin} stroke={INK} strokeWidth="5" />)}
+      </svg>
+    );
+  }
+
   if (posKind === "under") {
     const heldEl = hold && HELD[hold] && holdK > 0 ? HELD[hold](since) : null;
     return (
@@ -849,7 +903,7 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
     <svg viewBox="0 0 400 900" width="100%" height="100%" style={{ overflow: "visible" }}>
       <g transform={size !== 1 ? `translate(200 858) scale(${size}) translate(-200 -858)` : undefined}>
       <ellipse cx={200 + step} cy="858" rx={110 - hop * 0.8} ry="16" fill="rgba(0,0,0,0.25)" />
-      <g transform={posKind === "lie" ? "translate(0 250) rotate(-90 200 540)" : `translate(${step} ${-hop}) rotate(${lean} 200 850)`}>
+      <g transform={posKind === "lie" ? `translate(0 ${250 * ease(posSince / 0.45)}) rotate(${-90 * ease(posSince / 0.45)} 200 540)` : `translate(${step} ${-hop}) rotate(${lean} 200 850)`}>
       {seated && (
         <g stroke={INK} strokeWidth="6" strokeLinejoin="round">
           {/* office chair */}

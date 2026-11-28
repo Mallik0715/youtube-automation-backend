@@ -1,6 +1,6 @@
 const fs = require("fs");
 const path = require("path");
-const { segmentDetails, stickyBefore, lineLight, lineMove, linePosition, lineFeet } = require("./sceneDetails");
+const { segmentDetails, stickyBefore, lineLight, lineMove, linePosition, lineFeet, lineActions, lineMessage } = require("./sceneDetails");
 
 // Series scripts live in series/ (hand-written .js files, or .json files saved by the series writer page).
 // series/queue.json is the upload order (file names). Progress is tracked by series id, so series can be
@@ -318,11 +318,29 @@ function buildPart(series, partIndex, branch = null) {
 
   // Body positions from the narration ("slid under the bed"...): kept on the following lines in the same
   // place until the narration gets them out again. Lines about feet get a feet close-up.
-  let positions = {}, place = null, lastFeet = null;
+  let positions = {}, place = null, lastFeet = null, door = null, chat = [], lastSender = null, inCar = false;
   for (const l of lines) {
-    if (l.scene !== place) { positions = {}; place = l.scene; lastFeet = null; }
+    if (l.scene !== place) { positions = {}; place = l.scene; lastFeet = null; door = null; chat = []; inCar = false; }
     const actor = l.focus || (l.speaker !== "N" && l.speaker !== "V" && l.speaker !== "CARD" ? l.speaker : null);
-    const pos = linePosition(l.text);
+    // Actions: doors, bending down, jumping, hugging, eating, driving... (services/sceneDetails.js)
+    const act = l.speaker === "CARD" ? {} : lineActions(l.text);
+    l.act = act;
+    // A door, once mentioned, stays in the room - open or shut
+    if (act.door) door = { state: act.door === "close" ? "closed" : act.door === "open" ? "open" : (door?.state || "closed"), action: act.door };
+    l.door = door ? { ...door, action: act.door || null } : null;
+    // Text messages appear on a phone screen; earlier messages in the same place stay in the chat
+    const msg = l.speaker === "CARD" ? null : lineMessage(l.text, l.via, l.viaName);
+    if (msg) {
+      const from = msg.from || lastSender || "Unknown";
+      lastSender = from;
+      chat = [...chat, { from, text: msg.text }].slice(-4);
+      l.chat = chat;
+    }
+    // In a car until they get out (drives the car shot)
+    if (act.drive) inCar = true;
+    if (act.leaveCar) inCar = false;
+    l.inCar = inCar;
+    const pos = act.fall ? { position: "lie" } : linePosition(l.text);
     if (actor && pos.position) positions = { ...positions, [actor]: pos.position };
     if (actor && pos.clear && positions[actor]) { positions = { ...positions }; delete positions[actor]; }
     l.positions = positions;
