@@ -53,6 +53,17 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg espeak-ng
 
+      # Backup voices, used if edge-tts is unreachable (same as the YouTube workflow)
+      - name: Install Kokoro backup voices
+        continue-on-error: true
+        run: pip install torch --index-url https://download.pytorch.org/whl/cpu && pip install "kokoro>=0.9.4" soundfile
+
+      - name: Cache Kokoro voice model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: kokoro-82m-v1
+
       - name: Install Remotion browser
         run: npx remotion browser ensure
 
@@ -60,7 +71,14 @@ jobs:
         env:
           INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
-        run: npm run series -- "${{ inputs.series }}" --part "${{ inputs.part }}" --instagram-only
+        # Up to 3 tries if the voice service or Instagram has a bad moment
+        run: |
+          for try in 1 2 3; do
+            npm run series -- "${{ inputs.series }}" --part "${{ inputs.part }}" --instagram-only && exit 0
+            echo "Attempt $try failed - waiting 3 minutes before retrying"
+            sleep 180
+          done
+          exit 1
 
       - name: Save the Reel in the progress
         run: |
