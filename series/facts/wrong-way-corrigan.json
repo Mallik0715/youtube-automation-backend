@@ -1,0 +1,146 @@
+{
+  "id": "fact-wrong-way-corrigan",
+  "kind": "fact",
+  "title": "The Pilot Who Flew The Wrong Way",
+  "interactive": false,
+  "branching": false,
+  "description": "A pilot was denied permission to fly the Atlantic, so he took off from New York and flew straight to Ireland.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#aviation",
+    "#history",
+    "#pilot"
+  ],
+  "tags": [
+    "Wrong Way Corrigan",
+    "aviation history",
+    "1938 pilot",
+    "Atlantic flight",
+    "funny history"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Douglas Corrigan",
+      "role": "Pilot",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "jacket",
+        "topColor": "brown",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": [
+          "cap"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Douglas Corrigan"
+  },
+  "looks": {
+    "A": {
+      "name": "Douglas Corrigan",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#5A341A",
+      "shirtDark": "#462914",
+      "sleeve": "#5A341A",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#3b2211",
+      "overalls": "#8A9099",
+      "accent": "#5A341A",
+      "top": "jacket",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": "#3f2412",
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Pilot Who Flew The Wrong Way",
+      "hook": "He flew across the Atlantic *by mistake*!",
+      "segments": [
+        {
+          "scene": "street",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "On July seventeenth, nineteen thirty-eight, pilot Douglas Corrigan was refused permission to fly across the Atlantic in his old, modified plane.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He filed a flight plan from New York to California instead.",
+              "emotion": "neutral",
+              "focus": "A",
+              "sfx": "footsteps"
+            },
+            {
+              "speaker": "N",
+              "text": "He took off from New York and flew east instead, for about twenty-eight hours.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "He landed in Dublin, Ireland.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He said he had misread his compass and flown the wrong way by mistake.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He never admitted otherwise.",
+              "emotion": "smug",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Back in New York he got a ticker-tape parade and the nickname Wrong Way Corrigan.",
+              "emotion": "happy",
+              "focus": "A",
+              "sfx": "boom"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

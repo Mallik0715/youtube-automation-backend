@@ -1,0 +1,237 @@
+{
+  "id": "fact-landfill-bitcoin",
+  "kind": "fact",
+  "title": "The Million Dollar Trash",
+  "interactive": false,
+  "branching": false,
+  "description": "James Howells accidentally threw away a hard drive containing thousands of bitcoin, and the city council refuses to let him search the landfill.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#bitcoin",
+    "#crypto",
+    "#wales"
+  ],
+  "tags": [
+    "bitcoin hard drive landfill",
+    "James Howells bitcoin",
+    "lost bitcoin wales",
+    "newport landfill bitcoin",
+    "crypto lost keys"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "James Howells",
+      "role": "IT worker",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "hoodie",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": []
+      }
+    },
+    {
+      "code": "B",
+      "name": "Council Worker",
+      "role": "City Official",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "broad",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "grey",
+        "top": "suit",
+        "topColor": "black",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": [
+          "glasses"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "James Howells",
+    "B": "Council Worker"
+  },
+  "looks": {
+    "A": {
+      "name": "James Howells",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#8A9099",
+      "accent": "#3E6FB0",
+      "top": "hoodie",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Council Worker",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "broad",
+      "skin": "#F4CFAE",
+      "hair": "#B9BCC4",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#1E1E22",
+      "shirtDark": "#17171b",
+      "sleeve": "#1E1E22",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#141416",
+      "overalls": "#1E1E22",
+      "accent": "#1E1E22",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Million Dollar Trash",
+      "hook": "An IT worker *threw away* a hard drive worth millions.",
+      "segments": [
+        {
+          "scene": "home",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "An IT worker threw away a hard drive holding thousands of bitcoin.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In 2013 in Newport, Wales, James Howells cleared his desk.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He tossed out an old hard drive.",
+              "emotion": "neutral",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "On it were the keys to about 8,000 bitcoin he mined in 2009.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The drive went straight to the city landfill.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Bitcoin's price soared.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The coins became worth hundreds of millions of dollars.",
+              "emotion": "crying",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "office",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "For years he asked the city council for permission to dig through the landfill.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The council refused.",
+              "emotion": "neutral",
+              "focus": "B",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "Just like deleting a file you can never download again.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "His fortune is buried under tons of trash.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He still cannot get his hard drive back.",
+              "emotion": "crying",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

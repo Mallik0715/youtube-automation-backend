@@ -1,0 +1,160 @@
+{
+  "id": "fact-molasses-flood",
+  "kind": "fact",
+  "title": "The Deadly Boston Syrup Wave",
+  "interactive": false,
+  "branching": false,
+  "description": "In 1919, a massive tank burst in Boston, unleashing a deadly wave of molasses that changed building laws forever.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#boston"
+  ],
+  "tags": [
+    "boston molasses disaster",
+    "1919 history",
+    "strange historical events",
+    "molasses flood",
+    "building safety laws"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Narrator",
+      "role": "Observer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "tan",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Narrator"
+  },
+  "looks": {
+    "A": {
+      "name": "Narrator",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#D9A27A",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#1E1E22",
+      "accent": "#3E6FB0",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Deadly Boston Syrup Wave",
+      "hook": "A terrifying *molasses wave* flooded Boston streets!",
+      "segments": [
+        {
+          "scene": "street",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "A huge tank holding about 2.3 million gallons of molasses burst in Boston's North End.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "On January 15, 1919, a wave of molasses up to about 25 feet high rushed through the streets.",
+              "emotion": "scared",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It moved at about 35 miles an hour, knocking buildings off their foundations.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "The powerful wave even bent the elevated railway.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "21 people died and about 150 were hurt in the disaster.",
+              "emotion": "crying",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "As the evening cooled, the molasses got thicker, which made rescue harder.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Think of it like cold honey versus warm honey.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "A court later found the tank was unsafe, leading to stricter building rules.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "People said the area smelled of molasses on hot days for decades.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "That is how a sticky sweet wave made history.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

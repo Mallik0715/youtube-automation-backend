@@ -1,0 +1,176 @@
+{
+  "id": "fact-first-computer-bug",
+  "kind": "fact",
+  "title": "The First Real Computer Bug",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how a literal moth trapped inside the Harvard Mark II computer made computer history in 1947.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#science",
+    "#computer"
+  ],
+  "tags": [
+    "first computer bug",
+    "Grace Hopper",
+    "Harvard Mark II",
+    "moth in computer",
+    "Smithsonian museum"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Grace Hopper",
+      "role": "Computer Pioneer",
+      "look": {
+        "age": "adult",
+        "gender": "female",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": [
+          "glasses"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Grace Hopper"
+  },
+  "looks": {
+    "A": {
+      "name": "Grace Hopper",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#8A9099",
+      "accent": "#F2F2F2",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The First Real Computer Bug",
+      "hook": "A real insect caused the *first* computer bug.",
+      "segments": [
+        {
+          "scene": "lab",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "A real insect caused the first computer bug.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "pop"
+            },
+            {
+              "speaker": "N",
+              "text": "On September ninth, 1947, at Harvard University, the Mark II computer kept making errors.",
+              "emotion": "worried",
+              "focus": "A",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "Operators searched inside the machine.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "They found a real moth stuck in one of its relays.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The team taped the moth into the logbook with a note.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The note said: First actual case of bug being found.",
+              "emotion": "smug",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Computer pioneer Grace Hopper's team told this story often.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The word bug for a problem already existed.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "This discovery made the term famous worldwide.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, the historic logbook page was preserved.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Today, that exact page with the moth is kept in the Smithsonian museum.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "That is how a tiny moth became a legendary computer bug.",
+              "emotion": "smug",
+              "focus": "A",
+              "sfx": "boom"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

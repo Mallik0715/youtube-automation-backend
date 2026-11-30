@@ -1,0 +1,155 @@
+{
+  "id": "fact-trojan-room-coffee",
+  "kind": "fact",
+  "title": "The First Webcam Watched Coffee",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how Cambridge researchers created the world's first webcam in 1991 just to check if the coffee pot was empty.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#tech",
+    "#coffee"
+  ],
+  "tags": [
+    "first webcam",
+    "coffee pot camera",
+    "cambridge university",
+    "1991 history",
+    "world wide web"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Researcher",
+      "role": "Computer researcher",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": [
+          "glasses"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Researcher"
+  },
+  "looks": {
+    "A": {
+      "name": "Researcher",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#8A9099",
+      "accent": "#3E6FB0",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The First Webcam Watched Coffee",
+      "hook": "The very first *webcam* only watched a *coffee pot*.",
+      "segments": [
+        {
+          "scene": "lab",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "The very first webcam only watched a coffee pot.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In 1991, at the Cambridge University computer lab, researchers kept walking to the Trojan Room coffee pot and finding it empty.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "A",
+              "text": "Walked to the empty coffee pot and sighed.",
+              "emotion": "crying",
+              "sfx": "footsteps"
+            },
+            {
+              "speaker": "N",
+              "text": "They pointed a camera at it and wrote a program to show a small picture of the pot on their screens, updated a few times a minute.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "A",
+              "text": "Typed code on the computer keyboard.",
+              "emotion": "happy"
+            },
+            {
+              "speaker": "N",
+              "text": "In 1993 it was put on the World Wide Web and people around the world watched a coffee pot.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It is often called the first webcam.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "When it was switched off in 2001 the coffee pot was sold on eBay.",
+              "emotion": "smug",
+              "focus": "A",
+              "sfx": "pop"
+            },
+            {
+              "speaker": "N",
+              "text": "And that is how the internet learned to watch a daily brew.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

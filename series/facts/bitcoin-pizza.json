@@ -1,0 +1,169 @@
+{
+  "id": "fact-bitcoin-pizza",
+  "kind": "fact",
+  "title": "The Most Expensive Pizzas Ever",
+  "interactive": false,
+  "branching": false,
+  "description": "In 2010, a programmer traded 10,000 Bitcoin for two Papa John's pizzas, creating the most expensive meal in history.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#bitcoin",
+    "#pizzaday",
+    "#history"
+  ],
+  "tags": [
+    "bitcoin pizza day",
+    "laszlo hanyecz",
+    "first bitcoin purchase",
+    "crypto history",
+    "10000 bitcoin pizza"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Laszlo Hanyecz",
+      "role": "Programmer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": [
+          "glasses"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Laszlo Hanyecz"
+  },
+  "looks": {
+    "A": {
+      "name": "Laszlo Hanyecz",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#8A9099",
+      "accent": "#3E6FB0",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Most Expensive Pizzas Ever",
+      "hook": "Two pizzas for *10,000* Bitcoin!",
+      "segments": [
+        {
+          "scene": "home",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Two pizzas for ten thousand Bitcoin!",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "In twenty ten, programmer Laszlo Hanyecz in Florida offered ten thousand Bitcoin on an online forum.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Someone accepted the offer.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Two pizzas from Papa John's were delivered straight to him.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "knock"
+            },
+            {
+              "speaker": "N",
+              "text": "This was the first time Bitcoin ever bought a real thing.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "At the time, the Bitcoin was worth about forty-one dollars.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, it worked.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, years later those exact coins were worth hundreds of millions of dollars.",
+              "emotion": "crying",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It is like trading a paperclip for a rocket ship, just to buy lunch.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Now, May twenty-second is celebrated worldwide as Bitcoin Pizza Day.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "That is one expensive crust.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
