@@ -1,6 +1,7 @@
 import React from "react";
 import { Img, staticFile } from "remotion";
 import { VECTOR_SCENES, VectorBack } from "./Scenes";
+import { THREE_SCENES } from "./three";
 
 // Flat cartoon scenes drawn in code (1080x1920). Floor starts at FLOOR_Y; characters stand on it.
 // Scene names must match SCENES in services/dialogueScriptService.js.
@@ -946,11 +947,15 @@ function Weather({ scene, night, frame }) {
 export const backgroundKey = (scene, night) => `${scene}${night ? "_night" : ""}`;
 
 /**
+ * @param threeScenes - scenes to draw in 3D (remotion/three) instead of 2D, e.g. ["street"]
  * @param images - keys of the painted backgrounds available in assets/backgrounds (passed in by the renderer).
  *   Uses the exact image if there is one; at night falls back to the day image darkened; otherwise the
  *   code-drawn scene. Returns whether the night lighting is already baked in (so no extra overlay is needed).
  */
-export function Background({ scene, frame, night = false, images = [], details = [] }) {
+export function Background({ scene, frame, night = false, images = [], details = [], threeScenes = [] }) {
+  // 3D version (remotion/three), only when this render switched it on for the scene
+  const Three = threeScenes.includes(scene) && THREE_SCENES[scene];
+  if (Three) return <Three frame={frame} night={night} details={details} />;
   // Flat drawn locations (remotion/Scenes.jsx) match the characters, so they win over painted images
   if (VECTOR_SCENES[scene]) return <VectorBack scene={scene} frame={frame} night={night} details={details} />;
   const key = backgroundKey(scene, night);

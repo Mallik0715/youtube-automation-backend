@@ -25,3 +25,6 @@ web/dist/
 
 # Local Kokoro backup voice (Python 3.12 venv)
 .kokoro-venv/
+
+# 3D world assets (CC0, downloaded by npm run fetch:world)
+assets/world/

@@ -24,7 +24,64 @@ const demo = demoLines.map(l => {
   return { ...l, start, end };
 });
 
+// 3D street test (npm run test:3d): day, golden hour, then night, with the street drawn in three.js
+const demo3dLines = [
+  { speaker: "A", emotion: "neutral", text: "This street looked normal the first time I walked it." },
+  { speaker: "B", emotion: "worried", text: "Then why does the bakery sign keep changing?" },
+  { speaker: "A", emotion: "surprised", text: "Wait. Look at the sky.", details: ["sunset"] },
+  { speaker: "B", emotion: "worried", text: "It is getting dark way too fast.", night: true },
+  { speaker: "A", emotion: "smug", text: "Every light on this street just turned on at once.", night: true },
+];
+let t3 = 0.2;
+const demo3d = demo3dLines.map(l => {
+  const start = t3;
+  const end = start + l.text.split(" ").length * 0.38;
+  t3 = end + 0.3;
+  return { ...l, start, end };
+});
+
+// Full 3D world test (npm run test:world): every set kind, the car, day / sunset / night, close-ups and movement
+const storyLines = [
+  { speaker: "N", focus: "A", cast: ["A"], scene: "street", emotion: "neutral", text: "Every morning the sheriff parked his car on Main Street." },
+  { speaker: "A", cast: ["A", "B"], scene: "street", emotion: "worried", text: "Something about this town feels wrong today." },
+  { speaker: "B", cast: ["A", "B"], scene: "street", emotion: "smug", text: "You say that every single day, sheriff." },
+  { speaker: "N", cast: ["A", "B"], scene: "road", inCar: true, details: ["sheriff"], emotion: "neutral", text: "So he drove out past the fields toward the old tree." },
+  { speaker: "A", cast: ["A", "B"], scene: "road", inCar: true, details: ["sheriff"], emotion: "surprised", text: "Hold on. Did you see that?" },
+  { speaker: "N", focus: "B", cast: ["A", "B"], scene: "park", details: ["sunset"], emotion: "neutral", move: "in", text: "By sunset they reached the park." },
+  { speaker: "B", cast: ["A", "B"], scene: "park", details: ["sunset"], emotion: "happy", text: "It is just a tree. Relax." },
+  { speaker: "N", focus: "B", cast: ["B"], scene: "bedroom", night: true, emotion: "worried", text: "That night, Leo could not sleep." },
+  { speaker: "B", cast: ["B"], scene: "bedroom", night: true, emotion: "scared", positions: { B: "crouch" }, text: "Who is knocking at this hour?" },
+  { speaker: "N", focus: "A", cast: ["A"], scene: "controlroom", night: true, emotion: "scared", prop: "radio", text: "In the basement, the radio turned on by itself." },
+];
+let ts = 0.2;
+const story = storyLines.map(l => {
+  const start = ts;
+  const end = start + l.text.split(" ").length * 0.38;
+  ts = end + 0.3;
+  return { ...l, start, end };
+});
+const storyLooks = { A: { hat: "cowboy", mustache: true, sunglasses: true, shirt: "#c8b48a", sleeve: "#c8b48a", pants: "#5a4a3a", hairStyle: "bald" } };
+
 export const Root = () => (
+  <>
+  <Composition
+    id="Story3DTest"
+    component={Skit}
+    fps={FPS}
+    width={1080}
+    height={1920}
+    durationInFrames={Math.ceil((ts + 0.5) * FPS)}
+    defaultProps={{ scene: "street", lines: story, durationSeconds: ts + 0.5, audio: null, world3d: true, looks: storyLooks }}
+  />
+  <Composition
+    id="Street3DTest"
+    component={Skit}
+    fps={FPS}
+    width={1080}
+    height={1920}
+    durationInFrames={Math.ceil((t3 + 0.5) * FPS)}
+    defaultProps={{ scene: "street", lines: demo3d, durationSeconds: t3 + 0.5, audio: null, threeScenes: ["street"] }}
+  />
   <Composition
     id="Skit"
     component={Skit}
@@ -37,4 +94,5 @@ export const Root = () => (
       durationInFrames: Math.max(FPS, Math.ceil(props.durationSeconds * FPS)),
     })}
   />
+  </>
 );

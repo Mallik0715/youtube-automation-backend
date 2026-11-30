@@ -6,6 +6,7 @@ import { Prop } from "./Props";
 import { VECTOR_SCENES, VectorFront } from "./Scenes";
 import { DoorOverlay, PhoneScreen, PeekShot, CarShot, FightCloud } from "./Actions";
 import { loadFont } from "@remotion/google-fonts/Montserrat";
+import { World3D } from "./world/World3D";
 
 // Character placement (px on the 1080x1920 canvas). The SVG is 400x900 units, feet at y=868.
 const FEET_Y = FLOOR_Y + 330;
@@ -25,11 +26,11 @@ const VOICE_COLORS = { radio: "#7CFF6B", robot: "#5CE1E6" };
 // (Linux has no Arial Black and fell back to a thin font)
 const { fontFamily: MONTSERRAT } = loadFont("normal", { weights: ["900"], subsets: ["latin"] });
 const FONT = `${MONTSERRAT}, "Arial Black", "Segoe UI Black", sans-serif`;
-const DEFAULT_CAST = ["A", "B"];
-const PHASES = { A: 0, B: 1.6, C: 3.1, D: 0.8, E: 2.4, F: 4 };
+export const DEFAULT_CAST = ["A", "B"];
+export const PHASES = { A: 0, B: 1.6, C: 3.1, D: 0.8, E: 2.4, F: 4 };
 // Objects a person holds instead of showing in a bubble: prop name -> [drawing in Character.jsx, how it's held]
 //   look = up in front of them, looking at it · show = held out · carry = hanging at their side
-const HOLDABLE = {
+export const HOLDABLE = {
   phone: ["phone", "look"], envelope: ["note", "look"], photo: ["photo", "look"], exam: ["exam", "look"],
   bill: ["bill", "look"], newspaper: ["newspaper", "look"], microphone: ["mic", "look"], radio: ["radio", "look"],
   cash: ["cash", "show"], key: ["key", "show"], gift: ["gift", "show"], coconut: ["coconut", "show"],
@@ -90,11 +91,11 @@ function FeetShot({ feet, look, who, t, frame, night }) {
 }
 
 // eating, drinking, typing, writing: [item drawn in Character.jsx, how it's held]
-const USE_ITEMS = { eat: ["sandwich", "mouth"], drink: ["cup", "mouth"], type: ["phone", "type"], write: ["notepad", "write"] };
-const SHOW_VERBS = /\b(handed|hands|gave|give|gives|offered|held out|holds out|showed|threw|paid|slipped|put)\b/i;
-const CARRYING = /\b(holding|held|carrying|carried|in (his|her|their) arms|hugging|hugged|picked up|cradling)\b/i;
-const LOOK_VERBS =/\b(read|reads|reading|counted|counting|stared at|looked at|checked|opened)\b/i;
-const smooth = (k) => 0.5 - 0.5 * Math.cos(Math.PI * Math.min(1, Math.max(0, k)));
+export const USE_ITEMS = { eat: ["sandwich", "mouth"], drink: ["cup", "mouth"], type: ["phone", "type"], write: ["notepad", "write"] };
+export const SHOW_VERBS = /\b(handed|hands|gave|give|gives|offered|held out|holds out|showed|threw|paid|slipped|put)\b/i;
+export const CARRYING = /\b(holding|held|carrying|carried|in (his|her|their) arms|hugging|hugged|picked up|cradling)\b/i;
+export const LOOK_VERBS =/\b(read|reads|reading|counted|counting|stared at|looked at|checked|opened)\b/i;
+export const smooth = (k) => 0.5 - 0.5 * Math.cos(Math.PI * Math.min(1, Math.max(0, k)));
 
 function layoutFor(cast) {
   const layout = LAYOUTS[Math.min(3, Math.max(1, cast.length))];
@@ -111,9 +112,9 @@ function layoutFor(cast) {
 }
 
 // Who acts out a line: the speaker, or for narrator lines ("N") the character the camera focuses on
-const actorOf = (l) => (l.speaker === "N" ? l.focus || null : l.speaker);
+export const actorOf = (l) => (l.speaker === "N" ? l.focus || null : l.speaker);
 
-function talkAmount(lines, who, t) {
+export function talkAmount(lines, who, t) {
   for (const l of lines) {
     if (l.speaker === who && t >= l.start && t <= l.end) {
       return Math.max(0, Math.min(1, (t - l.start) / EASE, (l.end - t) / EASE));
@@ -123,21 +124,21 @@ function talkAmount(lines, who, t) {
 }
 
 // Latest line this character has started, or their first upcoming one
-function stateLine(lines, who, t) {
+export function stateLine(lines, who, t) {
   const own = lines.filter(l => actorOf(l) === who);
   const started = own.filter(l => l.start <= t);
   return started.length ? started[started.length - 1] : own[0];
 }
 
 // Hooded until the hooded line (current or next one of theirs) is over
-function isHooded(lines, who, t) {
+export function isHooded(lines, who, t) {
   const next = lines.find(l => actorOf(l) === who && l.end >= t);
   return !!next?.hooded;
 }
 
 // Slower ease for arm gestures than for the mouth, so arms glide instead of snapping
 const GESTURE_EASE = 0.3;
-function gestureAmount(lines, who, t) {
+export function gestureAmount(lines, who, t) {
   for (const l of lines) {
     if (actorOf(l) === who && t >= l.start - GESTURE_EASE && t <= l.end + GESTURE_EASE) {
       const k = Math.min(1, (t - (l.start - GESTURE_EASE)) / GESTURE_EASE, (l.end + GESTURE_EASE - t) / GESTURE_EASE);
@@ -147,15 +148,15 @@ function gestureAmount(lines, who, t) {
   return 0;
 }
 
-const castOf = (l) => l.cast || DEFAULT_CAST;
+export const castOf = (l) => l.cast || DEFAULT_CAST;
 // Same background and lighting
-const samePlace = (a, b) => !!a && !!b && a.scene === b.scene && !!a.night === !!b.night;
+export const samePlace = (a, b) => !!a && !!b && a.scene === b.scene && !!a.night === !!b.night;
 // Same place and same people on screen -> the camera can glide; otherwise it's a new scene
-const sameSetting = (a, b, scene) =>
+export const sameSetting = (a, b, scene) =>
   !!a && !!b && (a.scene || scene) === (b.scene || scene) && !!a.night === !!b.night && castOf(a).join() === castOf(b).join();
 
 // First line index of the run of lines sharing line i's setting
-function settingStart(lines, i, scene) {
+export function settingStart(lines, i, scene) {
   let j = i;
   while (j > 0 && sameSetting(lines[j - 1], lines[j], scene)) j--;
   return j;
@@ -195,7 +196,7 @@ function autoPose(line, i) {
   }
 }
 
-function poseState(lines, who, t) {
+export function poseState(lines, who, t) {
   const own = [];
   lines.forEach((l, i) => { if (actorOf(l) === who) own.push(i); });
   const started = own.filter(i => lines[i].start <= t);
@@ -210,7 +211,7 @@ function poseState(lines, who, t) {
   };
 }
 
-function currentLineIndex(lines, t) {
+export function currentLineIndex(lines, t) {
   let idx = 0;
   lines.forEach((l, i) => { if (l.start <= t) idx = i; });
   return idx;
@@ -224,7 +225,7 @@ function shakeOffset(line, t, strength = 22) {
   return { x: Math.sin(k * 90) * amp, y: Math.cos(k * 70) * amp * 0.7 };
 }
 
-function Captions({ lines, t, frame, fps }) {
+function Captions({ lines, t, frame, fps, words: perCaption = WORDS_PER_CAPTION }) {
   const line = lines.find(l => l.speaker !== "CARD" && !l.choice && t >= l.start && t <= l.end + 0.15);
   if (!line) return null;
 
@@ -243,7 +244,7 @@ function Captions({ lines, t, frame, fps }) {
   words.forEach((w, i) => {
     cur.push(i);
     if (/[.,!?;:…]$/.test(w)) { chunks.push(cur); cur = []; return; }
-    if (cur.length === WORDS_PER_CAPTION) {
+    if (cur.length === perCaption) {
       // Don't leave "the" / "a" / "to"... dangling at the end of a chunk: carry it over to the next
       const tail = cur.length > 1 && SMALL_WORDS.has(words[cur[cur.length - 1]].toLowerCase()) ? cur.pop() : null;
       chunks.push(cur);
@@ -463,7 +464,7 @@ function ChoiceCard({ line, t, frame, fps }) {
  *   mouth: voice loudness per frame (0..1) for real lip sync. backgrounds: painted background keys available.
  *   audio: optional file in the public dir, for previewing with sound in Remotion Studio
  */
-export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgrounds = [], looks = null }) {
+export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgrounds = [], looks = null, threeScenes = [], world3d = false }) {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
@@ -610,7 +611,8 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
   };
 
   const bakedNight = !VECTOR_SCENES[sceneName] && backgrounds.includes(backgroundKey(sceneName, night));
-  const overlay = NIGHT_OVERLAY[sceneName] ?? 0.3;
+  // 3D scenes light their own night, so they only need a touch of darkening to sit the characters in it
+  const overlay = threeScenes.includes(sceneName) ? 0.12 : NIGHT_OVERLAY[sceneName] ?? 0.3;
   const nightOverlay = night && !bakedNight && (
     <AbsoluteFill style={{
       background: `radial-gradient(ellipse at 50% 60%, rgba(30,40,90,${overlay * 0.6}) 0%, rgba(8,10,30,${Math.min(0.9, overlay * 1.5)}) 100%)`,
@@ -618,9 +620,16 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
     }} />
   );
 
-  let stage;
   const hiderUnder = Object.entries(line.positions || {}).find(([w, ps]) => String(ps).startsWith("under") && w !== actorOf(line));
-  if (line.act?.bend && hiderUnder && cast.includes(actorOf(line))) {
+  let stage;
+  if (world3d) {
+    // the whole stage in 3D (remotion/world): set, cast and camera from the script
+    stage = (
+      <AbsoluteFill>
+        <World3D lines={lines} scene={scene} frame={frame} fps={fps} looks={looks} mouth={mouth} />
+      </AbsoluteFill>
+    );
+  } else if (line.act?.bend && hiderUnder && cast.includes(actorOf(line))) {
     // "something started bending down to look underneath": its face appears at the edge of the bed
     stage = (
       <PeekShot t={t - line.start} night={night}>
@@ -671,7 +680,7 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
     stage = (
       <AbsoluteFill style={{ transform: `translate(${shake.x}px, ${shake.y}px) scale(${z})`, transformOrigin: "50% 45%" }}>
         <AbsoluteFill style={{ transform: `translateX(${(left ? -110 : 110) - forward * track}px) scale(1.25)`, transformOrigin: "50% 50%" }}>
-          <Background scene={sceneName} frame={frame} night={night} images={backgrounds} details={line.details || []} />
+          <Background scene={sceneName} frame={frame} night={night} images={backgrounds} details={line.details || []} threeScenes={threeScenes} />
           <DoorOverlay door={line.door} t={t - line.start} night={night} />
         </AbsoluteFill>
         <div style={{
@@ -690,7 +699,7 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
   } else {
     stage = (
       <AbsoluteFill style={{ transform: `translate(${shake.x}px, ${shake.y}px) scale(${z})`, transformOrigin: "50% 55%" }}>
-        <Background scene={sceneName} frame={frame} night={night} images={backgrounds} details={line.details || []} />
+        <Background scene={sceneName} frame={frame} night={night} images={backgrounds} details={line.details || []} threeScenes={threeScenes} />
         <DoorOverlay door={line.door} t={t - line.start} night={night} />
         {people.map((p, i) => {
           const before = prevPeople.find(q => q.who === p.who);
@@ -782,7 +791,7 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
         }
         return <Prop name={line.prop} at={line.propAt ?? line.start} until={until} t={t} frame={frame} fps={fps} x={x} y={y} size={size} held={!!holdInfo} />;
       })()}
-      <Captions lines={lines} t={t} frame={frame} fps={fps} />
+      <Captions lines={lines} t={t} frame={frame} fps={fps} words={world3d ? 2 : WORDS_PER_CAPTION} />
       {line.speaker === "CARD" && t <= line.end + 0.3 && <TitleCard line={line} t={t} frame={frame} fps={fps} />}
       {hook && line.speaker !== "CARD" && !(choiceLine && t >= choiceLine.start) && !(endCard && t >= endCard.start) && <HookBanner text={hook} frame={frame} fps={fps} />}
       {choiceLine && t >= choiceLine.start && <ChoiceCard line={choiceLine} t={t} frame={frame} fps={fps} />}

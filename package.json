@@ -16,17 +16,24 @@
     "make:sfx": "node scripts/generateSfx.js",
     "app": "npm --prefix web install --no-audit --no-fund && npm --prefix web run build && node server.js",
     "app:dev": "node server.js",
-    "check:instagram": "node scripts/checkInstagram.js"
+    "check:instagram": "node scripts/checkInstagram.js",
+    "fetch:world": "node scripts/fetchWorldAssets.js",
+    "test:3d": "node scripts/test3d.js",
+    "test:3d:stills": "node scripts/test3d.js --stills",
+    "test:world": "node scripts/test3d.js --comp=Story3DTest",
+    "test:world:stills": "node scripts/test3d.js --comp=Story3DTest --stills"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "@react-three/fiber": "^9.8.2",
     "@remotion/bundler": "^4.0.542",
     "@remotion/cli": "^4.0.542",
     "@remotion/google-fonts": "^4.0.542",
     "@remotion/renderer": "^4.0.542",
+    "@remotion/three": "^4.0.542",
     "axios": "^1.13.6",
     "dotenv": "^17.3.1",
     "express": "^5.2.1",
@@ -34,7 +41,8 @@
     "groq-sdk": "^1.1.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "remotion": "^4.0.542"
+    "remotion": "^4.0.542",
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "nodemon": "^3.1.14"

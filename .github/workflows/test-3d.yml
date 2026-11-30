@@ -1,0 +1,56 @@
+name: Test 3D render speed
+
+# Manual only: renders the 3D street test (remotion/Root.jsx Street3DTest) on a GitHub runner, which has no
+# graphics card, and reports frames per second. Nothing is uploaded to YouTube or Instagram.
+on:
+  workflow_dispatch:
+
+jobs:
+  test-3d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install Node dependencies
+        run: npm ci
+
+      - name: Cache 3D world assets
+        uses: actions/cache@v4
+        with:
+          path: assets/world
+          key: world-assets-${{ hashFiles('scripts/fetchWorldAssets.js') }}
+
+      - name: Download 3D world assets
+        run: npm run fetch:world
+
+      - name: Install Remotion browser
+        run: npx remotion browser ensure
+
+      - name: Render stills
+        run: npm run test:3d:stills
+
+      - name: Render test video and measure speed
+        run: npm run test:3d | tee speed.txt
+
+      - name: Render the 3D world test story
+        run: npm run test:world | tee -a speed.txt
+
+      - name: Speed summary
+        run: grep -E "frames/s|would take" speed.txt >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload video and stills
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-3d
+          path: |
+            storage/test3d.mp4
+            storage/test3d_*.png
+            storage/test_Story3DTest.mp4

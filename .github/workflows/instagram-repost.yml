@@ -22,7 +22,7 @@ concurrency:
 jobs:
   instagram:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 120
     permissions:
       contents: write
     steps:
@@ -63,6 +63,15 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: kokoro-82m-v1
+
+      - name: Cache 3D world assets
+        uses: actions/cache@v4
+        with:
+          path: assets/world
+          key: world-assets-${{ hashFiles('scripts/fetchWorldAssets.js') }}
+
+      - name: Download 3D world assets
+        run: npm run fetch:world
 
       - name: Install Remotion browser
         run: npx remotion browser ensure

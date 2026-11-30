@@ -6,6 +6,7 @@ const { bundle } = require("@remotion/bundler");
 const { selectComposition, renderMedia } = require("@remotion/renderer");
 const { pickMusicTrack, FFMPEG } = require("./videoBuilderService");
 const { runFfmpeg } = require("./dialogueVoiceService");
+const { world3d, threeScenes, chromiumOptionsFor } = require("./remotionGl");
 
 const ENTRY = path.join(__dirname, "../remotion/index.jsx");
 // assets/ is served to the video, so it can load assets/backgrounds/<key>.jpg
@@ -119,13 +120,18 @@ async function renderSkit(timedDialogue, voicePath, voiceDuration, options = {})
     mouth: await voiceEnvelope(voicePath, frames),
     looks,
     backgrounds,
+    threeScenes: options.threeScenes ?? threeScenes(),
+    world3d: options.world3d ?? world3d(),
   };
+  const chromiumOptions = chromiumOptionsFor(inputProps.threeScenes, inputProps.world3d);
+  if (inputProps.world3d) console.log(`🌍 3D world on (WebGL: ${chromiumOptions.gl})`);
   console.log(`🖼️  ${backgrounds.length} painted background(s) available`);
+  if (inputProps.threeScenes.length) console.log(`🧊 3D scenes: ${inputProps.threeScenes.join(", ")} (WebGL: ${chromiumOptions.gl})`);
 
   console.log("📦 Bundling Remotion project...");
   const serveUrl = await bundle({ entryPoint: ENTRY, publicDir: ASSETS });
 
-  const composition = await selectComposition({ serveUrl, id: "Skit", inputProps });
+  const composition = await selectComposition({ serveUrl, id: "Skit", inputProps, chromiumOptions, timeoutInMilliseconds: 180000 });
   console.log(`🎬 Rendering ${composition.durationInFrames} frames (first run downloads a headless Chrome)...`);
 
   let lastLogged = -10;
@@ -136,6 +142,9 @@ async function renderSkit(timedDialogue, voicePath, voiceDuration, options = {})
     crf: 20,
     muted: true,
     inputProps,
+    chromiumOptions,
+    // 3D frames load models and build sets the first time a tab meets them
+    timeoutInMilliseconds: 180000,
     outputLocation: silentVideo,
     onProgress: ({ progress }) => {
       const pct = Math.floor(progress * 100);

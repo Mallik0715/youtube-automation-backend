@@ -1,9 +1,41 @@
 import React from "react";
 
-// "Storytime" style (#23): big round heads, big white eyes with black pupils, thin dark outlines,
-// flat bright colours and real hands with fingers.
+// Flat cartoon style after mromidev/claude-animated-shorts templates/bridge/toon.ts (MIT, Copyright (c) 2026 Mr omi):
+// plum ink, egg-shaped (superellipse) heads with a pointed crown and full jaw, bean torsos, single-stroke limbs with
+// ink-dot hands, a thick-thin outline weighted away from the light (light from the upper left), soft painted shadow
+// crescents, deadpan lidded eyes, small mouths, no blush, no catchlights.
 // Drawn facing right; the Skit flips characters that should face left.
-const INK = "#262626";
+const INK = "#241726";
+const MOUTH_C = "#5a1e28", TONGUE_C = "#e86e78";
+const SH_SKIN = [0.96, 0.86, 0.84];  // shadow / lit ratio on skin (toon.ts)
+const SH_CLOTH = [0.64, 0.66, 0.74]; // clothes: lit side -> far side
+const mulC = (c, m) => {
+  const n = parseInt(String(c).slice(1, 7), 16);
+  const ch = (v, k) => Math.min(255, Math.round(v * k)).toString(16).padStart(2, "0");
+  return `#${ch((n >> 16) & 255, m[0])}${ch((n >> 8) & 255, m[1])}${ch(n & 255, m[2])}`;
+};
+const seedOf = (who) => String(who || "A").split("").reduce((a, c) => a * 31 + c.charCodeAt(0), 7) % 997;
+const rnd = (seed, k) => { const x = Math.sin(seed * 127.1 + k * 311.7) * 43758.5453; return x - Math.floor(x); };
+// Head outline in head space (centre 200,210, ~150 radius): superellipse with a pointed crown (n 1.75), a full jaw
+// (n 2.3) tapering to the chin, and a small per-character bulge and tilt so the cast don't share one head
+function headPathD(who) {
+  const seed = seedOf(who);
+  const bulge = 1 + (rnd(seed, 1) - 0.5) * 0.06, tilt = (rnd(seed, 2) - 0.5) * 0.08;
+  const pts = [];
+  for (let i = 0; i < 72; i++) {
+    const t = (2 * Math.PI * i) / 72, c = Math.cos(t), sn = Math.sin(t);
+    const n = sn < 0 ? 1.75 : 2.3;
+    let x = Math.sign(c) * Math.pow(Math.abs(c), 2 / n) * 150 * bulge;
+    const y = Math.sign(sn) * Math.pow(Math.abs(sn), 2 / n) * (sn < 0 ? 158 : 150);
+    if (sn > 0) x *= 1 - 0.13 * sn * sn; // chin taper
+    pts.push([200 + x * Math.cos(tilt) - y * Math.sin(tilt), 212 + x * Math.sin(tilt) + y * Math.cos(tilt)]);
+  }
+  return `M${pts.map(p => `${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join(" L")}Z`;
+}
+// Bean torso in a w x h box: narrower shoulders, fuller middle, rounded bottom
+const beanD = (x, y, w, h) =>
+  `M${x + w * 0.5} ${y} C${x + w * 1.02} ${y} ${x + w * 1.1} ${y + h * 0.5} ${x + w * 0.98} ${y + h * 0.86} ` +
+  `Q${x + w * 0.5} ${y + h * 1.06} ${x + w * 0.02} ${y + h * 0.86} C${x - w * 0.1} ${y + h * 0.5} ${x - w * 0.02} ${y} ${x + w * 0.5} ${y} Z`;
 
 //   top: hoodie | shirt | shawl | overalls | jacket | suit     bottom: pants | skirt
 export const LOOKS = {
@@ -141,27 +173,9 @@ function shapeEl(p, grow, fill, i) {
       fill={fill} transform={`translate(${p.x} ${p.y}) rotate(${p.ang})`} />
   );
 }
-function Hand({ x, y, angle, type, skin }) {
-  const shapes = handShapes(type);
-  return (
-    <g transform={`translate(${x} ${y}) rotate(${angle})`}>
-      {shapes.map((p, i) => shapeEl(p, 3.6, INK, i))}
-      {shapes.map((p, i) => shapeEl(p, 0, skin, `f${i}`))}
-      {/* finger creases, knuckle line, thumb fold */}
-      {(type === "open" || type === "relaxed") && [-8, 0, 8].map(cx => (
-        <line key={cx} x1={cx} y1="-22" x2={cx} y2="-31" stroke={INK} strokeWidth="2.6" strokeLinecap="round" />
-      ))}
-      {type === "fist" && (
-        <g stroke={INK} strokeWidth="2.6" strokeLinecap="round" fill="none">
-          {[-8, 0, 8].map(cx => <line key={cx} x1={cx} y1="-33" x2={cx} y2="-22" />)}
-          <path d="M-16 -12 Q-4 -18 9 -14" />
-        </g>
-      )}
-      {type === "point" && <path d="M-14 -12 Q-2 -17 12 -14" fill="none" stroke={INK} strokeWidth="2.6" strokeLinecap="round" />}
-      {/* cel shadow on the far side of the hand */}
-      
-    </g>
-  );
+function Hand({ x, y, type }) {
+  // ink-dot hands: the arm pose says point / fist / open, the hand itself is one round dot
+  return <circle cx={x} cy={y} r={type === "fist" ? 13 : 15} fill={INK} />;
 }
 
 // ---------- Face ----------
@@ -177,13 +191,13 @@ const BROW = {
 };
 // rx, ry, pupil radius, pupil drop, lid cut [inner, outer] as a fraction of ry from the centre (null = open)
 const EYE_SHAPES = {
-  neutral: [29, 34, 14, 3, null],
-  surprised: [32, 39, 9, 0, null],
-  scared: [32, 39, 7, 0, null],
-  angry: [29, 31, 14, 8, [0.05, -0.62]],
-  worried: [29, 34, 13, 6, [-0.78, -0.22]],
-  crying: [29, 34, 13, 7, [-0.78, -0.18]],
-  smug: [29, 31, 13, 9, [-0.12, -0.18]],
+  neutral: [24, 27, 11, 6, [-0.3, -0.3]],   // deadpan: the upper lid sits over the top of the eye
+  surprised: [28, 33, 8, 0, null],
+  scared: [28, 33, 6, 0, null],
+  angry: [24, 25, 11, 8, [0.1, -0.55]],
+  worried: [24, 27, 10, 7, [-0.75, -0.25]],
+  crying: [24, 27, 10, 7, [-0.75, -0.2]],
+  smug: [24, 25, 10, 9, [0.0, -0.1]],
 };
 
 // Eye outline as a polygon: an ellipse, optionally cut by a lid line (keeps the part below it)
@@ -233,10 +247,9 @@ function Eyes({ emotion, blinking, frame, phase, who, lookDown = 0, creepy = fal
             <g clipPath={`url(#${id})`}>
               {creepy && <circle cx={px} cy={py} r={pr * 1.9} fill="#FF2A2A" opacity={0.35 + 0.2 * Math.sin(frame * 0.3)} />}
               <circle cx={px} cy={py} r={pr} fill={creepy ? "#D11414" : INK} />
-              <circle cx={px + pr * 0.35} cy={py - pr * 0.4} r={Math.max(3, pr * 0.3)} fill="#fff" />
               {emotion === "crying" && <ellipse cx={x} cy={EYE_Y + ry * 0.85} rx={rx} ry={ry * 0.5} fill="#8FD3FF" opacity="0.75" />}
             </g>
-            <path d={d} fill="none" stroke={INK} strokeWidth="5.5" strokeLinejoin="round" />
+            <path d={d} fill="none" stroke={INK} strokeWidth="5" strokeLinejoin="round" />
             {lid && <path d={`M${lid[0][0]} ${lid[0][1]} L${lid[1][0]} ${lid[1][1]}`} stroke={INK} strokeWidth="8" strokeLinecap="round" />}
           </g>
         );
@@ -272,7 +285,7 @@ function ClosedMouth({ emotion }) {
     case "happy": return <path d={`M${MX - 26} ${MY - 6} Q${MX} ${MY + 22} ${MX + 26} ${MY - 6}`} {...common} />;
     case "relieved": return <path d={`M${MX - 22} ${MY - 2} Q${MX} ${MY + 14} ${MX + 22} ${MY - 2}`} {...common} />;
     case "worried": return <path d={`M${MX - 24} ${MY + 4} Q${MX - 12} ${MY - 4} ${MX} ${MY + 4} Q${MX + 12} ${MY + 12} ${MX + 24} ${MY + 4}`} {...common} />;
-    case "surprised": return <ellipse cx={MX} cy={MY + 4} rx="11" ry="14" fill="#3a1414" stroke={INK} strokeWidth="6" />;
+    case "surprised": return <ellipse cx={MX} cy={MY + 4} rx="11" ry="14" fill={MOUTH_C} stroke={INK} strokeWidth="6" />;
     case "smug": return <path d={`M${MX - 22} ${MY + 4} Q${MX + 6} ${MY + 10} ${MX + 28} ${MY - 12}`} {...common} />;
     case "angry": return <path d={`M${MX - 24} ${MY + 10} Q${MX} ${MY - 10} ${MX + 24} ${MY + 10}`} {...common} strokeWidth="9" />;
     case "crying": return <path d={`M${MX - 28} ${MY + 14} Q${MX - 14} ${MY - 6} ${MX} ${MY + 2} Q${MX + 14} ${MY - 6} ${MX + 28} ${MY + 14}`} {...common} />;
@@ -292,15 +305,15 @@ function OpenMouth({ emotion, open }) {
     return (
       <g>
         <path d={`M${MX - 26} ${MY - 6} Q${MX} ${MY - 2} ${MX + 26} ${MY - 6} Q${MX + 20} ${MY - 6 + depth} ${MX} ${MY - 4 + depth} Q${MX - 20} ${MY - 6 + depth} ${MX - 26} ${MY - 6} Z`}
-          fill="#3a1414" stroke={INK} strokeWidth="6" strokeLinejoin="round" />
-        <ellipse cx={MX} cy={MY - 8 + depth * 0.85} rx="13" ry={3 + open * 4} fill="#d9575e" />
+          fill={MOUTH_C} stroke={INK} strokeWidth="6" strokeLinejoin="round" />
+        <ellipse cx={MX} cy={MY - 8 + depth * 0.85} rx="13" ry={3 + open * 4} fill={TONGUE_C} />
       </g>
     );
   }
   return (
     <g>
-      <ellipse cx={MX} cy={MY + 4} rx={18 - open * 3} ry={5 + open * 18} fill="#3a1414" stroke={INK} strokeWidth="6" />
-      <ellipse cx={MX} cy={MY + 8 + open * 10} rx={9 - open * 2} ry={2 + open * 4} fill="#d9575e" />
+      <ellipse cx={MX} cy={MY + 4} rx={18 - open * 3} ry={5 + open * 18} fill={MOUTH_C} stroke={INK} strokeWidth="6" />
+      <ellipse cx={MX} cy={MY + 8 + open * 10} rx={9 - open * 2} ry={2 + open * 4} fill={TONGUE_C} />
     </g>
   );
 }
@@ -413,28 +426,8 @@ export const HELD = {
 };
 
 // The fingers that wrap round a held thing, drawn on top of it (thumb on the near side)
-function Grip({ skin, style }) {
-  if (style === "carry" || style === "hug") {
-    return (
-      <g>
-        <rect x="-17" y="-26" width="34" height="34" rx="12" fill={INK} />
-        <rect x="-13.5" y="-22.5" width="27" height="27" rx="9" fill={skin} />
-        {[-6, 2].map(x => <line key={x} x1={x} y1="-6" x2={x} y2="4" stroke={INK} strokeWidth="2.6" strokeLinecap="round" />)}
-      </g>
-    );
-  }
-  const fingers = [-12, -1, 10, 20];
-  return (
-    <g>
-      {/* palm behind the object's edge, fingers curled over the front, thumb up the other side */}
-      {fingers.map(y => <rect key={`o${y}`} x="-32" y={y - 7} width="30" height="14" rx="7" fill={INK} />)}
-      <rect x="-40" y="-18" width="24" height="46" rx="10" fill={INK} />
-      <rect x="-36.5" y="-14.5" width="17" height="39" rx="8" fill={skin} />
-      {fingers.map(y => <rect key={y} x="-28.5" y={y - 3.5} width="23" height="9" rx="4.5" fill={skin} />)}
-      <rect x="14" y="-12" width="13" height="30" rx="6.5" fill={INK} transform="rotate(14 20 4)" />
-      <rect x="17" y="-8.5" width="7" height="23" rx="3.5" fill={skin} transform="rotate(14 20 4)" />
-    </g>
-  );
+function Grip({ style }) {
+  return <circle cx={style === "carry" || style === "hug" ? 0 : -16} cy="0" r="14" fill={INK} />;
 }
 
 // A small dog held in the arms (head toward the facing side, tail wagging)
@@ -597,7 +590,7 @@ function Limb({ points, color, width }) {
   const d = `M${points.map(p => p.join(" ")).join(" L")}`;
   return (
     <g fill="none" strokeLinecap="round" strokeLinejoin="round">
-      <path d={d} stroke={INK} strokeWidth={width + 7} />
+      <path d={d} stroke={INK} strokeWidth={width + 6} />
       <path d={d} stroke={color} strokeWidth={width} />
     </g>
   );
@@ -717,7 +710,6 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
     const { ex, ey, hx, hy } = armPoints(sx, sy, angles);
     // Hand points along the forearm
     const angle = (Math.atan2(hx - ex, -(hy - ey)) * 180) / Math.PI;
-    const handSkin = hooded ? "#c9b6a4" : skin;
     if (held) {
       // The object sits upright in the hand (slightly tilted toward the face when looked at),
       // grows in as the hand closes on it, and the fingers wrap over it
@@ -729,12 +721,12 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
         : Math.sin(walkPhase) * walk * 10;
       return (
         <g>
-          <Limb points={[[sx, sy], [ex, ey], [hx, hy]]} color={color} width={28} />
-          {k < 1 && <Hand x={hx} y={hy} angle={angle} type="open" skin={handSkin} />}
+          <Limb points={[[sx, sy], [ex, ey], [hx, hy]]} color={color} width={14} />
+          {k < 1 && <Hand x={hx} y={hy} type="open" />}
           {k > 0 && (
             <g transform={`translate(${hx + (holdStyle === "carry" ? 0 : holdStyle === "hug" ? -6 : 10)} ${hy + (holdStyle === "carry" ? 6 : holdStyle === "hug" ? 8 : -10)}) rotate(${tilt}) scale(${0.55 + 0.45 * k})`} opacity={Math.min(1, k * 2)}>
               {HELD[held](since)}
-              <Grip skin={handSkin} style={holdStyle} />
+              <Grip style={holdStyle} />
             </g>
           )}
         </g>
@@ -742,8 +734,8 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
     }
     return (
       <g>
-        <Limb points={[[sx, sy], [ex, ey], [hx, hy]]} color={color} width={28} />
-        <Hand x={hx} y={hy} angle={angle} type={handType} skin={handSkin} />
+        <Limb points={[[sx, sy], [ex, ey], [hx, hy]]} color={color} width={14} />
+        <Hand x={hx} y={hy} type={handType} />
       </g>
     );
   };
@@ -772,12 +764,20 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
         return [hips[i], kneeFor(hips[i][0], hips[i][1], fx, fy), [fx, fy]];
       });
 
+  const headD = headPathD(who);
   const headInner = (
     <>
         {hairStyle?.back && <path d={hairStyle.back} fill={look.hair} stroke={INK} strokeWidth="7" strokeLinejoin="round" />}
         {look.bun && <circle cx="196" cy="54" r="52" fill={look.hair} stroke={INK} strokeWidth="7" />}
-        <circle cx="200" cy="210" r="150" fill={skin} stroke={INK} strokeWidth="7.5" />
-        {/* cel shadow on the back of the head */}
+        {/* thick-thin outline: an ink copy shifted away from the light, then the head with a thin line */}
+        <path d={headD} fill={INK} transform="translate(8 7)" />
+        <path d={headD} fill={skin} stroke={INK} strokeWidth="5" strokeLinejoin="round" />
+        {/* soft shadow crescent on the far side (the lit head shape, shifted toward the light, over the shade) */}
+        <clipPath id={`hc-${who}`}><path d={headD} /></clipPath>
+        <g clipPath={`url(#hc-${who})`}>
+          <rect x="40" y="40" width="330" height="340" fill={mulC(skin, SH_SKIN)} />
+          <path d={headD} fill={skin} transform="translate(-24 -18)" />
+        </g>
         {emotion === "angry" && <ellipse cx="210" cy="200" rx="120" ry="60" fill="#ff2a1a" opacity={0.2 + 0.06 * Math.sin(frame * 0.3)} />}
         {/* fear drains the colour from the lower face (lighter on darker skin so it doesn't look grey) */}
         {emotion === "scared" && <ellipse cx="210" cy="276" rx="124" ry="70" fill="rgb(150,185,255)" opacity={parseInt(skin.slice(1, 3), 16) > 200 ? 0.14 : 0.07} />}
@@ -786,7 +786,6 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
         {look.beard && (
           <path d="M66 232 Q76 392 210 394 Q344 392 352 232 Q336 292 294 318 Q210 340 128 318 Q86 292 66 232 Z" fill={look.hair} stroke={INK} strokeWidth="6" strokeLinejoin="round" />
         )}
-        <path d="M110 96 Q170 66 236 72" fill="none" stroke="#fff" strokeOpacity="0.18" strokeWidth="10" strokeLinecap="round" />
         {look.cap && (
           <g stroke={INK} strokeWidth="7" strokeLinejoin="round">
             <path d="M56 170 Q62 34 200 32 Q338 34 344 170 Q200 142 56 170 Z" fill={look.cap} />
@@ -818,12 +817,6 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
           <path d={`M${MX - 44} ${MY - 18} Q${MX - 20} ${MY - 38} ${MX} ${MY - 22} Q${MX + 20} ${MY - 38} ${MX + 44} ${MY - 18} Q${MX + 32} ${MY - 2} ${MX} ${MY - 10} Q${MX - 32} ${MY - 2} ${MX - 44} ${MY - 18} Z`}
             fill={look.hair} stroke={INK} strokeWidth="4" />
         )}
-        {(emotion === "happy" || emotion === "relieved") && (
-          <g fill="#ff6f7d" opacity="0.4">
-            <ellipse cx="136" cy="268" rx="24" ry="13" />
-            <ellipse cx="292" cy="268" rx="24" ry="13" />
-          </g>
-        )}
         {(emotion === "worried" || emotion === "scared") && (
           <path d="M318 112 Q338 146 330 162 Q318 178 304 162 Q298 146 318 112 Z" fill="#BFE6FF" stroke={INK} strokeWidth="5" />
         )}
@@ -851,6 +844,8 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
           const p = (frame % 60) / 60;
           return <ellipse cx={262 + p * 60} cy={300 - p * 30} rx={14 + p * 16} ry={10 + p * 10} fill="#fff" stroke={INK} strokeWidth="4" opacity={0.9 * (1 - p)} />;
         })()}
+        {/* small mouths */}
+        <g transform={`translate(${MX} ${MY}) scale(0.78) translate(${-MX} ${-MY})`}>
         {open > 0.08 ? <OpenMouth emotion={emotion} open={Math.min(1, open)} />
           : look.creepy && ["neutral", "happy", "smug", "angry"].includes(emotion) ? (
             // a smile that is too wide, with too many teeth
@@ -859,6 +854,7 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
               {[-48, -28, -8, 12, 32, 52].map(dx => <line key={dx} x1={MX + dx} y1={MY - 4} x2={MX + dx} y2={MY + 18} stroke={INK} strokeWidth="3" />)}
             </g>
           ) : <ClosedMouth emotion={emotion} />}
+        </g>
         {look.creepy && <ellipse cx="210" cy="230" rx="140" ry="150" fill="#8FA3B8" opacity="0.16" />}
         {hooded && (
           <g>
@@ -875,7 +871,7 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
     return (
       <svg viewBox="0 0 400 900" width="100%" height="100%" style={{ overflow: "visible" }}>
         <g transform={`translate(200 ${760 + Math.sin(frame * 0.07) * 6}) rotate(${180 + Math.sin(frame * 0.05) * 6}) scale(${headScale * 1.15}) translate(-200 -210)`}>{headInner}</g>
-        {[-120, 120].map(dx => <ellipse key={dx} cx={200 + dx} cy="600" rx="34" ry="22" fill={skin} stroke={INK} strokeWidth="5" />)}
+        {[-120, 120].map(dx => <circle key={dx} cx={200 + dx} cy="600" r="20" fill={INK} />)}
       </svg>
     );
   }
@@ -887,7 +883,7 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
         <Overhead kind={posObj} front={false} />
         <g transform={`translate(${250 + Math.sin(frame / 40 + phase) * 2} ${800 + breath * 0.6})`}>
           {heldEl && <g transform="translate(118 24) scale(0.85)">{heldEl}</g>}
-          {[-52, 52].map(dx => <ellipse key={dx} cx={dx} cy="62" rx="26" ry="18" fill={skin} stroke={INK} strokeWidth="5" />)}
+          {[-52, 52].map(dx => <circle key={dx} cx={dx} cy="62" r="17" fill={INK} />)}
           <g transform={`rotate(${headTilt * 0.5}) scale(${headScale * 0.92}) translate(-200 -210)`}>{headInner}</g>
         </g>
         <Overhead kind={posObj} front />
@@ -922,10 +918,10 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
       ) : (
         legs.map((pts, i) => look.bottom === "shorts" && !hooded ? (
           <g key={i}>
-            <Limb points={pts} color={skin} width={26} />
-            <Limb points={[pts[0], [pts[0][0] + (pts[1][0] - pts[0][0]) * 0.75, pts[0][1] + (pts[1][1] - pts[0][1]) * 0.75]]} color={look.pants} width={36} />
+            <Limb points={pts} color={skin} width={14} />
+            <Limb points={[pts[0], [pts[0][0] + (pts[1][0] - pts[0][0]) * 0.75, pts[0][1] + (pts[1][1] - pts[0][1]) * 0.75]]} color={look.pants} width={20} />
           </g>
-        ) : <Limb key={i} points={pts} color={hooded ? CLOAK : look.pants} width={30} />)
+        ) : <Limb key={i} points={pts} color={hooded ? CLOAK : look.pants} width={16} />)
       )}
       {legs.map((pts, i) => {
         const [fx, fy] = pts[pts.length - 1];
@@ -942,7 +938,21 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
           // hood lying behind the neck
           <path d={`M146 ${tY(278)} Q140 ${tY(232)} 200 ${tY(228)} Q260 ${tY(232)} 254 ${tY(278)} Z`} fill={look.shirtDark} stroke={INK} strokeWidth="6" strokeLinejoin="round" />
         )}
-        <rect x={142 - bw} y={torsoTop} width={116 + 2 * bw} height={look.top === "coat" || look.top === "raincoat" ? 700 - torsoTop : torsoH} rx="46" fill={look.shirt} stroke={INK} strokeWidth="6" />
+        {(() => {
+          const tw = 116 + 2 * bw, th = look.top === "coat" || look.top === "raincoat" ? 700 - torsoTop : torsoH;
+          const d = beanD(142 - bw, torsoTop, tw, th);
+          return (
+            <g>
+              <path d={d} fill={INK} transform="translate(6 5)" />
+              <path d={d} fill={look.shirt} stroke={INK} strokeWidth="5" strokeLinejoin="round" />
+              <clipPath id={`tc-${who}`}><path d={d} /></clipPath>
+              <g clipPath={`url(#tc-${who})`}>
+                <rect x={120 - bw} y={torsoTop - 20} width={tw + 60} height={th + 60} fill={mulC(look.shirt, SH_CLOTH)} />
+                <path d={d} fill={look.shirt} transform={`translate(${-tw * 0.28} -10)`} />
+              </g>
+            </g>
+          );
+        })()}
         {(look.top === "coat" || look.top === "raincoat") && (
           <g>
             <line x1="200" y1={tY(268)} x2="200" y2="700" stroke={INK} strokeWidth="4" />
@@ -1020,7 +1030,7 @@ export function Character({ who, frame, talk, emotion, hooded = false, gesture =
       {backPlace === "body" && backArmEl}
       {frontArmEl}
       {/* neck + head */}
-      <rect x={188 + shift} y={headY + 70 + drop + breath} width="24" height={56 + (HEAD_Y - headY)} fill={skin} stroke={INK} strokeWidth="5" />
+      <rect x={191 + shift} y={headY + 70 + drop + breath} width="18" height={56 + (HEAD_Y - headY)} fill={skin} stroke={INK} strokeWidth="5" />
       <g transform={`translate(${200 + shift} ${headY + drop + breath + nod}) rotate(${headTilt}) scale(${headScale}) translate(-200 -210)`}>
         {headInner}
       </g>
