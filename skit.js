@@ -19,6 +19,8 @@ const argv = process.argv.slice(2);
 const UPLOAD = argv.includes("--upload");
 const DEMO = argv.includes("--demo") && !UPLOAD;
 const SERIES_MODE = argv.includes("--series") || argv.includes("--part");
+// Fact shorts are written ahead of time (npm run write:facts), so uploading one needs no AI key
+const FACT_MODE = argv.includes("--fact");
 const flagValue = (name) => {
   const i = argv.lastIndexOf(name); // last: "npm run series" already passes a bare --series
   const v = i !== -1 ? argv[i + 1] : null;
@@ -29,7 +31,7 @@ const PART = flagValue("--part") ? parseInt(flagValue("--part"), 10) : null;
 const topicFlag = argv.indexOf("--topic");
 const TOPIC_ARG = topicFlag !== -1 ? argv[topicFlag + 1] : null;
 
-const required = [...(DEMO || SERIES_MODE ? [] : ["GROQ_API_KEY"]), ...(UPLOAD ? ["YOUTUBE_CLIENT_ID", "YOUTUBE_CLIENT_SECRET", "YOUTUBE_REFRESH_TOKEN"] : [])];
+const required = [...(DEMO || SERIES_MODE || FACT_MODE ? [] : ["GROQ_API_KEY"]), ...(UPLOAD ? ["YOUTUBE_CLIENT_ID", "YOUTUBE_CLIENT_SECRET", "YOUTUBE_REFRESH_TOKEN"] : [])];
 for (const key of required) {
   if (!process.env[key]) {
     console.error(`❌ Missing environment variable: ${key}`);
