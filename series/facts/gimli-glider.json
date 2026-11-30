@@ -1,0 +1,227 @@
+{
+  "id": "fact-gimli-glider",
+  "kind": "fact",
+  "title": "The Jet That Ran Out of Fuel",
+  "interactive": false,
+  "branching": false,
+  "description": "Watch how a Canadian passenger jet glided to safety after completely running out of fuel at 41,000 feet.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#aviation",
+    "#history",
+    "#canada"
+  ],
+  "tags": [
+    "Gimli Glider",
+    "Air Canada Flight 143",
+    "aviation history",
+    "Boeing 767",
+    "emergency landing"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Bob Pearson",
+      "role": "Captain",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "grey",
+        "top": "uniform",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "blue",
+        "extras": [
+          "glasses"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Maurice Quintal",
+      "role": "First Officer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "uniform",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "blue",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Bob Pearson",
+    "B": "Maurice Quintal"
+  },
+  "looks": {
+    "A": {
+      "name": "Bob Pearson",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#B9BCC4",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#3E6FB0",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#3E6FB0",
+      "accent": "#F2F2F2",
+      "top": "uniform",
+      "bottom": "pants",
+      "tie": true,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Maurice Quintal",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#3E6FB0",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#3E6FB0",
+      "accent": "#F2F2F2",
+      "top": "uniform",
+      "bottom": "pants",
+      "tie": true,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Jet That Ran Out of Fuel",
+      "hook": "A brand-new Boeing 767 ran out of *fuel* mid-air!",
+      "segments": [
+        {
+          "scene": "road",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "On 23 July 1983, Air Canada Flight 143 flew from Montreal to Edmonton.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Canada was switching to metric, and fuel was worked out in pounds instead of kilograms.",
+              "emotion": "surprised",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "The plane had less than half the fuel the crew thought.",
+              "emotion": "worried",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Both engines stopped at about 41,000 feet over Manitoba.",
+              "emotion": "scared",
+              "focus": "B",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "Captain Bob Pearson was an experienced glider pilot.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "First Officer Maurice Quintal knew a closed air force base at Gimli.",
+              "emotion": "happy",
+              "focus": "B"
+            }
+          ]
+        },
+        {
+          "scene": "road",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "It had become a drag-racing strip and a race day was on.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The nose gear collapsed on landing and scraped the plane to a stop.",
+              "emotion": "scared",
+              "focus": "B",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, nobody was seriously hurt.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The plane flew for about 25 more years, nicknamed the Gimli Glider.",
+              "emotion": "happy",
+              "focus": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

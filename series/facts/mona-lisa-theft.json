@@ -1,0 +1,156 @@
+{
+  "id": "fact-mona-lisa-theft",
+  "kind": "fact",
+  "title": "The Mona Lisa Theft",
+  "interactive": false,
+  "branching": false,
+  "description": "How a missing painting and an empty wall turned the Mona Lisa into a global icon.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#art",
+    "#history"
+  ],
+  "tags": [
+    "Mona Lisa",
+    "Louvre theft",
+    "Vincenzo Peruggia",
+    "art history",
+    "true story"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Vincenzo Peruggia",
+      "role": "Museum worker and thief",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "olive",
+        "hair": "short",
+        "hairColor": "black",
+        "top": "shirt",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "dark",
+        "extras": [
+          "moustache"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Vincenzo Peruggia"
+  },
+  "looks": {
+    "A": {
+      "name": "Vincenzo Peruggia",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#C99070",
+      "hair": "#1F1A17",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#2B3A67",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#2B3A67",
+      "accent": "#F2F2F2",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": true,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Mona Lisa Theft",
+      "hook": "A *theft* made the Mona Lisa famous.",
+      "segments": [
+        {
+          "scene": "museum",
+          "night": true,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "On August 21, 1911, at the Louvre in Paris, former museum worker Vincenzo Peruggia hid inside overnight.",
+              "emotion": "neutral",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "On a Monday when the museum was closed, he took the Mona Lisa off the wall.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He hid it under his white workman's smock and walked out.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Nobody noticed it was missing for about a day.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Newspapers around the world printed its picture.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Crowds came to stare at the empty space on the wall.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Two years later, in 1913, he tried to sell it in Florence and was caught.",
+              "emotion": "scared",
+              "focus": "A",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "Before the theft it was not the most famous painting in the world.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "After it, it was.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

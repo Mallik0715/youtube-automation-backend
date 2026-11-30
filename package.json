@@ -18,6 +18,8 @@
     "app:dev": "node server.js",
     "check:instagram": "node scripts/checkInstagram.js",
     "fetch:world": "node scripts/fetchWorldAssets.js",
+    "fact": "node skit.js --fact",
+    "write:facts": "node scripts/writeFacts.js",
     "test:3d": "node scripts/test3d.js",
     "test:3d:stills": "node scripts/test3d.js --stills",
     "test:world": "node scripts/test3d.js --comp=Story3DTest",

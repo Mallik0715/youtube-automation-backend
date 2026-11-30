@@ -1,0 +1,218 @@
+{
+  "id": "fact-first-speeding-ticket",
+  "kind": "fact",
+  "title": "The First Speeding Ticket",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how the first speeding ticket in history was issued in 1896 after a high-speed bicycle chase.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#cars"
+  ],
+  "tags": [
+    "first speeding ticket",
+    "Walter Arnold",
+    "1896 history",
+    "speed limit",
+    "Kent England"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Walter Arnold",
+      "role": "Driver",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "sidepart",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "grey",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": [
+          "moustache"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Policeman",
+      "role": "Officer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "buzz",
+        "hairColor": "brown",
+        "top": "uniform",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "blue",
+        "extras": [
+          "cap"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Walter Arnold",
+    "B": "Policeman"
+  },
+  "looks": {
+    "A": {
+      "name": "Walter Arnold",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "sidepart",
+      "hairPath": null,
+      "shirt": "#8A9099",
+      "shirtDark": "#6c7077",
+      "sleeve": "#8A9099",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#5a5e63",
+      "overalls": "#8A9099",
+      "accent": "#8A9099",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": true,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Policeman",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "buzz",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#3E6FB0",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#3E6FB0",
+      "accent": "#3E6FB0",
+      "top": "uniform",
+      "bottom": "pants",
+      "tie": true,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": "#2b4e7b",
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The First Speeding Ticket",
+      "hook": "The very *first* speeding ticket was for *eight* miles an hour.",
+      "segments": [
+        {
+          "scene": "road",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "The very first speeding ticket was for eight miles an hour.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In January eighteen ninety-six, in Paddock Wood, Kent, England, Walter Arnold drove his motor car.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The legal limit for cars was two miles an hour in towns.",
+              "emotion": "neutral",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "Walter drove at about eight miles an hour, speeding past everyone.",
+              "emotion": "smug",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "A policeman jumped on a bicycle and chased him down the road.",
+              "emotion": "angry",
+              "focus": "B",
+              "sfx": "footsteps"
+            },
+            {
+              "speaker": "N",
+              "text": "The officer finally caught him after the frantic chase.",
+              "emotion": "surprised",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Walter was fined one shilling plus costs for his wild driving.",
+              "emotion": "worried",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, later that year the speed limit was raised to fourteen miles an hour.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Just like a runner getting a penalty for walking too fast, the law caught up to the future.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "That single bike chase created the very first speeding ticket in history.",
+              "emotion": "happy",
+              "focus": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

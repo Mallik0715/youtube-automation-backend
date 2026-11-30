@@ -1,0 +1,168 @@
+{
+  "id": "fact-big-ben-birds",
+  "kind": "fact",
+  "title": "When Birds Stopped Big Ben",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how a flock of starlings landed on Big Ben and accidentally messed up London's most famous clock in 1949.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#bigben",
+    "#history",
+    "#london"
+  ],
+  "tags": [
+    "Big Ben history",
+    "starlings birds clock",
+    "London 1949",
+    "Big Ben pennies",
+    "weird history facts"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Narrator",
+      "role": "Observer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Narrator"
+  },
+  "looks": {
+    "A": {
+      "name": "Narrator",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#1E1E22",
+      "accent": "#3E6FB0",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "When Birds Stopped Big Ben",
+      "hook": "A flock of birds *slowed down* time itself.",
+      "segments": [
+        {
+          "scene": "street",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "A flock of birds once slowed down the most famous clock in the world.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "In August 1949, in London, a flock of starlings landed on the minute hand of Big Ben.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The weight of the birds added extra drag.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The massive minute hand began to resist.",
+              "emotion": "surprised",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The clock gears groaned under the unexpected load.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The clock lost four and a half minutes.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, the clock is kept accurate by adding or removing old pennies on its pendulum.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "One penny changes it by about zero point four seconds a day.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It is just like adding a coin to a swing's weight to change its rhythm.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Workers adjusted the weights to restore the correct time.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Even Big Ben has to pause when the birds decide to take a rest.",
+              "emotion": "surprised",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

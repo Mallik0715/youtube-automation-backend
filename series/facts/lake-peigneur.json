@@ -1,0 +1,157 @@
+{
+  "id": "fact-lake-peigneur",
+  "kind": "fact",
+  "title": "The Lake That Swallowed A Rig",
+  "interactive": false,
+  "branching": false,
+  "description": "Watch how a drilling mistake drained an entire lake into a salt mine in 1980.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#science",
+    "#history",
+    "#water"
+  ],
+  "tags": [
+    "Lake Peigneur",
+    "oil rig accident",
+    "salt mine disaster",
+    "Louisiana 1980",
+    "massive whirlpool"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Miner",
+      "role": "Salt miner working below",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "tan",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "uniform",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "blue",
+        "extras": [
+          "cap"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Miner"
+  },
+  "looks": {
+    "A": {
+      "name": "Miner",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#D9A27A",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#3E6FB0",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#3E6FB0",
+      "accent": "#3E6FB0",
+      "top": "uniform",
+      "bottom": "pants",
+      "tie": true,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": "#2b4e7b",
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Lake That Swallowed A Rig",
+      "hook": "A giant whirlpool swallowed an entire oil rig!",
+      "segments": [
+        {
+          "scene": "shore",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "On November twentieth, nineteen eighty, in Louisiana, a Texaco oil rig drilled into a salt mine below Lake Peigneur.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Water poured into the mine and dissolved the salt, making the hole bigger.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "A giant whirlpool swallowed the drilling rig, barges, trees and part of an island.",
+              "emotion": "scared",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The lake drained completely.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "The canal to the sea flowed backwards and made a waterfall into the empty lake.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, all the miners escaped and no people died.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It is like pulling the plug in a giant bathtub.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The lake refilled with salt water from the sea and became a saltwater lake.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "That is how a fresh lake became salty overnight.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

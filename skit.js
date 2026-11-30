@@ -153,7 +153,45 @@ async function runSeries() {
   }
 }
 
+// True-story fact shorts (services/factService.js): the next written fact, or --fact-id <id>
+async function runFact() {
+  const { nextFact, factPart, recordFact, recordFactInstagram } = require("./services/factService");
+  const id = flagValue("--fact-id") || nextFact();
+  if (!id) {
+    console.log("🏁 No written fact left to upload. Add topics to series/facts/topics.json and run npm run write:facts.");
+    return;
+  }
+  const part = factPart(id);
+  console.log(`========== FACT: ${part.seriesTitle} (${id}) ==========`);
+  const workDir = freshWorkDir();
+  const { voicePath, duration, lines } = await generateDialogueVoices(part.dialogue, workDir);
+  const timed = { scene: part.dialogue.scene, lines };
+  fs.writeFileSync(path.join(workDir, "dialogue.json"), JSON.stringify({ fact: id, ...timed }, null, 2));
+  const video = await renderSkit(timed, voicePath, duration, {
+    outputName: `fact_${id}.mp4`, hook: part.hook, endCard: part.endCard, music: part.music, looks: part.looks,
+  });
+  if (!UPLOAD) {
+    console.log("📝 Title would be:", part.seo.title);
+    console.log("🧪 Test run - not uploaded. Watch it here:", video);
+    return;
+  }
+  const { uploadToYouTube } = require("./services/uploadService");
+  const url = await uploadToYouTube(video, part.seo.title, part.seo.description, part.seo.tags);
+  recordFact(id, new URL(url).searchParams.get("v"));
+  console.log("🎉 SUCCESS! Fact uploaded:", url);
+  const instagram = require("./services/instagramService");
+  if (instagram.isConfigured()) {
+    try {
+      const reel = await instagram.uploadReel(video, instagram.captionFor(part));
+      recordFactInstagram(id, reel.id);
+    } catch (err) {
+      console.warn(`⚠️ Instagram upload failed (YouTube upload is done): ${err.message}`);
+    }
+  }
+}
+
 async function run() {
+  if (argv.includes("--fact")) return runFact();
   if (SERIES_MODE || process.env.SKIT_MODE === "series") return runSeries();
   console.log("========== SKIT PIPELINE START ==========");
   const topic = TOPIC_ARG || (UPLOAD ? getNextTopic() : peekNextTopic());

@@ -376,7 +376,7 @@ function buildPart(series, partIndex, branch = null) {
   // curiosity first, series + part number last (people who want Part 1 can still find it)
   const hook = (pick && part[`hook${pick.toUpperCase()}`]) || part.hook || part.title;
   // *stars* only mark the on-screen yellow highlight - never let them reach YouTube
-  const seoTitle = `${hook.replace(/\*/g, "")} | ${series.title} Pt ${number}`;
+  const seoTitle = series.kind === "fact" ? `${hook.replace(/\*/g, "")} | ${series.title}` : `${hook.replace(/\*/g, "")} | ${series.title} Pt ${number}`;
   return {
     seriesId: series.id,
     seriesTitle: series.title,
@@ -402,17 +402,22 @@ function buildPart(series, partIndex, branch = null) {
       ? { choice, title: "", sfx: null } // the choice card is already on screen; this just holds it a moment longer
       : series.kind === "comedy"
       ? { title: "TAG SOMEONE WHO DOES THIS", subtitle: "Follow for more", sfx: null }
+      : series.kind === "fact"
+      ? { title: "FOLLOW FOR MORE TRUE STORIES", subtitle: "Which one should we do next?", sfx: "stinger" }
       : isLast
         ? { title: "SEASON 2?", subtitle: "Comment \"YES\" if you want it", sfx: "stinger" }
         : { title: "WHAT HAPPENS NEXT?", subtitle: `Part ${number + 1} is up next. Follow so you don't miss it`, sfx: "stinger" },
     seo: {
       // YouTube caps titles at 100 chars: drop the #shorts tag (it is in the description too) before cutting words
       title: `${seoTitle} #shorts`.length <= 100 ? `${seoTitle} #shorts` : seoTitle.slice(0, 100),
-      description:
-        `${series.description}\n\nPart ${number} of ${total}: ${part.title}` +
-        (isLast ? "\n\nThe end... or is it?" : `\nPart ${number + 1} is coming next - follow so you don't miss it.`) +
-        `\n\n${series.hashtags.join(" ")}`,
-      tags: [...(series.tags || []), "mystery", "animated story", "cartoon", "short story", "psychology", series.title, `part ${number}`],
+      description: series.kind === "fact"
+        ? `${series.description}\n\nA true story.${series.sources ? ` Source: ${series.sources}` : ""}\nFollow for more true stories.\n\n${series.hashtags.join(" ")}`
+        : `${series.description}\n\nPart ${number} of ${total}: ${part.title}` +
+          (isLast ? "\n\nThe end... or is it?" : `\nPart ${number + 1} is coming next - follow so you don't miss it.`) +
+          `\n\n${series.hashtags.join(" ")}`,
+      tags: series.kind === "fact"
+        ? [...(series.tags || []), "true story", "history", "animated story", "cartoon", "facts", series.title]
+        : [...(series.tags || []), "mystery", "animated story", "cartoon", "short story", "psychology", series.title, `part ${number}`],
     },
   };
 }

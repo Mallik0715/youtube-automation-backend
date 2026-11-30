@@ -1,0 +1,115 @@
+name: Upload true-story facts
+
+# Two true-story fact shorts a day (series/facts, services/factService.js), between the three series uploads:
+# series at 06:30 / 14:30 / 23:00 UTC, facts at 10:30 / 18:45 UTC = 5 uploads a day (YouTube's quota allows ~6).
+on:
+  schedule:
+    - cron: '30 10 * * *'  # 10:30 UTC = 4:00 PM India, 11:30 AM UK, 6:30 AM New York
+    - cron: '45 18 * * *'  # 18:45 UTC = 12:15 AM India, 7:45 PM UK, 2:45 PM New York
+  workflow_dispatch:
+
+# Shares the upload lock with the series workflow (same quota, same progress file)
+concurrency:
+  group: youtube-upload
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    # 3D renders on the runner CPU (no graphics card) take a while
+    timeout-minutes: 120
+    permissions:
+      contents: write
+    steps:
+      # Always the newest main (not the commit that started the run): a run that waited for another
+      # upload to finish must see that upload's progress, or it could post the same part twice
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install Node dependencies
+        run: npm ci
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python dependencies
+        run: pip install edge-tts==7.3.1
+
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg espeak-ng
+
+      # Backup voices, used only if edge-tts is unreachable. Never blocks the upload if it fails to install.
+      - name: Install Kokoro backup voices
+        continue-on-error: true
+        run: pip install torch --index-url https://download.pytorch.org/whl/cpu && pip install "kokoro>=0.9.4" soundfile
+
+      - name: Cache Kokoro voice model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: kokoro-82m-v1
+
+      - name: Cache 3D world assets
+        uses: actions/cache@v4
+        with:
+          path: assets/world
+          key: world-assets-${{ hashFiles('scripts/fetchWorldAssets.js') }}
+
+      - name: Download 3D world assets
+        run: npm run fetch:world
+
+      - name: Install Remotion browser
+        run: npx remotion browser ensure
+
+      - name: Render and upload the next fact
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          # Optional: reads A/B votes from the previous part's comments (without it, a neutral opening is used)
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          # Optional: also posts each part as an Instagram Reel and counts its A/B comments
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+        # Up to 3 tries if the free voice service is down for a while. Progress is reset before each
+        # retry so a failed try never skips a part.
+        run: |
+          for try in 1 2 3; do
+            npm run fact -- --upload && exit 0
+            echo "Attempt $try failed - waiting 3 minutes before retrying"
+            git checkout -- services/series_progress.json
+            sleep 180
+          done
+          exit 1
+
+      # Only runs if the upload succeeded, so a failed part is retried next time
+      - name: Commit updated series progress
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          # Merge into the newest progress on GitHub (someone may have pushed during the upload)
+          cp services/series_progress.json "$RUNNER_TEMP/progress.json"
+          for try in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            node scripts/mergeProgress.js "$RUNNER_TEMP/progress.json" services/series_progress.json
+            git add services/series_progress.json
+            git diff --staged --quiet && exit 0
+            git commit -q -m "Update series progress [skip ci]"
+            git push -q origin HEAD:main && exit 0
+            echo "Push raced with another change - trying again"
+            sleep 5
+          done
+          exit 1

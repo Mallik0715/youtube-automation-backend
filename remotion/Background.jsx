@@ -907,6 +907,7 @@ const SCENES = {
   // Drawn in remotion/Scenes.jsx (these older drawings are only fallbacks)
   kitchen: Home, controlroom: RadioStation, basement: RadioStation, cliff: Forest, camp: Shore,
   lab: RadioStation, workshop: RadioStation, drain: Tunnel,
+  road: Street, // a country road through fields (drawn in 3D by remotion/world)
 };
 export const SCENE_NAMES = Object.keys(SCENES);
 // Scenes that bring their own darkness and light get a lighter night overlay

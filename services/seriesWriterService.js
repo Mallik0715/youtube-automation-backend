@@ -33,6 +33,7 @@ const SCENE_HINTS = {
   kitchen: "kitchen with the family dining table (dinner, counting money, signing papers)",
   controlroom: "building basement / janitor's room with the LIFT motor (only for lift stories)",
   lab: "tech lab / hacker workshop / secret underground lab: monitors, servers, workbench", drain: "storm drain / sewer tunnel",
+  road: "country road / highway through fields (cars, trucks, a big roadside tree)",
   cliff: "jungle cliff with a stream at the bottom", camp: "small camp on a beach: tent, radio on a crate, boat tied to rocks",
 };
 
@@ -346,4 +347,4 @@ async function rewritePart(series, outline, index, onLog = () => {}) {
   return writePart(outline, index, series.heroCode || "B", onLog);
 }
 
-module.exports = { writeSeries, writeNextPart, rewritePart, slugify, CAST };
+module.exports = { writeSeries, writeNextPart, rewritePart, slugify, CAST, ask, normalizeSegments, SCENE_HINTS };

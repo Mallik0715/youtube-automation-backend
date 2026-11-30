@@ -1,0 +1,232 @@
+{
+  "id": "fact-pig-war",
+  "kind": "fact",
+  "title": "The War Over One Pig",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how a potato-eating pig nearly caused a war between the USA and Britain.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#pigwar",
+    "#funfacts"
+  ],
+  "tags": [
+    "Pig War",
+    "San Juan Island",
+    "American history",
+    "British history",
+    "unusual history"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Lyman Cutlar",
+      "role": "American farmer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "tan",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "beige",
+        "bottom": "pants",
+        "bottomColor": "brown",
+        "extras": [
+          "moustache"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "British Officer",
+      "role": "British commander",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "sidepart",
+        "hairColor": "blonde",
+        "top": "uniform",
+        "topColor": "red",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": [
+          "beard"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Lyman Cutlar",
+    "B": "British Officer"
+  },
+  "looks": {
+    "A": {
+      "name": "Lyman Cutlar",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#D9A27A",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#D8C3A0",
+      "shirtDark": "#a8987d",
+      "sleeve": "#D8C3A0",
+      "pants": "#5A341A",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#8c7f68",
+      "overalls": "#5A341A",
+      "accent": "#D8C3A0",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": true,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "British Officer",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#E2BC5C",
+      "hairStyle": "sidepart",
+      "hairPath": null,
+      "shirt": "#D63C3C",
+      "shirtDark": "#a72f2f",
+      "sleeve": "#D63C3C",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#8b2727",
+      "overalls": "#1E1E22",
+      "accent": "#D63C3C",
+      "top": "uniform",
+      "bottom": "pants",
+      "tie": true,
+      "glasses": false,
+      "beard": true,
+      "mustache": true,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The War Over One Pig",
+      "hook": "A single *pig* started an international war.",
+      "segments": [
+        {
+          "scene": "road",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In 1859 on San Juan Island, American farmer Lyman Cutlar found a pig eating his potatoes.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He shot it.",
+              "emotion": "angry",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "The pig belonged to the British Hudson's Bay Company.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "meeting",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "The British threatened to arrest him.",
+              "emotion": "angry",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Both sides sent soldiers and warships.",
+              "emotion": "surprised",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Hundreds of soldiers and several British warships faced each other.",
+              "emotion": "scared",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Nobody fired.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, they shared the island for about twelve years.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Like roommates who refuse to speak, both countries occupied the exact same land.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "In 1872, the German emperor decided to give the island to the USA.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The only casualty of the Pig War was the pig.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

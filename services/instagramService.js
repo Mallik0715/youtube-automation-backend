@@ -146,7 +146,7 @@ function captionFor(part) {
   const hook = (part.hook || part.partTitle || "").replace(/\*/g, "");
   const c = part.choice || null;
   const lines = [
-    `${hook} (${part.seriesTitle}, Part ${part.number})`,
+    String(part.seriesId).startsWith("fact-") ? `${hook} (${part.seriesTitle})` : `${hook} (${part.seriesTitle}, Part ${part.number})`,
     "",
     c ? `A: ${c.a}\nB: ${c.b}\n\n${c.question} Comment A or B 👇` : "",
     part.branching && part.number < part.total ? "The most votes decide what happens next." : "",
