@@ -45,6 +45,8 @@ const storyLines = [
   { speaker: "N", focus: "A", cast: ["A"], scene: "street", emotion: "neutral", text: "Every morning the sheriff parked his car on Main Street." },
   { speaker: "A", cast: ["A", "B"], scene: "street", emotion: "worried", text: "Something about this town feels wrong today." },
   { speaker: "B", cast: ["A", "B"], scene: "street", emotion: "smug", text: "You say that every single day, sheriff." },
+  { speaker: "N", focus: "B", cast: ["A", "B"], scene: "street", emotion: "worried", text: "Leo dived inside the car and turned the key." },
+  { speaker: "N", focus: "A", cast: ["A", "B"], scene: "street", emotion: "scared", text: "The engine clicked once and died." },
   { speaker: "N", cast: ["A", "B"], scene: "road", inCar: true, details: ["sheriff"], emotion: "neutral", text: "So he drove out past the fields toward the old tree." },
   { speaker: "A", cast: ["A", "B"], scene: "road", inCar: true, details: ["sheriff"], emotion: "surprised", text: "Hold on. Did you see that?" },
   { speaker: "N", focus: "B", cast: ["A", "B"], scene: "park", details: ["sunset"], emotion: "neutral", move: "in", text: "By sunset they reached the park." },

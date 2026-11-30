@@ -141,10 +141,11 @@ function buildRoad(A, time, variant, details) {
   const marks = marksAround(new THREE.Vector3(1.5, 0, 5.4), 1.45);
   return {
     root, sky, sun, outdoor: true, env: { day: "citrus_orchard_road_puresky", golden: "belfast_sunset_puresky", night: "blue_lagoon_night" }[time],
-    fog: fogFor(time, 60, 520), marks, ride,
+    fog: fogFor(time, 60, 520), marks, ride, parkAt: new THREE.Vector3(-0.5, 0, 1.75),
     establish: { from: new THREE.Vector3(-16, 9, 22), to: new THREE.Vector3(4, 1, 2), drift: new THREE.Vector3(6, -2, -4) },
     update(t) {
-      if (ride.root.userData.driving) {
+      if (ride.root.userData.parked) ride.root.position.copy(ride.root.userData.parked);
+      else if (ride.root.userData.driving) {
         ride.root.position.x = (t * 13) % 300 - 150;
         for (const w of ride.wheels) w.rotation.z = -t * 13 / 0.38;
       } else ride.root.position.x = -2.5;
@@ -205,9 +206,12 @@ function buildStreet(A, time, variant, details) {
     root, sky, sun, outdoor: true, env: { day: "kloppenheim_02_puresky", golden: "belfast_sunset_puresky", night: "blue_lagoon_night" }[time],
     fog: fogFor(time, 30, 260), marks, ride: passer,
     establish: { from: new THREE.Vector3(-14, 6, 9), to: new THREE.Vector3(1, 2.2, -6), drift: new THREE.Vector3(8, -2, -1.5) },
+    parkAt: new THREE.Vector3(0.6, 0, -2.6),
     update(t) {
-      if (passer.root.userData.driving) { passer.root.position.x = (t * 11) % 120 - 60; }
-      else passer.root.position.x = ((t * 9 + 40) % 140) - 70;
+      const ud = passer.root.userData;
+      if (ud.driving) { passer.root.position.set((t * 11) % 120 - 60, 0, 1.8); }
+      else if (ud.parked) passer.root.position.copy(ud.parked);
+      else passer.root.position.set(200, 0, 1.8); // out of the way: a car crossing between camera and cast blocks the shot
       for (const w of passer.wheels) w.rotation.z = -t * 9 / 0.38;
       if (passer.root.userData.siren) passer.root.userData.siren.forEach((m, j) => (m.emissiveIntensity = (Math.floor(t * 4) + j) % 2 ? 3 : 0.2));
     },

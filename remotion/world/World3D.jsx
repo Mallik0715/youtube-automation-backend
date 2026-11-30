@@ -23,6 +23,9 @@ const BLINK = { A: [97, 20], B: [118, 61], C: [131, 7], D: [109, 44], E: [103, 3
 const SLIPPER = { blue: "#5B8FD9", red: "#D63C3C", pink: "#F28AB2", white: "#F2F2F2", black: "#2B2D33", brown: "#7A4A2A", green: "#3F8F5F", yellow: "#F2B83E", grey: "#8A9099", gray: "#8A9099" };
 const INTERACT_POSE = { hug: ["hug", "hug"], grab: ["reach", "shock"], push: ["push", "shock"], fight: ["push", "push"] };
 const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
+// "dived inside the car", "turned the key", "the engine died": from that line on (same place) they sit in the car
+const CAR_IN = /\b(in(to)? (the|his|her|their|leo's|a|my) car|car door|passenger (door|seat)|driver'?s seat|dived inside|jumped in(to)?|got in|climbed in|turned the key|the engine|backseat|back seat|dashboard|steering wheel)\b/i;
+const CAR_OUT = /\b(got out|jumped out|climbed out|stepped out|out of the car|ran from the car)\b/i;
 
 /** Which sets (and so which assets) a video needs */
 export function setsUsed(lines, scene) {
@@ -34,12 +37,13 @@ export function setsUsed(lines, scene) {
 // ---------------- camera director ----------------
 const SHOTS_TALK = ["close", "ots", "medium", "close", "low"];
 const SHOTS_NARR = ["medium", "wide", "close", "drone"];
-const SHOTS_CAR = ["carSide", "carChase", "carFront", "pov", "carDrone"];
+const SHOTS_CAR = ["carSide", "carChase", "carFront", "carSide", "carDrone"];
 
-function pickShot(lines, idx, seg, scene, runStart, freshPlace) {
+function pickShot(lines, idx, seg, scene, runStart, freshPlace, parked = false) {
   const line = lines[idx];
   const r = hash(idx * 7.13 + seg * 13.7 + 3);
   if (line.inCar) return seg === 0 && idx === runStart ? "carChase" : SHOTS_CAR[Math.floor(r * SHOTS_CAR.length)];
+  if (parked) return ["carSide", "carFront", "carSide", "wide", "carFront"][Math.floor(r * 5)];
   if (line.feet) return "feet";
   if (freshPlace && idx === runStart && seg === 0) return "establish";
   const cast = castOf(line);
@@ -70,26 +74,26 @@ function shotCamera(kind, ctx, p, seedA) {
     }
     case "wide": {
       const d = v3(Math.sin(side * 0.4), 0, Math.cos(side * 0.4));
-      ahead(center, d, 7.6 - p * 0.7, 0.4, v3(center.x, center.y - 0.4, center.z), 40); break;
+      ahead(center, d, 7.6 - p * 0.7, 0.4, v3(center.x, center.y + 0.1, center.z), 40); break;
     }
     case "medium": {
       const d = v3(Math.sin(side * 0.5), 0, Math.cos(side * 0.5));
-      ahead(center, d, 4.4 - p * 0.4, 0.05, v3(center.x, center.y - 0.25, center.z), 38); break;
+      ahead(center, d, 4.4 - p * 0.4, 0.05, v3(center.x, center.y + 0.35, center.z), 38); break;
     }
     case "close": {
       const h = heads[actor] || center;
-      ahead(h, audience(actor), 2.5 - p * 0.22, 0.04, h.clone().add(v3(0, -0.22, 0)), 32); break;
+      ahead(h, audience(actor), 2.5 - p * 0.22, 0.02, h.clone().add(v3(0, 0.13, 0)), 32); break;
     }
     case "low": {
       const h = heads[actor] || center;
-      ahead(h, audience(actor), 2.7 - p * 0.25, -0.95, h.clone().add(v3(0, -0.2, 0)), 42); break;
+      ahead(h, audience(actor), 2.7 - p * 0.25, -0.95, h.clone().add(v3(0, 0.25, 0)), 42); break;
     }
     case "ots": {
       const a = heads[actor] || center, l = heads[listener] || center;
       const back = l.clone().sub(a).setY(0).normalize();
       const right = v3(-back.z, 0, back.x);
-      cam.pos.copy(l).addScaledVector(back, 0.9).addScaledVector(right, side >= 0 ? 0.42 : -0.42); cam.pos.y += 0.1;
-      cam.look.copy(a).add(v3(0, -0.05, 0)); cam.fov = 34; break;
+      cam.pos.copy(l).addScaledVector(back, 1.25).addScaledVector(right, side >= 0 ? 0.75 : -0.75); cam.pos.y += 0.15;
+      cam.look.copy(a).add(v3(0, 0.14, 0)); cam.fov = 34; break;
     }
     case "feet": {
       const f = feet[ctx.feetOf] || center.clone().setY(0);
@@ -98,7 +102,7 @@ function shotCamera(kind, ctx, p, seedA) {
     case "carSide": case "carFront": case "pov": case "carChase": case "carDrone": {
       const C = ride.root.position;
       const driverHead = ride.root.localToWorld(ride.seats.driver.clone().add(v3(0, 0.78, 0)));
-      if (kind === "carSide") { cam.pos.set(C.x + 0.5 - p * 0.3, 1.2, C.z - 2.3); cam.look.copy(driverHead); cam.fov = 36; }
+      if (kind === "carSide") { cam.pos.set(C.x + 0.7 - p * 0.3, 1.25, C.z - 3.6); cam.look.copy(driverHead).add(v3(0, 0.12, 0)); cam.fov = 30; }
       if (kind === "carFront") { cam.pos.set(C.x + 5.2, 1.35, C.z - 0.7 + side * 0.4); cam.look.copy(driverHead); cam.fov = 26; }
       if (kind === "pov") { cam.pos.copy(driverHead).add(v3(0.2, 0.0, 0)); cam.look.set(C.x + 40, 0.9, C.z - 0.4); cam.fov = 55; }
       if (kind === "carChase") { cam.pos.set(C.x - 10 + p * 1.5, 2.6, C.z + 1.4 + side * 1.5); cam.look.set(C.x + 3, 0.9, C.z); cam.fov = 40; }
@@ -196,8 +200,19 @@ function Stage({ lines, scene, frame, fps, looks, mouth, assets }) {
   center.divideScalar(marks.length || 1);
   const heads = {}, feet = {}, facing = {};
   const ride = set.ride;
-  const inCar = !!line.inCar && ride;
-  if (ride) ride.root.userData.driving = inCar;
+  // in a car: the script says they drive (inCar), or the narration put them in a parked car earlier in this place
+  let parkedIn = false;
+  if (ride && !line.inCar && (kind === "street" || kind === "road")) {
+    for (let j = runStart; j <= idx; j++) {
+      const txt = lines[j].text || "";
+      if (CAR_OUT.test(txt)) parkedIn = false;
+      else if (CAR_IN.test(txt)) parkedIn = true;
+    }
+  }
+  const inCar = (!!line.inCar || parkedIn) && ride;
+  if (ride) { ride.root.userData.driving = !!line.inCar && !!ride; ride.root.userData.parked = parkedIn ? set.parkAt : null; set.update(t); }
+  // who sits in it: up to two people, never the creepy one (it stays outside, looking in)
+  const riders = inCar ? cast.filter((w) => !(looks?.[w]?.creepy || LOOKS[w]?.creepy)).slice(0, 2) : [];
 
   cast.forEach((who, i) => {
     const pp = person(who);
@@ -221,12 +236,13 @@ function Stage({ lines, scene, frame, fps, looks, mouth, assets }) {
       lie: posKind === "lie" || posKind === "under", bend: posKind === "bend", walk: 0, walkPhase: frame * 0.4 + (PHASES[who] || 0),
     };
     const root = pp.root;
-    if (inCar && i < 2) {
+    if (inCar && riders.includes(who)) {
+      const seatIdx = riders.length > 1 ? 1 - riders.indexOf(who) : 0; // the second person drives
       // in the car: driver / passenger seat, facing forward (+x)
       ride.root.add(root);
-      root.position.copy(i === 0 ? ride.seats.driver : ride.seats.passenger).add(v3(0, -0.5, 0));
+      root.position.copy(seatIdx === 0 ? ride.seats.driver : ride.seats.passenger).add(v3(0, -0.5, 0));
       root.rotation.set(0, Math.PI / 2, 0);
-      state.sit = true; state.driving = i === 0; state.gesture *= 0.4;
+      state.sit = true; state.driving = seatIdx === 0; state.gesture *= 0.4;
       facing[who] = v3(1, 0, 0);
     } else {
       cache.stage.add(root);
@@ -277,7 +293,7 @@ function Stage({ lines, scene, frame, fps, looks, mouth, assets }) {
   const segStart = line.start + seg * SEG;
   const segEnd = Math.min(lineEnd, segStart + SEG);
   const p = Math.max(0, Math.min(1, (t - segStart) / Math.max(0.3, segEnd - segStart)));
-  let kindShot = pickShot(lines, idx, seg, scene, runStart, freshPlace);
+  let kindShot = pickShot(lines, idx, seg, scene, runStart, freshPlace, parkedIn);
   const prevKind = seg > 0 ? pickShot(lines, idx, seg - 1, scene, runStart, freshPlace) : idx > 0 ? pickShot(lines, idx - 1, 0, scene, runStart, freshPlace) : null;
   if (kindShot === prevKind && kindShot !== "establish") kindShot = { close: "medium", medium: "close", ots: "medium", low: "close", wide: "medium", drone: "wide", carSide: "carChase", carChase: "carSide", carFront: "pov", pov: "carFront", carDrone: "carSide" }[kindShot] || kindShot;
   const headC = v3(0, 0, 0);

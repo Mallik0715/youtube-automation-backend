@@ -775,7 +775,7 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
       {blackout > 0 && <AbsoluteFill style={{ backgroundColor: `rgba(0,0,0,${blackout})` }} />}
       {line.chat && line.speaker !== "CARD" && <PhoneScreen chat={line.chat} t={t - line.start} />}
       {line.prop && line.speaker !== "CARD" && !(line.chat && ["phone", "envelope"].includes(line.prop))
-        && !(line.door && line.prop === "door") && !(line.inCar && line.prop === "car") && (() => {
+        && !(line.door && line.prop === "door") && !(line.inCar && line.prop === "car") && !(world3d && line.prop === "car") && (() => {
         // Where the object pops up: beside the character in a close shot (on the side they face),
         // between the two people in a two-shot, above whoever the line is about in a three-shot
         const until = next ? next.start : line.end + 0.3;
