@@ -1,0 +1,190 @@
+{
+  "id": "fact-london-bridge-arizona",
+  "kind": "fact",
+  "title": "The London Bridge in the Desert",
+  "interactive": false,
+  "branching": false,
+  "description": "How a historic London bridge ended up rebuilt in the middle of an Arizona desert.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#arizona",
+    "#londonbridge"
+  ],
+  "tags": [
+    "london bridge",
+    "lake havasu city",
+    "robert mcculloch",
+    "history facts",
+    "arizona desert"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Robert McCulloch",
+      "role": "American businessman",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "tan",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "grey",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": [
+          "glasses"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Robert McCulloch"
+  },
+  "looks": {
+    "A": {
+      "name": "Robert McCulloch",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#D9A27A",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#8A9099",
+      "shirtDark": "#6c7077",
+      "sleeve": "#8A9099",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#5a5e63",
+      "overalls": "#8A9099",
+      "accent": "#8A9099",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The London Bridge in the Desert",
+      "hook": "He bought the *wrong* bridge in the desert.",
+      "segments": [
+        {
+          "scene": "office",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In 1968, the City of London needed to replace London Bridge because it was sinking.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "They sold the old bridge to American businessman Robert McCulloch for about two point four six million dollars.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "pop"
+            },
+            {
+              "speaker": "N",
+              "text": "The bridge was taken apart piece by piece.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Each stone was numbered carefully.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "desert",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Everything was shipped to Lake Havasu City in the Arizona desert.",
+              "emotion": "neutral",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "There, it was rebuilt over a man-made channel.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The massive structure finally reopened in 1971.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "A popular myth says he thought he was buying the fancy Tower Bridge instead.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, it drew tourists anyway.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, the rumors never stopped.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Just like ordering a sofa online and getting a different model.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "A whole city gained a surprising landmark.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He always denied buying the wrong bridge.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

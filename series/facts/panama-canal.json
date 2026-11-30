@@ -1,0 +1,155 @@
+{
+  "id": "fact-panama-canal",
+  "kind": "fact",
+  "title": "The Canal That Cut A Continent",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how the Panama Canal links two oceans and changed global shipping forever.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#engineering",
+    "#travel"
+  ],
+  "tags": [
+    "Panama Canal",
+    "history facts",
+    "engineering marvel",
+    "world history",
+    "ocean shipping"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Worker",
+      "role": "French laborer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "tan",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "beige",
+        "bottom": "pants",
+        "bottomColor": "brown",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Worker"
+  },
+  "looks": {
+    "A": {
+      "name": "Worker",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#D9A27A",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#D8C3A0",
+      "shirtDark": "#a8987d",
+      "sleeve": "#D8C3A0",
+      "pants": "#5A341A",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#8c7f68",
+      "overalls": "#5A341A",
+      "accent": "#D8C3A0",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Canal That Cut A Continent",
+      "hook": "A massive canal that saves *13,000* kilometres of travel!",
+      "segments": [
+        {
+          "scene": "forest",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "The Panama Canal links the Atlantic and Pacific Oceans.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "France began digging in 1881.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "They gave up after tropical diseases and landslides killed thousands of workers.",
+              "emotion": "neutral",
+              "fx": "shake",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "The USA took over and finished it in 1914.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "This happened after controlling mosquitoes that spread yellow fever and malaria.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Ships are lifted up over the land by giant water locks like steps of water.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "They reach a lake 26 metres above the sea, then get lowered on the other side.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It saves ships about 13,000 kilometres around South America.",
+              "emotion": "smug",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "A massive canal that saves 13,000 kilometres of travel!",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

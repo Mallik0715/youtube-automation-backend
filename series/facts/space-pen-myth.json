@@ -1,0 +1,193 @@
+{
+  "id": "fact-space-pen-myth",
+  "kind": "fact",
+  "title": "The Space Pen Myth",
+  "interactive": false,
+  "branching": false,
+  "description": "The true story behind the famous space pen myth and how it was really made.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#space",
+    "#myths"
+  ],
+  "tags": [
+    "space pen myth",
+    "nasa pencils",
+    "fisher pen",
+    "space history",
+    "true facts"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Inventor",
+      "role": "Pen Developer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": [
+          "glasses"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Cosmonaut",
+      "role": "Russian Space Program",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "broad",
+        "skin": "tan",
+        "hair": "buzz",
+        "hairColor": "black",
+        "top": "uniform",
+        "topColor": "green",
+        "bottom": "pants",
+        "bottomColor": "green",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Inventor",
+    "B": "Cosmonaut"
+  },
+  "looks": {
+    "A": {
+      "name": "Inventor",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#8A9099",
+      "accent": "#3E6FB0",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Cosmonaut",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "broad",
+      "skin": "#D9A27A",
+      "hair": "#1F1A17",
+      "hairStyle": "buzz",
+      "hairPath": null,
+      "shirt": "#3F8F5F",
+      "shirtDark": "#31704a",
+      "sleeve": "#3F8F5F",
+      "pants": "#3F8F5F",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#295d3e",
+      "overalls": "#3F8F5F",
+      "accent": "#3F8F5F",
+      "top": "uniform",
+      "bottom": "pants",
+      "tie": true,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Space Pen Myth",
+      "hook": "Did NASA spend millions on a *space pen*?",
+      "segments": [
+        {
+          "scene": "lab",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "A popular story says NASA spent millions developing a pen that writes in space, while the Russians just used pencils.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "It is false.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Both used pencils at first, but pencil tips can break and float into equipment.",
+              "emotion": "worried",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The Fisher Pen Company developed the pressurised space pen with its own money in the nineteen sixties.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "NASA and the Soviet space program both bought them at a few dollars each, and they were used from nineteen sixty-eight.",
+              "emotion": "relieved",
+              "focus": "B",
+              "sfx": "pop"
+            },
+            {
+              "speaker": "N",
+              "text": "So nobody spent millions on a space pen after all.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

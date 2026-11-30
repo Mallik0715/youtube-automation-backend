@@ -1,0 +1,214 @@
+{
+  "id": "fact-channel-tunnel",
+  "kind": "fact",
+  "title": "Digging Under the Sea",
+  "interactive": false,
+  "branching": false,
+  "description": "English and French tunnelling teams meet under the sea after digging over 37 kilometres.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#engineering"
+  ],
+  "tags": [
+    "Channel Tunnel",
+    "history facts",
+    "England and France",
+    "tunnel breakthrough",
+    "true history"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Graham Fagg",
+      "role": "English tunneller",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "jacket",
+        "topColor": "orange",
+        "bottom": "pants",
+        "bottomColor": "blue",
+        "extras": [
+          "cap"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Philippe Cozette",
+      "role": "French tunneller",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "black",
+        "top": "jacket",
+        "topColor": "yellow",
+        "bottom": "pants",
+        "bottomColor": "blue",
+        "extras": [
+          "cap"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Graham Fagg",
+    "B": "Philippe Cozette"
+  },
+  "looks": {
+    "A": {
+      "name": "Graham Fagg",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#E9772A",
+      "shirtDark": "#b65d21",
+      "sleeve": "#E9772A",
+      "pants": "#3E6FB0",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#974d1b",
+      "overalls": "#3E6FB0",
+      "accent": "#E9772A",
+      "top": "jacket",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": "#a3531d",
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Philippe Cozette",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#1F1A17",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2B83E",
+      "shirtDark": "#bd9030",
+      "sleeve": "#F2B83E",
+      "pants": "#3E6FB0",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d7828",
+      "overalls": "#3E6FB0",
+      "accent": "#F2B83E",
+      "top": "jacket",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": "#a9812b",
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "Digging Under the Sea",
+      "hook": "Dug from both sides, they missed by *36 centimetres*.",
+      "segments": [
+        {
+          "scene": "tunnel",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Dug from both sides at once, the Channel Tunnel met right in the middle under the sea.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In 1990, English and French teams broke through after digging over 37 kilometres in total.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "They were only about 36 centimetres apart sideways.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "A",
+              "text": "Hello, Philippe!",
+              "emotion": "happy"
+            },
+            {
+              "speaker": "B",
+              "text": "Hello, Graham!",
+              "emotion": "happy"
+            },
+            {
+              "speaker": "N",
+              "text": "Workers Graham Fagg and Philippe Cozette shook hands through the hole.",
+              "emotion": "happy",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, digging underwater took a long time.",
+              "emotion": "worried",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "It is like threading a giant needle through miles of mud blindfolded.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The tunnel finally opened in 1994.",
+              "emotion": "happy",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "That is how England and France connected by hand.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

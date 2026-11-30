@@ -1,0 +1,167 @@
+{
+  "id": "fact-cleopatra-moon",
+  "kind": "fact",
+  "title": "Cleopatra & The Moon",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover the mind-bending historical fact about Cleopatra, the pyramids, and the Moon landing.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#space",
+    "#cleopatra"
+  ],
+  "tags": [
+    "Cleopatra history fact",
+    "pyramids and moon landing",
+    "ancient history timeline",
+    "Cleopatra time period",
+    "Great Pyramid of Giza"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Cleopatra",
+      "role": "Queen of Egypt",
+      "look": {
+        "age": "adult",
+        "gender": "female",
+        "build": "slim",
+        "skin": "tan",
+        "hair": "long",
+        "hairColor": "black",
+        "top": "dress",
+        "topColor": "gold",
+        "bottom": "skirt",
+        "bottomColor": "white",
+        "extras": [
+          "earrings"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Cleopatra"
+  },
+  "looks": {
+    "A": {
+      "name": "Cleopatra",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#D9A27A",
+      "hair": "#1F1A17",
+      "hairStyle": "long",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#3E6FB0",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#3E6FB0",
+      "accent": "#3E6FB0",
+      "top": "tee",
+      "bottom": "skirt",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": true,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "Cleopatra & The Moon",
+      "hook": "Cleopatra lived closer to the *Moon landing* than pyramids.",
+      "segments": [
+        {
+          "scene": "desert",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Cleopatra lived closer to the Moon landing than the pyramids.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In 69 BC, the famous queen was born in Egypt.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "By her time, the Great Pyramid of Giza was already an ancient tourist sight.",
+              "emotion": "smug",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It was built around 2560 BC.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "That is about 2500 years before Cleopatra lived.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Then, the first Moon landing happened in 1969.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "That was about 2000 years after Cleopatra died in 30 BC.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, history timelines can surprise us.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Time flows like a giant clock where old and new overlap.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "This unexpected gap changed how we view ancient history.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "So Cleopatra looked at older history than we look at her.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

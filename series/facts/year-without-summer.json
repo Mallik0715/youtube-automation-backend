@@ -1,0 +1,154 @@
+{
+  "id": "fact-year-without-summer",
+  "kind": "fact",
+  "title": "The Year Without A Summer",
+  "interactive": false,
+  "branching": false,
+  "description": "How a massive volcanic eruption created a freezing summer that gave birth to Frankenstein.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#science",
+    "#books"
+  ],
+  "tags": [
+    "Mount Tambora",
+    "Year Without a Summer",
+    "Mary Shelley",
+    "Frankenstein history",
+    "1816 eruption"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Mary Shelley",
+      "role": "Author",
+      "look": {
+        "age": "adult",
+        "gender": "female",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "long",
+        "hairColor": "brown",
+        "top": "dress",
+        "topColor": "blue",
+        "bottom": "skirt",
+        "bottomColor": "black"
+      },
+      "extras": []
+    }
+  ],
+  "names": {
+    "A": "Mary Shelley"
+  },
+  "looks": {
+    "A": {
+      "name": "Mary Shelley",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "long",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#3E6FB0",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#3E6FB0",
+      "accent": "#3E6FB0",
+      "top": "tee",
+      "bottom": "skirt",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Year Without A Summer",
+      "hook": "An *eruption* caused snow to fall in *June*.",
+      "segments": [
+        {
+          "scene": "gate",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "An eruption caused snow to fall in June.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In April 1815, Mount Tambora in Indonesia erupted.",
+              "emotion": "neutral",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "Its ash and gas spread in the high atmosphere and blocked sunlight.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "1816 became the Year Without a Summer.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Snow fell in New England in June.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Crops failed in Europe and North America and food prices rose.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "That gloomy summer, Mary Shelley was stuck indoors at Lake Geneva with friends during endless storms.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "She began writing Frankenstein.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, a volcanic winter sparked a horror classic.",
+              "emotion": "surprised",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

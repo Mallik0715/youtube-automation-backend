@@ -1,0 +1,209 @@
+{
+  "id": "fact-john-snow-pump",
+  "kind": "fact",
+  "title": "The Pump Handle That Stopped Cholera",
+  "interactive": false,
+  "branching": false,
+  "description": "How Doctor John Snow used a map to prove cholera spreads through water in 1854 London.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#science",
+    "#london"
+  ],
+  "tags": [
+    "John Snow cholera",
+    "Broad Street pump",
+    "1854 London outbreak",
+    "history of epidemiology",
+    "how cholera spreads"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "John Snow",
+      "role": "Doctor",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "sidepart",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "black",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": [
+          "beard"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Official",
+      "role": "Local Official",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "broad",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "grey",
+        "top": "coat",
+        "topColor": "brown",
+        "bottom": "pants",
+        "bottomColor": "brown",
+        "extras": [
+          "moustach"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "John Snow",
+    "B": "Official"
+  },
+  "looks": {
+    "A": {
+      "name": "John Snow",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "sidepart",
+      "hairPath": null,
+      "shirt": "#1E1E22",
+      "shirtDark": "#17171b",
+      "sleeve": "#1E1E22",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#141416",
+      "overalls": "#1E1E22",
+      "accent": "#1E1E22",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": true,
+      "mustache": true,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Official",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "broad",
+      "skin": "#F4CFAE",
+      "hair": "#B9BCC4",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#5A341A",
+      "shirtDark": "#462914",
+      "sleeve": "#5A341A",
+      "pants": "#5A341A",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#3b2211",
+      "overalls": "#5A341A",
+      "accent": "#5A341A",
+      "top": "coat",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Pump Handle That Stopped Cholera",
+      "hook": "Removing one *pump handle* stopped a deadly outbreak.",
+      "segments": [
+        {
+          "scene": "street",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Removing one pump handle stopped a deadly outbreak.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "In August 1854, in Soho, London, cholera killed hundreds of people in a few weeks.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Most doctors thought it spread through bad air.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Doctor John Snow marked the deaths on a map and saw they clustered around one water pump on Broad Street.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He convinced local officials to remove the pump's handle so nobody could use it.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "street",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "The outbreak was already slowing, but his map helped prove that cholera spreads through dirty water.",
+              "emotion": "relieved",
+              "focus": "B",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "So remember, the deadly disease came from the pump handle.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

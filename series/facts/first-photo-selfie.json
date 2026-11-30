@@ -1,0 +1,147 @@
+{
+  "id": "fact-first-photo-selfie",
+  "kind": "fact",
+  "title": "The First Selfie in History",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how a young lamp maker captured the very first selfie in 1839 using a camera and a lot of patience.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#photography"
+  ],
+  "tags": [
+    "first selfie",
+    "history facts",
+    "Robert Cornelius",
+    "1839 photography",
+    "historical facts"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Robert Cornelius",
+      "role": "lamp maker",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "messy",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Robert Cornelius"
+  },
+  "looks": {
+    "A": {
+      "name": "Robert Cornelius",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "messy",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#1E1E22",
+      "accent": "#F2F2F2",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The First Selfie in History",
+      "hook": "The *first selfie* was taken in 1839!",
+      "segments": [
+        {
+          "scene": "shop",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "The *first selfie* was taken in 1839!",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In Philadelphia, Robert Cornelius, a young lamp maker interested in chemistry, set up a camera behind his family shop.",
+              "emotion": "neutral",
+              "focus": "A",
+              "sfx": "footsteps"
+            },
+            {
+              "speaker": "N",
+              "text": "He took the lens cap off.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He ran into the frame and sat still for several minutes.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Then he put the cap back on.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The picture shows him with messy hair and arms crossed.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It is believed to be the first photograph of a person taken by themselves, the first selfie.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Proof that people have always loved taking pictures of themselves.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

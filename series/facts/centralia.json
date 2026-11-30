@@ -1,0 +1,150 @@
+{
+  "id": "fact-centralia",
+  "kind": "fact",
+  "title": "The Town That Sits On A Fire",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover the true story of Centralia, Pennsylvania, a town sitting over an unquenchable underground coal fire.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#centralia",
+    "#pennsylvania"
+  ],
+  "tags": [
+    "Centralia Pennsylvania",
+    "underground coal fire",
+    "ghost town",
+    "1962 fire",
+    "true story"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Townsperson",
+      "role": "Resident of Centralia",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "jacket",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Townsperson"
+  },
+  "looks": {
+    "A": {
+      "name": "Townsperson",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#8A9099",
+      "accent": "#3E6FB0",
+      "top": "jacket",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Town That Sits On A Fire",
+      "hook": "A fire burning underground since *1962*",
+      "segments": [
+        {
+          "scene": "road",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In nineteen sixty two, a trash fire at a dump in Centralia, Pennsylvania, spread into an underground coal seam.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "The massive blaze could not be put out.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It began burning continuously beneath the town.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Thick smoke and toxic gas started coming up through cracks in the roads and gardens.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "Most people were forced to move out in the nineteen eighties.",
+              "emotion": "neutral",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The population plummeted from over a thousand people to only a handful.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The fire has burned under the town ever since.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It is expected to burn for many more years.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

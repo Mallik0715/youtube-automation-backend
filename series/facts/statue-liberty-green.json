@@ -1,0 +1,147 @@
+{
+  "id": "fact-statue-liberty-green",
+  "kind": "fact",
+  "title": "The Statue of Liberty Was Brown!",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover the surprising true story of how America's famous green landmark used to look like a brand new penny.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#statueofliberty"
+  ],
+  "tags": [
+    "Statue of Liberty history",
+    "copper statue",
+    "patina green",
+    "New York history",
+    "fun historical facts"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Builder",
+      "role": "Copper worker",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "tan",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "brown",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Builder"
+  },
+  "looks": {
+    "A": {
+      "name": "Builder",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#D9A27A",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#5A341A",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#5A341A",
+      "accent": "#3E6FB0",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Statue of Liberty Was Brown!",
+      "hook": "The *Statue of Liberty* used to be brown.",
+      "segments": [
+        {
+          "scene": "shore",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "The Statue of Liberty used to be the shiny reddish-brown colour of a new penny.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "When it arrived in New York in 1886, its skin was made of thin copper sheets.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Wind, rain, and sea air battered the metal day after day.",
+              "emotion": "worried",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "The copper reacted to the weather and formed a thin green layer called patina.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "This amazing transformation took about 20 to 30 years to cover the entire monument.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, that green layer protects the copper underneath from damage.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Officials once thought about painting it, but people strongly objected.",
+              "emotion": "angry",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "So that famous giant penny turned into a giant green landmark.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": "fact-chelyabinsk",
+  "kind": "fact",
+  "title": "The Meteor Caught By Dashcams",
+  "interactive": false,
+  "branching": false,
+  "description": "Watch how a massive meteor explosion over Chelyabinsk was captured by hundreds of dashboard cameras in 2013.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#meteor",
+    "#russia",
+    "#science"
+  ],
+  "tags": [
+    "Chelyabinsk meteor",
+    "dashcam footage",
+    "space rock explosion",
+    "2013 meteor",
+    "shock wave"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Driver",
+      "role": "Car driver",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "jacket",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Driver"
+  },
+  "looks": {
+    "A": {
+      "name": "Driver",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#1E1E22",
+      "accent": "#3E6FB0",
+      "top": "jacket",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Meteor Caught By Dashcams",
+      "hook": "A space rock outshone the *Sun* over Russia.",
+      "segments": [
+        {
+          "scene": "road",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "On February 15th, 2013, a space rock about twenty metres wide entered the atmosphere over Chelyabinsk.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It exploded in the sky, burning brighter than the Sun for a brief moment.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "About a minute later, the terrifying shock wave arrived across the city.",
+              "emotion": "scared",
+              "fx": "shake",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "The blast shattered windows everywhere, hurting about 1500 people mostly from flying glass.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Because many drivers in Russia use dashboard cameras, the entire event was filmed from hundreds of angles.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It is just like seeing lightning flash before you finally hear the thunder roar.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "This massive footage gave scientists a rare look at an atmospheric space explosion.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Who knew everyday driving dashcams would catch a visiting rock outshine the Sun?",
+              "emotion": "surprised",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

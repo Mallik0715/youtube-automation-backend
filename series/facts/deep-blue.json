@@ -1,0 +1,227 @@
+{
+  "id": "fact-deep-blue",
+  "kind": "fact",
+  "title": "Man Versus Machine",
+  "interactive": false,
+  "branching": false,
+  "description": "In May 1997, Garry Kasparov faced IBM's Deep Blue in New York.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#chess",
+    "#history",
+    "#tech"
+  ],
+  "tags": [
+    "chess",
+    "Kasparov",
+    "Deep Blue",
+    "IBM",
+    "computer"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Garry Kasparov",
+      "role": "Chess Champion",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "curly",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": []
+      }
+    },
+    {
+      "code": "B",
+      "name": "Deep Blue",
+      "role": "IBM Computer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "broad",
+        "skin": "light",
+        "hair": "buzz",
+        "hairColor": "black",
+        "top": "suit",
+        "topColor": "grey",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Garry Kasparov",
+    "B": "Deep Blue"
+  },
+  "looks": {
+    "A": {
+      "name": "Garry Kasparov",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "curly",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#1E1E22",
+      "accent": "#3E6FB0",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Deep Blue",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "broad",
+      "skin": "#EDC09A",
+      "hair": "#1F1A17",
+      "hairStyle": "buzz",
+      "hairPath": null,
+      "shirt": "#8A9099",
+      "shirtDark": "#6c7077",
+      "sleeve": "#8A9099",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#5a5e63",
+      "overalls": "#8A9099",
+      "accent": "#8A9099",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "Man Versus Machine",
+      "hook": "A computer defeated the world *chess* champion for the first time.",
+      "segments": [
+        {
+          "scene": "meeting",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In May 1997 in New York, world chess champion Garry Kasparov played a six-game match against IBM's computer Deep Blue.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He had beaten an earlier version of the machine in 1996 without much trouble.",
+              "emotion": "smug",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The computer calculated millions of positions per second, staring down the human champion across the board.",
+              "emotion": "neutral",
+              "focus": "B",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "This time, the machine fought back fiercely across multiple intense games.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Deep Blue won the match 3.5 to 2.5, making history.",
+              "emotion": "happy",
+              "fx": "shake",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "This was the first time a computer beat a reigning world champion under normal tournament conditions.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Kasparov grew deeply suspicious of one surprising move made during the games.",
+              "emotion": "angry",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He immediately asked for a rematch to settle the score.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, IBM refused the challenge and retired the machine.",
+              "emotion": "neutral",
+              "focus": "B",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "Just like unplugging a clock before the second round, the match was over forever.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "This single event marked the dawn of artificial intelligence superiority in board games.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "A computer defeated the world chess champion, changing the game forever.",
+              "emotion": "surprised",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

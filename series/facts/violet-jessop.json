@@ -1,0 +1,172 @@
+{
+  "id": "fact-violet-jessop",
+  "kind": "fact",
+  "title": "The Nurse Who Survived Three Shipwrecks",
+  "interactive": false,
+  "branching": false,
+  "description": "Meet Violet Jessop, the nurse who survived the Olympic, Titanic, and Britannic disasters.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#titanic",
+    "#history"
+  ],
+  "tags": [
+    "Violet Jessop",
+    "Titanic survivor",
+    "Britannic sinking",
+    "Olympic collision",
+    "Miss Unsinkable"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Violet Jessop",
+      "role": "Stewardess and nurse",
+      "look": {
+        "age": "adult",
+        "gender": "female",
+        "build": "average",
+        "skin": "fair",
+        "hair": "bun",
+        "hairColor": "brown",
+        "top": "uniform",
+        "topColor": "blue",
+        "bottom": "skirt",
+        "bottomColor": "blue",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Violet Jessop"
+  },
+  "looks": {
+    "A": {
+      "name": "Violet Jessop",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "bun",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#3E6FB0",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#3E6FB0",
+      "accent": "#3E6FB0",
+      "top": "uniform",
+      "bottom": "skirt",
+      "tie": true,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": true,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Nurse Who Survived Three Shipwrecks",
+      "hook": "She survived *three* of history's worst ship disasters!",
+      "segments": [
+        {
+          "scene": "deck",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "She survived three of history's worst ship disasters!",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In nineteen eleven, Violet Jessop worked as a nurse on the ocean liner Olympic.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The ship collided with a warship.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "It stayed afloat, but that was just the beginning.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In nineteen twelve, she stepped onto its sister ship, the Titanic.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The Titanic hit an iceberg and sank into the freezing ocean.",
+              "emotion": "scared",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "She was put into a lifeboat and survived.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In nineteen sixteen, during World War One, she served on the third sister ship, the Britannic.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The Britannic hit a mine and sank rapidly.",
+              "emotion": "scared",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "She jumped into the water and survived once again.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "People everywhere started calling her Miss Unsinkable.",
+              "emotion": "smug",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "She truly lived up to the name Miss Unsinkable.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "id": "fact-penicillin",
+  "kind": "fact",
+  "title": "The Mould That Saved Millions",
+  "interactive": false,
+  "branching": false,
+  "description": "How a holiday, a mouldy dish, and a breakthrough saved millions of lives.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#science",
+    "#history"
+  ],
+  "tags": [
+    "Alexander Fleming",
+    "penicillin",
+    "history",
+    "science",
+    "Nobel Prize"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Alexander Fleming",
+      "role": "Scientist",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": [
+          "glasses"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Howard Florey",
+      "role": "Scientist",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "sidepart",
+        "hairColor": "grey",
+        "top": "suit",
+        "topColor": "grey",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Alexander Fleming",
+    "B": "Howard Florey"
+  },
+  "looks": {
+    "A": {
+      "name": "Alexander Fleming",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#1E1E22",
+      "accent": "#F2F2F2",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Howard Florey",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#B9BCC4",
+      "hairStyle": "sidepart",
+      "hairPath": null,
+      "shirt": "#8A9099",
+      "shirtDark": "#6c7077",
+      "sleeve": "#8A9099",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#5a5e63",
+      "overalls": "#8A9099",
+      "accent": "#8A9099",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Mould That Saved Millions",
+      "hook": "A messy lab created *penicillin*!",
+      "segments": [
+        {
+          "scene": "lab",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "A mouldy dish saved millions of lives!",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "pop"
+            },
+            {
+              "speaker": "N",
+              "text": "In 1928, London, scientist Alexander Fleming came back from a holiday.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He entered his untidy lab.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "On one dish of bacteria, a strange mould had grown.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Around the mould, the bacteria had died.",
+              "emotion": "surprised",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The mould was Penicillium, and he called the substance penicillin.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "lab",
+          "night": false,
+          "cast": [
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "It was hard to make at first.",
+              "emotion": "worried",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Only in the 1940s did Howard Florey and Ernst Chain's team find how to produce it.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, it became the first widely used antibiotic.",
+              "emotion": "happy",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "It works like a shield against tiny dangerous germs.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Because of this breakthrough, it has saved millions of lives.",
+              "emotion": "happy",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Fleming, Florey, and Chain shared the Nobel Prize in 1945.",
+              "emotion": "smug",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Who knew leaving a messy lab could change the world?",
+              "emotion": "happy",
+              "focus": "B",
+              "sfx": "stinger"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

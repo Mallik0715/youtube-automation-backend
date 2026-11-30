@@ -1,0 +1,148 @@
+{
+  "id": "fact-pizza-to-space",
+  "kind": "fact",
+  "title": "The Pizza Delivered to Space",
+  "interactive": false,
+  "branching": false,
+  "description": "In 2001, Pizza Hut paid to send a specially made pizza to the International Space Station on a Russian supply rocket.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#space",
+    "#pizzahut",
+    "#history"
+  ],
+  "tags": [
+    "pizza in space",
+    "pizza hut space delivery",
+    "international space station 2001",
+    "yuri usachov pizza",
+    "space pizza ad"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Yuri Usachov",
+      "role": "Cosmonaut",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "white",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Yuri Usachov"
+  },
+  "looks": {
+    "A": {
+      "name": "Yuri Usachov",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#F2F2F2",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#F2F2F2",
+      "accent": "#F2F2F2",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Pizza Delivered to Space",
+      "hook": "Pizza Hut delivered a pizza to *space*!",
+      "segments": [
+        {
+          "scene": "room",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Pizza Hut paid to send a pizza to the International Space Station.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "In 2001, the pizza arrived on a Russian supply rocket.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It was made with extra-salty salami because normal pepperoni would not last.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The pie was sized to fit right inside the rocket.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Russian cosmonaut Yuri Usachov heated it in the station's oven.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He ate it while floating in orbit.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The whole thing was filmed for an advert.",
+              "emotion": "smug",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It went down in history as the first pizza delivered to space.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

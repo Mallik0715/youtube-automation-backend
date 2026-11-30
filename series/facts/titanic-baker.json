@@ -1,0 +1,148 @@
+{
+  "id": "fact-titanic-baker",
+  "kind": "fact",
+  "title": "The Baker Who Survived Titanic",
+  "interactive": false,
+  "branching": false,
+  "description": "The true story of Titanic's chief baker who survived hours in freezing water.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#titanic",
+    "#history",
+    "#survival"
+  ],
+  "tags": [
+    "titanic history",
+    "charles joughin",
+    "titanic baker",
+    "true survival stories",
+    "titanic iceberg"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Charles Joughin",
+      "role": "Chief baker",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "uniform",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Charles Joughin"
+  },
+  "looks": {
+    "A": {
+      "name": "Charles Joughin",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#1E1E22",
+      "accent": "#F2F2F2",
+      "top": "uniform",
+      "bottom": "pants",
+      "tie": true,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Baker Who Survived Titanic",
+      "hook": "He drank whisky and *survived* freezing ocean water.",
+      "segments": [
+        {
+          "scene": "deck",
+          "night": true,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "On April fifteenth, nineteen twelve, Charles Joughin was the chief baker on the Titanic.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "As the ship sank, he helped people into lifeboats.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He threw deck chairs into the sea for people to hold on to.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He later said he had been drinking whisky.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He rode the stern down as the ship sank.",
+              "emotion": "scared",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He stepped into the water and barely got his hair wet.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He stayed in the freezing water for hours.",
+              "emotion": "crying",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He was pulled onto an overturned lifeboat, and survived.",
+              "emotion": "relieved",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

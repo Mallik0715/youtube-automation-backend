@@ -1,0 +1,234 @@
+{
+  "id": "fact-post-it-note",
+  "kind": "fact",
+  "title": "The Failed Glue That Made Billions",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how a failed super-strong adhesive experiment accidentally led to the invention of Post-it Notes.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#innovation"
+  ],
+  "tags": [
+    "post-it notes",
+    "spencer silver",
+    "art fry",
+    "3m history",
+    "accidental inventions"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Spencer Silver",
+      "role": "Scientist",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "sidepart",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "brown",
+        "extras": [
+          "glasses"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Art Fry",
+      "role": "Colleague",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "grey",
+        "top": "suit",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "blue",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Spencer Silver",
+    "B": "Art Fry"
+  },
+  "looks": {
+    "A": {
+      "name": "Spencer Silver",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "sidepart",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#5A341A",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#5A341A",
+      "accent": "#F2F2F2",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Art Fry",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#B9BCC4",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#3E6FB0",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#3E6FB0",
+      "accent": "#3E6FB0",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Failed Glue That Made Billions",
+      "hook": "A failed glue created the world's favorite *office* product.",
+      "segments": [
+        {
+          "scene": "lab",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In 1968, scientist Spencer Silver tried to make a super-strong glue at 3M.",
+              "emotion": "neutral",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "He made a weak one instead that stuck, but peeled off easily without leaving marks.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Nobody knew what to use it for.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "gate",
+          "night": false,
+          "cast": [
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In 1974, his colleague Art Fry sang in a church choir.",
+              "emotion": "neutral",
+              "fx": "shake",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "His paper bookmarks kept falling out of his hymn book.",
+              "emotion": "worried",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "He put Silver's glue on the bookmarks.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "They stayed and peeled off cleanly.",
+              "emotion": "happy",
+              "focus": "B"
+            }
+          ]
+        },
+        {
+          "scene": "office",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "3M launched Post-it Notes in 1980.",
+              "emotion": "happy",
+              "focus": "A",
+              "sfx": "pop"
+            },
+            {
+              "speaker": "N",
+              "text": "They became one of the best-selling office products in the world.",
+              "emotion": "smug",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Proof that a terrible glue can stick around forever.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

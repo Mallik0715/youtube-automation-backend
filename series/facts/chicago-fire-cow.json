@@ -1,0 +1,213 @@
+{
+  "id": "fact-chicago-fire-cow",
+  "kind": "fact",
+  "title": "The Cow That Started Chicago",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover the true story of Mrs. O'Leary's cow, blamed for the Great Chicago Fire until a reporter confessed.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#chicago",
+    "#facts"
+  ],
+  "tags": [
+    "great chicago fire",
+    "mrs oleary",
+    "michael ahern",
+    "chicago history",
+    "true story"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Catherine O'Leary",
+      "role": "Barn owner",
+      "look": {
+        "age": "adult",
+        "gender": "female",
+        "build": "average",
+        "skin": "fair",
+        "hair": "bun",
+        "hairColor": "brown",
+        "top": "dress",
+        "topColor": "blue",
+        "bottom": "skirt",
+        "bottomColor": "black",
+        "extras": []
+      }
+    },
+    {
+      "code": "B",
+      "name": "Michael Ahern",
+      "role": "Reporter",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "sidepart",
+        "hairColor": "black",
+        "top": "suit",
+        "topColor": "grey",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Catherine O'Leary",
+    "B": "Michael Ahern"
+  },
+  "looks": {
+    "A": {
+      "name": "Catherine O'Leary",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "bun",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#3E6FB0",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#3E6FB0",
+      "accent": "#3E6FB0",
+      "top": "tee",
+      "bottom": "skirt",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": true,
+      "creepy": false
+    },
+    "B": {
+      "name": "Michael Ahern",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#1F1A17",
+      "hairStyle": "sidepart",
+      "hairPath": null,
+      "shirt": "#8A9099",
+      "shirtDark": "#6c7077",
+      "sleeve": "#8A9099",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#5a5e63",
+      "overalls": "#8A9099",
+      "accent": "#8A9099",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Cow That Started Chicago",
+      "hook": "A cow was *falsely blamed* for burning Chicago.",
+      "segments": [
+        {
+          "scene": "home",
+          "night": true,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "On October 8, 1871, the Great Chicago Fire burned for about two days and destroyed a huge part of the city.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "thunder"
+            },
+            {
+              "speaker": "N",
+              "text": "Newspapers blamed Mrs. Catherine O'Leary's cow for kicking over a lantern in her barn, where the fire started.",
+              "emotion": "worried",
+              "fx": "shake",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "office",
+          "night": false,
+          "cast": [
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In 1893, the reporter Michael Ahern admitted he had completely made up the famous cow story.",
+              "emotion": "smug",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, the myth had already spread everywhere across the country for decades.",
+              "emotion": "worried",
+              "focus": "B"
+            }
+          ]
+        },
+        {
+          "scene": "street",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Like a false rumor that ruins a reputation, the fake tale stuck.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In 1997, the Chicago city council finally and officially cleared Mrs. O'Leary and her cow.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Turns out, the cow never started the fire after all.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

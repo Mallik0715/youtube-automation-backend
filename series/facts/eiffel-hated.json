@@ -1,0 +1,175 @@
+{
+  "id": "fact-eiffel-hated",
+  "kind": "fact",
+  "title": "The Tower Paris Hated",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how the hated Eiffel Tower was saved from demolition by becoming a giant radio antenna.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#paris",
+    "#eiffeltower"
+  ],
+  "tags": [
+    "Eiffel Tower history",
+    "Paris landmark",
+    "Gustave Eiffel",
+    "World Fair 1889",
+    "history facts"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Gustave Eiffel",
+      "role": "Engineer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "sidepart",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "grey",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": [
+          "moustache"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Gustave Eiffel"
+  },
+  "looks": {
+    "A": {
+      "name": "Gustave Eiffel",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "sidepart",
+      "hairPath": null,
+      "shirt": "#8A9099",
+      "shirtDark": "#6c7077",
+      "sleeve": "#8A9099",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#5a5e63",
+      "overalls": "#1E1E22",
+      "accent": "#8A9099",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": true,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Tower Paris Hated",
+      "hook": "Artists protested to *tear down* the Eiffel Tower!",
+      "segments": [
+        {
+          "scene": "street",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "The Eiffel Tower was built for the eighteen eighty-nine World's Fair in Paris.",
+              "emotion": "neutral",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "In eighteen eighty-seven, a group of famous artists and writers published a harsh protest.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "They called the massive iron structure completely useless and monstrous.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It was only meant to stand for twenty years before being dismantled.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Gustave Eiffel desperately needed a clever way to save his creation.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "He quickly made the tower useful for important science experiments.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Then he transformed the top into a giant radio antenna.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, this brilliant trick made the military realize they needed it.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Think of it like keeping a giant broken appliance just because you plugged a router into it.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Because of this clever rescue, the demolition plans were dropped forever.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Today, it stands proudly as the ultimate symbol of Paris.",
+              "emotion": "smug",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It remains one of the most visited monuments in the entire world.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

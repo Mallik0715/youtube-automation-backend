@@ -1,0 +1,163 @@
+{
+  "id": "fact-tacoma-narrows",
+  "kind": "fact",
+  "title": "The Bridge That Danced Apart",
+  "interactive": false,
+  "branching": false,
+  "description": "How Galloping Gertie fell into the water on November 7, 1940.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#bridge",
+    "#science"
+  ],
+  "tags": [
+    "Tacoma Narrows Bridge",
+    "Galloping Gertie",
+    "bridge collapse",
+    "1940",
+    "wind tunnel"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Driver",
+      "role": "Thrill-seeker",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Driver"
+  },
+  "looks": {
+    "A": {
+      "name": "Driver",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#8A9099",
+      "accent": "#3E6FB0",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Bridge That Danced Apart",
+      "hook": "A bridge that *danced* until it tore itself apart!",
+      "segments": [
+        {
+          "scene": "road",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "A bridge that danced until it tore itself apart!",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "In Washington state, the Tacoma Narrows Bridge opened on July 1st, 1940.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It was very thin and light, and moved up and down in the wind.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "People called it Galloping Gertie, and some drove over it for fun.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "On November 7th, 1940, in a wind of about 40 miles an hour, it began to twist.",
+              "emotion": "worried",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The twisting grew bigger until the middle of the bridge tore apart and fell into the water.",
+              "emotion": "scared",
+              "fx": "shake",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, no people died, and it was filmed.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It fluttered just like a flag flapping in the wind.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "After this, engineers began testing bridge designs in wind tunnels.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "That is how Galloping Gertie changed bridge building forever.",
+              "emotion": "surprised",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

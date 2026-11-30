@@ -1,0 +1,237 @@
+{
+  "id": "fact-pringles-can",
+  "kind": "fact",
+  "title": "The Inventor Buried In A Pringles Can",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover the true story of Fredric Baur, the chemist who invented the iconic Pringles can and was actually buried in one.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#inventor",
+    "#history",
+    "#facts"
+  ],
+  "tags": [
+    "Fredric Baur",
+    "Pringles can inventor",
+    "buried in Pringles can",
+    "Procter and Gamble",
+    "weird true stories"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Fredric Baur",
+      "role": "Chemist and inventor",
+      "look": {
+        "age": "elder",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "grey",
+        "hairColor": "grey",
+        "top": "shirt",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": [
+          "glasses"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Child",
+      "role": "Fredric's child",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "grey",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Fredric Baur",
+    "B": "Child"
+  },
+  "looks": {
+    "A": {
+      "name": "Fredric Baur",
+      "custom": true,
+      "size": 0.96,
+      "headScale": 1,
+      "stoop": 4,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#B9BCC4",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#1E1E22",
+      "accent": "#3E6FB0",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": true,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Child",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#8A9099",
+      "shirtDark": "#6c7077",
+      "sleeve": "#8A9099",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#5a5e63",
+      "overalls": "#8A9099",
+      "accent": "#8A9099",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Inventor Buried In A Pringles Can",
+      "hook": "He designed the Pringles can and *wanted to be buried* in it.",
+      "segments": [
+        {
+          "scene": "office",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "He was a chemist at Procter and Gamble who designed the iconic Pringles can in the nineteen-sixties.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It was the tall tube built to stack the chips neatly.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He was so proud of his design that he made an unusual final request.",
+              "emotion": "surprised",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "home",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "He asked his family to bury him inside one.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "When he died in two thousand and eight, his children decided to honor his wish.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "gate",
+          "night": false,
+          "cast": [
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "They placed some of his cremated ashes inside a Pringles can and buried it.",
+              "emotion": "relieved",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, his family followed his exact instructions.",
+              "emotion": "happy",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, there was only room for a portion of his ashes in the tube.",
+              "emotion": "surprised",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Just like stacking chips, space is always limited.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "His packaging innovation literally followed him to the grave.",
+              "emotion": "smug",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "He truly lived and died in the can.",
+              "emotion": "happy",
+              "focus": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

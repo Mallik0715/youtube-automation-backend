@@ -1,0 +1,165 @@
+{
+  "id": "fact-great-wall-myth",
+  "kind": "fact",
+  "title": "The Great Wall Space Myth Busted",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover why the famous myth about the Great Wall of China being visible from space is completely false.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#space",
+    "#myth",
+    "#china"
+  ],
+  "tags": [
+    "great wall space myth",
+    "yang liwei space",
+    "visible from space",
+    "astronaut facts",
+    "true story shorts"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Yang Liwei",
+      "role": "Astronaut",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "light",
+        "hair": "short",
+        "hairColor": "black",
+        "top": "suit",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "white",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Yang Liwei"
+  },
+  "looks": {
+    "A": {
+      "name": "Yang Liwei",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#EDC09A",
+      "hair": "#1F1A17",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#F2F2F2",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#F2F2F2",
+      "accent": "#F2F2F2",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Great Wall Space Myth Busted",
+      "hook": "You *cannot* see the Great Wall from space.",
+      "segments": [
+        {
+          "scene": "controlroom",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "A popular claim says the Great Wall of China is the only human-made thing visible from space.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It is false.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "The wall is very long but only a few metres wide.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It is also similar in colour to the land around it.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In 2003, China's first astronaut went up.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "A",
+              "text": "I could not see it.",
+              "emotion": "neutral"
+            },
+            {
+              "speaker": "N",
+              "text": "Astronauts say city lights at night, roads, and airports are much easier to spot.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, your eyes alone are not built for spotting ancient stone walls from orbit.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It is like trying to spot a single human hair from across a massive football field.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "This popular space myth finally crumbled.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "So much for the *only* thing you can see.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

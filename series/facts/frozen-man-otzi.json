@@ -1,0 +1,241 @@
+{
+  "id": "fact-frozen-man-otzi",
+  "kind": "fact",
+  "title": "The 5,000-Year-Old Hiker",
+  "interactive": false,
+  "branching": false,
+  "description": "Two hikers in the Alps made the discovery of a lifetime when they found the mummified remains of Otzi the Iceman.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#archaeology"
+  ],
+  "tags": [
+    "otzi the iceman",
+    "alps mummy",
+    "ancient history",
+    "historical mysteries",
+    "archaeology discovery"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "German Hiker",
+      "role": "Hiker",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "jacket",
+        "topColor": "red",
+        "bottom": "pants",
+        "bottomColor": "blue"
+      }
+    },
+    {
+      "code": "B",
+      "name": "Otzi",
+      "role": "Iceman",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "tan",
+        "hair": "long",
+        "hairColor": "brown",
+        "top": "coat",
+        "topColor": "brown",
+        "bottom": "pants",
+        "bottomColor": "brown",
+        "extras": [
+          "beard"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "German Hiker",
+    "B": "Otzi"
+  },
+  "looks": {
+    "A": {
+      "name": "German Hiker",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#D63C3C",
+      "shirtDark": "#a72f2f",
+      "sleeve": "#D63C3C",
+      "pants": "#3E6FB0",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#8b2727",
+      "overalls": "#3E6FB0",
+      "accent": "#D63C3C",
+      "top": "jacket",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Otzi",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#D9A27A",
+      "hair": "#5A341A",
+      "hairStyle": "long",
+      "hairPath": null,
+      "shirt": "#5A341A",
+      "shirtDark": "#462914",
+      "sleeve": "#5A341A",
+      "pants": "#5A341A",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#3b2211",
+      "overalls": "#5A341A",
+      "accent": "#5A341A",
+      "top": "coat",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": true,
+      "mustache": true,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The 5,000-Year-Old Hiker",
+      "hook": "A routine hike revealed a 5,000-year-old murder victim!",
+      "segments": [
+        {
+          "scene": "snow",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "A routine hike in the Alps turned into an ancient crime scene.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "In September 1991, two German hikers walked the Otztal Alps on the border of Austria and Italy.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "icecave",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "They found a body trapped in melting ice and thought it was just a lost modern climber.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Instead, they stumbled upon a man who died about 5,300 years ago.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "He is now famously known to the world as Otzi.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "He was so remarkably well kept that scientists could study his clothes.",
+              "emotion": "surprised",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "They also found his copper axe, a bow and arrows, and even his last meal.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, detailed scans later revealed a hidden truth.",
+              "emotion": "worried",
+              "focus": "B",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "An arrowhead was lodged deep in his shoulder.",
+              "emotion": "surprised",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Otzi had actually been shot.",
+              "emotion": "scared",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Just like finding a modern cold case in a giant freezer.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "This accidental discovery solved a homicide that went cold over five millennia ago.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Talk about the ultimate unsolved mystery waiting on ice.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

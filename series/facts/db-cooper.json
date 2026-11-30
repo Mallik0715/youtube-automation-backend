@@ -1,0 +1,209 @@
+{
+  "id": "fact-db-cooper",
+  "kind": "fact",
+  "title": "The Skyjacker Who Vanished",
+  "interactive": false,
+  "branching": false,
+  "description": "A man hijacked a plane for 200,000 dollars in 1971, jumped into a storm, and vanished completely.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#mystery"
+  ],
+  "tags": [
+    "DB Cooper",
+    "hijacking",
+    "unsolved mystery",
+    "1971",
+    "plane jump"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Dan Cooper",
+      "role": "Hijacker",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "black",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": [
+          "glasses"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Boy",
+      "role": "Finder",
+      "look": {
+        "age": "child",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "messy",
+        "hairColor": "blonde",
+        "top": "sweater",
+        "topColor": "red",
+        "bottom": "pants",
+        "bottomColor": "blue",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Dan Cooper",
+    "B": "Boy"
+  },
+  "looks": {
+    "A": {
+      "name": "Dan Cooper",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#1E1E22",
+      "shirtDark": "#17171b",
+      "sleeve": "#1E1E22",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#141416",
+      "overalls": "#1E1E22",
+      "accent": "#1E1E22",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Boy",
+      "custom": true,
+      "size": 0.74,
+      "headScale": 1.2,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#E2BC5C",
+      "hairStyle": "messy",
+      "hairPath": null,
+      "shirt": "#D63C3C",
+      "shirtDark": "#a72f2f",
+      "sleeve": "#D63C3C",
+      "pants": "#3E6FB0",
+      "shoes": "#D63C3C",
+      "strings": "#F2F2F2",
+      "shawl": "#8b2727",
+      "overalls": "#3E6FB0",
+      "accent": "#D63C3C",
+      "top": "sweater",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Skyjacker Who Vanished",
+      "hook": "The only *unsolved* plane hijacking in American history.",
+      "segments": [
+        {
+          "scene": "train",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "On November 24, 1971, a man using the name Dan Cooper hijacked a plane flying from Portland to Seattle, saying he had a bomb.",
+              "emotion": "neutral",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "At Seattle, he swapped the passengers for 200,000 dollars and four parachutes.",
+              "emotion": "smug",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The plane took off again and flew into the night over the forests of the Pacific Northwest.",
+              "emotion": "neutral",
+              "focus": "A",
+              "sfx": "thunder"
+            },
+            {
+              "speaker": "N",
+              "text": "He jumped out of the back stairs into a storm with the money.",
+              "emotion": "surprised",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He was never found.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, in 1980 a boy found about 5,800 dollars of the ransom money, rotting, on the bank of the Columbia River.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Like a letter dropped in a massive ocean, the rest vanished into the wilderness.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "This remains the only unsolved plane hijacking in US history.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "And that is how Dan Cooper became a legend by simply stepping out the back door.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

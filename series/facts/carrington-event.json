@@ -1,0 +1,213 @@
+{
+  "id": "fact-carrington-event",
+  "kind": "fact",
+  "title": "Telegraph Wires On Fire",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how the 1859 Carrington Event solar storm shocked telegraph operators and set wires on fire.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#science",
+    "#sun"
+  ],
+  "tags": [
+    "Carrington Event",
+    "solar storm 1859",
+    "telegraph fire",
+    "Richard Carrington",
+    "aurora Caribbean"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Richard Carrington",
+      "role": "Astronomer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "sidepart",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "grey",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": [
+          "beard"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Operator",
+      "role": "Telegraph Operator",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "black",
+        "top": "shirt",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Richard Carrington",
+    "B": "Operator"
+  },
+  "looks": {
+    "A": {
+      "name": "Richard Carrington",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "sidepart",
+      "hairPath": null,
+      "shirt": "#8A9099",
+      "shirtDark": "#6c7077",
+      "sleeve": "#8A9099",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#5a5e63",
+      "overalls": "#8A9099",
+      "accent": "#8A9099",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": true,
+      "mustache": true,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Operator",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#1F1A17",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#1E1E22",
+      "accent": "#F2F2F2",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "Telegraph Wires On Fire",
+      "hook": "Solar storm caused *telegraphs* to *catch fire*.",
+      "segments": [
+        {
+          "scene": "controlroom",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "A solar storm once set telegraph wires on fire.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "On September first 1859, astronomer Richard Carrington saw a bright flare on the Sun.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The next day, a huge solar storm hit Earth.",
+              "emotion": "surprised",
+              "fx": "shake",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "office",
+          "night": false,
+          "cast": [
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Telegraph wires sparked and some operators got electric shocks.",
+              "emotion": "scared",
+              "focus": "B",
+              "sfx": "pop"
+            },
+            {
+              "speaker": "N",
+              "text": "Some operators unplugged their batteries and still sent messages using the current from the storm.",
+              "emotion": "surprised",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Auroras were seen as far south as the Caribbean.",
+              "emotion": "happy",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "They were so bright people woke up thinking it was morning.",
+              "emotion": "surprised",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "It is called the Carrington Event.",
+              "emotion": "neutral",
+              "focus": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

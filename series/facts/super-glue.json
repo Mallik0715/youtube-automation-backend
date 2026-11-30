@@ -1,0 +1,169 @@
+{
+  "id": "fact-super-glue",
+  "kind": "fact",
+  "title": "The Accidental Super Glue",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how a failed World War Two invention turned into Super Glue.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#science",
+    "#history",
+    "#invention"
+  ],
+  "tags": [
+    "super glue history",
+    "harry coover",
+    "eastman kodak",
+    "accidental inventions",
+    "world war two science"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Harry Coover",
+      "role": "Chemist",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": [
+          "glasses"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Harry Coover"
+  },
+  "looks": {
+    "A": {
+      "name": "Harry Coover",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#8A9099",
+      "accent": "#F2F2F2",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Accidental Super Glue",
+      "hook": "A *useless* wartime plastic became the *world's* strongest adhesive.",
+      "segments": [
+        {
+          "scene": "lab",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "A useless wartime plastic became the world's strongest adhesive.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "pop"
+            },
+            {
+              "speaker": "N",
+              "text": "In 1942, chemist Harry Coover tried making clear plastic for gun sights.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "One material, cyanoacrylate, stuck to everything it touched.",
+              "emotion": "worried",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "Because it stuck to everything, the material was rejected as completely useless.",
+              "emotion": "angry",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In 1951, working at Eastman Kodak, his team found the material again.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "They realized it could be a glue that needed no heat.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, it went on sale in 1958.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, nobody wanted it at first.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Like tape that works instantly without pressure, it bonds surfaces fast.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Because of this accidental discovery, it became Super Glue.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "And that is how a failed gun sight plastic stuck around forever.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

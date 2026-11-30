@@ -1,0 +1,145 @@
+{
+  "id": "fact-stolen-scream",
+  "kind": "fact",
+  "title": "The Note Left by The Scream's Thieves",
+  "interactive": false,
+  "branching": false,
+  "description": "On the opening day of the 1994 Winter Olympics, two men stole Edvard Munch's painting The Scream from the National Gallery in Oslo in under a minute.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#arttheft",
+    "#history",
+    "#norway"
+  ],
+  "tags": [
+    "The Scream painting stolen",
+    "Edvard Munch stolen Oslo",
+    "Lillehammer Winter Olympics 1994 art theft",
+    "National Gallery Oslo break in",
+    "The Scream recovered undercover police"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Thief",
+      "role": "Art Thief",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "jacket",
+        "topColor": "black",
+        "bottom": "pants",
+        "bottomColor": "blue",
+        "extras": [
+          "cap"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Thief"
+  },
+  "looks": {
+    "A": {
+      "name": "Thief",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#1E1E22",
+      "shirtDark": "#17171b",
+      "sleeve": "#1E1E22",
+      "pants": "#3E6FB0",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#141416",
+      "overalls": "#3E6FB0",
+      "accent": "#1E1E22",
+      "top": "jacket",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": "#151518",
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Note Left by The Scream's Thieves",
+      "hook": "Thieves stole The Scream and left a *mocking* note.",
+      "segments": [
+        {
+          "scene": "museum",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Thieves stole Edvard Munch's masterpiece The Scream in less than a minute.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "It happened on February twelfth, nineteen ninety-four, during the opening day of the Winter Olympics in Lillehammer, Norway.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Two men put a ladder against the National Gallery in Oslo, broke a window, and grabbed the painting.",
+              "emotion": "smug",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Before leaving, they placed a note on the wall saying, Thanks for the poor security.",
+              "emotion": "smug",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, the painting was recovered undamaged in May nineteen ninety-four during an undercover police operation.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It just takes a ladder and a broken window to bypass a national gallery.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Tightened security did not stop the thieves from leaving a review.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

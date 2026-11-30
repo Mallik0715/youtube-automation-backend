@@ -1,0 +1,168 @@
+{
+  "id": "fact-voynich-manuscript",
+  "kind": "fact",
+  "title": "The Book Nobody Can Read",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover the mysterious Voynich manuscript, a 15th-century book filled with unknown plants and unbroken codes that baffles experts.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#mystery"
+  ],
+  "tags": [
+    "Voynich manuscript",
+    "unreadable book",
+    "ancient mystery",
+    "codebreakers",
+    "Yale University"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Wilfrid",
+      "role": "Book dealer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "sidepart",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "grey",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": [
+          "glasses"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Wilfrid"
+  },
+  "looks": {
+    "A": {
+      "name": "Wilfrid",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "sidepart",
+      "hairPath": null,
+      "shirt": "#8A9099",
+      "shirtDark": "#6c7077",
+      "sleeve": "#8A9099",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#5a5e63",
+      "overalls": "#8A9099",
+      "accent": "#8A9099",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Book Nobody Can Read",
+      "hook": "A 600-year-old book that *nobody* can read!",
+      "segments": [
+        {
+          "scene": "museum",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "A 600-year-old book that nobody can read!",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In 1912, book dealer Wilfrid Voynich bought a handwritten book of about 240 pages.",
+              "emotion": "neutral",
+              "focus": "A",
+              "sfx": "pop"
+            },
+            {
+              "speaker": "N",
+              "text": "Its parchment was dated to the early 1400s.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The pages are full of drawings of unknown plants, star charts, and women bathing.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It is written in an alphabet that nobody has been able to read.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Codebreakers, including famous World War Two experts, have failed to crack it.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Today, it is kept safely at Yale University.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, the secret text remains a total mystery.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "Like an unbreakable safe with no keyhole.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Thousands have tried to translate every page, but the words stay completely hidden.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Proving that some books were written never to be read.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

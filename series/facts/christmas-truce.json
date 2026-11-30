@@ -1,0 +1,208 @@
+{
+  "id": "fact-christmas-truce",
+  "kind": "fact",
+  "title": "The Christmas the War Stopped",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how British and German soldiers put down their weapons for a peaceful Christmas truce in 1914.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#christmas",
+    "#ww1"
+  ],
+  "tags": [
+    "Christmas truce 1914",
+    "World War One",
+    "Western Front",
+    "historical true story",
+    "football in no mans land"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "British Soldier",
+      "role": "Soldier",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "uniform",
+        "topColor": "green",
+        "bottom": "pants",
+        "bottomColor": "green",
+        "extras": []
+      }
+    },
+    {
+      "code": "B",
+      "name": "German Soldier",
+      "role": "Soldier",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "blonde",
+        "top": "uniform",
+        "topColor": "grey",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "British Soldier",
+    "B": "German Soldier"
+  },
+  "looks": {
+    "A": {
+      "name": "British Soldier",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3F8F5F",
+      "shirtDark": "#31704a",
+      "sleeve": "#3F8F5F",
+      "pants": "#3F8F5F",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#295d3e",
+      "overalls": "#3F8F5F",
+      "accent": "#3F8F5F",
+      "top": "uniform",
+      "bottom": "pants",
+      "tie": true,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "German Soldier",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#E2BC5C",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#8A9099",
+      "shirtDark": "#6c7077",
+      "sleeve": "#8A9099",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#5a5e63",
+      "overalls": "#8A9099",
+      "accent": "#8A9099",
+      "top": "uniform",
+      "bottom": "pants",
+      "tie": true,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Christmas the War Stopped",
+      "hook": "Enemies *stopped* fighting and played football on Christmas.",
+      "segments": [
+        {
+          "scene": "gate",
+          "night": true,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Christmas 1914, on the Western Front of World War One.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Along parts of the line, British and German soldiers stopped fighting.",
+              "emotion": "surprised",
+              "focus": "B",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "Germans put candles on small trees and sang carols.",
+              "emotion": "happy",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "British soldiers sang back across the trenches.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Men climbed out of the trenches into no man's land.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "They shook hands, swapped cigarettes and food, and took photos.",
+              "emotion": "happy",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "In some places they played football together.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Commanders did not want it to happen again.",
+              "emotion": "worried",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Because of this, it was never repeated on that scale.",
+              "emotion": "neutral",
+              "focus": "A",
+              "sfx": "boom"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": "fact-great-fire-london",
+  "kind": "fact",
+  "title": "The Bakery That Burned Down London",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how a single 1666 bakery fire on Pudding Lane burned down 13,200 houses and old St Paul's Cathedral.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#london",
+    "#fire"
+  ],
+  "tags": [
+    "Great Fire of London",
+    "Thomas Farriner",
+    "Pudding Lane",
+    "St Paul's Cathedral",
+    "History Shorts"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Thomas Farriner",
+      "role": "Baker",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "brown",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Thomas Farriner"
+  },
+  "looks": {
+    "A": {
+      "name": "Thomas Farriner",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#5A341A",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#5A341A",
+      "accent": "#F2F2F2",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Bakery That Burned Down London",
+      "hook": "A simple bakery fire nearly destroyed *all of London*.",
+      "segments": [
+        {
+          "scene": "shop",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "A simple bakery fire nearly destroyed all of London.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "In September 1666, the Great Fire of London started in Thomas Farriner's bakery on Pudding Lane.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "A dry summer and strong wind spread the flames through wooden houses for about four days.",
+              "emotion": "scared",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "About 13,200 houses and old St Paul's Cathedral burned to the ground.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "To stop the spread, houses were blown up with gunpowder to create firebreaks.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, the recorded number of deaths was very small.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, almost the entire historic city was reduced to ashes.",
+              "emotion": "crying",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "London was rebuilt in brick and stone, and Christopher Wren designed the new St Paul's.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It all proves that a tiny spark can change an empire.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

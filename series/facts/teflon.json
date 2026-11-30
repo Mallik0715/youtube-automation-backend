@@ -1,0 +1,151 @@
+{
+  "id": "fact-teflon",
+  "kind": "fact",
+  "title": "The Gas Tank That Wasn't Empty",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how a DuPont chemist opened a seemingly empty gas tank in 1938 and accidentally invented Teflon.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#science",
+    "#history",
+    "#invention"
+  ],
+  "tags": [
+    "Roy Plunkett",
+    "Teflon history",
+    "DuPont chemist",
+    "non-stick pans",
+    "accidental discovery"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Roy Plunkett",
+      "role": "DuPont chemist",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": [
+          "glasses"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Roy Plunkett"
+  },
+  "looks": {
+    "A": {
+      "name": "Roy Plunkett",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#8A9099",
+      "accent": "#F2F2F2",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Gas Tank That Wasn't Empty",
+      "hook": "An *empty* gas tank created a multi-billion dollar kitchen *revolution*.",
+      "segments": [
+        {
+          "scene": "lab",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "On April sixth, nineteen thirty-eight, DuPont chemist Roy Plunkett opened a gas tank for an experiment.",
+              "emotion": "neutral",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "Nothing came out, though the heavy tank weighed as if it was completely full.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He took a saw and cut the metal tank wide open.",
+              "emotion": "neutral",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "Inside waited a strange, white, waxy, and very slippery powder.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Almost nothing in the world could stick to it.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "This accidental creation was named Teflon.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It was later used to coat non-stick frying pans everywhere.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It turns out an empty tank was actually full of surprises.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "id": "fact-tulip-mania",
+  "kind": "fact",
+  "title": "When a Flower Cost More Than a House",
+  "interactive": false,
+  "branching": false,
+  "description": "How rare tulip bulbs caused a massive economic craze in the 1630s Dutch Republic.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#economics"
+  ],
+  "tags": [
+    "tulip mania",
+    "dutch republic",
+    "history shorts",
+    "financial bubble",
+    "rare tulips"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Buyer",
+      "role": "Trader",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "sidepart",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "brown",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Buyer"
+  },
+  "looks": {
+    "A": {
+      "name": "Buyer",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "sidepart",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#5A341A",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#5A341A",
+      "accent": "#F2F2F2",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "When a Flower Cost More Than a House",
+      "hook": "A single *flower* cost more than a *house*!",
+      "segments": [
+        {
+          "scene": "shop",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In the 1630s Dutch Republic, tulips were new and fashionable.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "People began buying and selling bulbs, even ones still in the ground.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "At the peak in early 1637, rare bulbs sold for more than a house.",
+              "emotion": "surprised",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Then in February 1637, buyers suddenly stopped buying.",
+              "emotion": "worried",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "Prices collapsed instantly.",
+              "emotion": "scared",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, historians say the crash was smaller than legends claim.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Like a wild fever, speculation drove the market.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Because of this, the name tulip mania is still used for any crazy bubble.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Proof that buying a house with flowers is a terrible idea.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

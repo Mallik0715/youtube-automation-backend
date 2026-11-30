@@ -1,0 +1,226 @@
+{
+  "id": "fact-montgolfier-animals",
+  "kind": "fact",
+  "title": "First Balloon Passengers Were Animals",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how a farmyard trio made aviation history before humans ever took to the skies in a hot-air balloon.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#science"
+  ],
+  "tags": [
+    "history short",
+    "montgolfier brothers",
+    "first balloon flight",
+    " Versailles 1783",
+    "animal astronauts"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "King Louis XVI",
+      "role": "King of France",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "long",
+        "hairColor": "white",
+        "top": "suit",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "white",
+        "extras": [
+          "wrinkles"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Joseph Montgolfier",
+      "role": "Inventor",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "wig",
+        "hairColor": "brown",
+        "top": "coat",
+        "topColor": "red",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "King Louis XVI",
+    "B": "Joseph Montgolfier"
+  },
+  "looks": {
+    "A": {
+      "name": "King Louis XVI",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#ECECEC",
+      "hairStyle": "long",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#F2F2F2",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#F2F2F2",
+      "accent": "#3E6FB0",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": true,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Joseph Montgolfier",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#D63C3C",
+      "shirtDark": "#a72f2f",
+      "sleeve": "#D63C3C",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#8b2727",
+      "overalls": "#1E1E22",
+      "accent": "#D63C3C",
+      "top": "coat",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "First Balloon Passengers Were Animals",
+      "hook": "The *first* balloon passengers were a sheep, duck, and rooster!",
+      "segments": [
+        {
+          "scene": "gate",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "On September 19, 1783, in Versailles, France, the Montgolfier brothers prepared a hot-air balloon.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "King Louis XVI watched as they loaded a wicker basket.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Inside the basket were a sheep, a duck, and a rooster.",
+              "emotion": "happy",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "The test was to see if living things could survive flying.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The balloon launched into the air.",
+              "emotion": "surprised",
+              "focus": "B",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "The flight lasted about eight minutes.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The basket landed safely a few kilometres away.",
+              "emotion": "relieved",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, all three animals survived the journey.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Think of it like a safety test crash dummy before a new car hits the market.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "This proved the skies were ready for passengers.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Two months later, two men made the first human balloon flight over Paris.",
+              "emotion": "happy",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Farmyard animals truly paved the way for human flight.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

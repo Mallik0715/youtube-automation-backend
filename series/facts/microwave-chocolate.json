@@ -1,0 +1,151 @@
+{
+  "id": "fact-microwave-chocolate",
+  "kind": "fact",
+  "title": "How a Candy Bar Invented the Microwave",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how a candy bar in an engineer's pocket led to the invention of the microwave oven in 1945.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#science",
+    "#history",
+    "#microwave"
+  ],
+  "tags": [
+    "percy spencer",
+    "raytheon radar",
+    "how microwaves were invented",
+    "chocolate bar melted",
+    "radarange 1947"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Percy Spencer",
+      "role": "Engineer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": [
+          "glasses"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Percy Spencer"
+  },
+  "looks": {
+    "A": {
+      "name": "Percy Spencer",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#8A9099",
+      "accent": "#F2F2F2",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "How a Candy Bar Invented the Microwave",
+      "hook": "A melted *chocolate bar* accidentally invented the microwave!",
+      "segments": [
+        {
+          "scene": "lab",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In 1945, engineer Percy Spencer worked at Raytheon on radar equipment.",
+              "emotion": "neutral",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "Standing near an active magnetron, the part that makes radar waves, he noticed a chocolate bar in his pocket had melted.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He tried popcorn kernels and they popped.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He tried an egg and it exploded.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "pop"
+            },
+            {
+              "speaker": "N",
+              "text": "Raytheon made the first microwave oven, called the Radarange, in 1947.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It was about as tall as a person and very expensive.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Microwaves make the water in food wiggle, and wiggling makes heat, like rubbing your hands.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "That is how a simple melted candy bar changed cooking forever.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

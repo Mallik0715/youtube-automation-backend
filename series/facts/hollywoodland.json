@@ -1,0 +1,142 @@
+{
+  "id": "fact-hollywoodland",
+  "kind": "fact",
+  "title": "The Hollywood Sign Was An Ad",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how the famous Hollywood sign started out as a glowing real estate advertisement in 1923.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#hollywood",
+    "#funfacts"
+  ],
+  "tags": [
+    "hollywood sign history",
+    "hollywoodland housing ad",
+    "los angeles history",
+    "hollywood sign 1923",
+    "celebrity donations 1978"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Narrator",
+      "role": "Guide",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Narrator"
+  },
+  "looks": {
+    "A": {
+      "name": "Narrator",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#8A9099",
+      "accent": "#3E6FB0",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Hollywood Sign Was An Ad",
+      "hook": "The *Hollywood* sign was built as a housing ad!",
+      "segments": [
+        {
+          "scene": "road",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "The famous Hollywood sign was originally built to advertise a housing development.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In 1923, a huge sign reading HOLLYWOODLAND went up in the hills above Los Angeles.",
+              "emotion": "neutral",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "It was lit with thousands of light bulbs and meant to stay for about a year and a half.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Instead, it stayed and fell into disrepair.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In 1949, the last four letters, LAND, were removed.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In 1978, it was rebuilt with new metal letters paid for by donations from celebrities.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Like a giant billboard that accidentally became a global landmark.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

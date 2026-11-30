@@ -1,0 +1,214 @@
+{
+  "id": "fact-corn-flakes",
+  "kind": "fact",
+  "title": "The Cereal Discovered by Accident",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how a forgotten batch of cooked wheat invented modern breakfast cereal.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#cereal",
+    "#funfacts"
+  ],
+  "tags": [
+    "Kelloggs history",
+    "cereal invention",
+    "Battle Creek Michigan",
+    "accidental discovery",
+    "food history"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "John",
+      "role": "Doctor",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "sidepart",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "grey",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": [
+          "beard"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Will",
+      "role": "Brother",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "slick",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": [
+          "moustache"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "John",
+    "B": "Will"
+  },
+  "looks": {
+    "A": {
+      "name": "John",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "sidepart",
+      "hairPath": null,
+      "shirt": "#8A9099",
+      "shirtDark": "#6c7077",
+      "sleeve": "#8A9099",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#5a5e63",
+      "overalls": "#1E1E22",
+      "accent": "#8A9099",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": true,
+      "mustache": true,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Will",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "slick",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#8A9099",
+      "accent": "#F2F2F2",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": true,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Cereal Discovered by Accident",
+      "hook": "An *accidental* batch of leftovers changed breakfast forever.",
+      "segments": [
+        {
+          "scene": "kitchen",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "An accidental batch of leftovers changed breakfast forever.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In 1894, at a health resort in Battle Creek, Michigan, Doctor John Harvey Kellogg and his brother Will Keith Kellogg made bland foods for patients.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "They left some cooked wheat out too long.",
+              "emotion": "worried",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Instead of throwing it away, they rolled it, and it came out as flakes, which they toasted.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "pop"
+            },
+            {
+              "speaker": "N",
+              "text": "Later they tried it with corn.",
+              "emotion": "neutral",
+              "focus": "B"
+            }
+          ]
+        },
+        {
+          "scene": "office",
+          "night": false,
+          "cast": [
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Will Kellogg started his own company in 1906 and added sugar.",
+              "emotion": "smug",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Kellogg's Corn Flakes became a breakfast for the world.",
+              "emotion": "happy",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "That is how leftovers created a global morning routine.",
+              "emotion": "happy",
+              "focus": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "id": "fact-flannan-isles",
+  "kind": "fact",
+  "title": "The Flannan Isles Lighthouse Mystery",
+  "interactive": false,
+  "branching": false,
+  "description": "In December 1900, a relief boat arrived at the Flannan Isles lighthouse to find all three keepers missing, with no trace of them ever found.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#mystery",
+    "#history",
+    "#unsolved"
+  ],
+  "tags": [
+    "Flannan Isles lighthouse",
+    "lighthouse keepers vanished",
+    "1900 mystery",
+    "unsolved mystery",
+    "Scottish lighthouse"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "James Ducat",
+      "role": "Keeper",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "coat",
+        "topColor": "black",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": [
+          "beard"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Thomas Marshall",
+      "role": "Keeper",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "blonde",
+        "top": "coat",
+        "topColor": "brown",
+        "bottom": "pants",
+        "bottomColor": "brown",
+        "extras": []
+      }
+    },
+    {
+      "code": "C",
+      "name": "Donald MacArthur",
+      "role": "Keeper",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "broad",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "red",
+        "top": "coat",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "James Ducat",
+    "B": "Thomas Marshall",
+    "C": "Donald MacArthur"
+  },
+  "looks": {
+    "A": {
+      "name": "James Ducat",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#1E1E22",
+      "shirtDark": "#17171b",
+      "sleeve": "#1E1E22",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#141416",
+      "overalls": "#8A9099",
+      "accent": "#1E1E22",
+      "top": "coat",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": true,
+      "mustache": true,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Thomas Marshall",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#E2BC5C",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#5A341A",
+      "shirtDark": "#462914",
+      "sleeve": "#5A341A",
+      "pants": "#5A341A",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#3b2211",
+      "overalls": "#5A341A",
+      "accent": "#5A341A",
+      "top": "coat",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "C": {
+      "name": "Donald MacArthur",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "broad",
+      "skin": "#F4CFAE",
+      "hair": "#B3401F",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#1E1E22",
+      "accent": "#3E6FB0",
+      "top": "coat",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Flannan Isles Lighthouse Mystery",
+      "hook": "Three lighthouse keepers vanished without a trace in 1900.",
+      "segments": [
+        {
+          "scene": "lighthouse",
+          "night": false,
+          "cast": [
+            "A",
+            "B",
+            "C"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Three lighthouse keepers vanished in December 1900 on the Flannan Isles off Scotland.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "A passing ship first noticed the light was not working.",
+              "emotion": "worried",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "When the relief boat arrived on 26 December, all three keepers were gone.",
+              "emotion": "surprised",
+              "focus": "C",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "The gate and door were closed.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Inside, beds were unmade.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "A set of oilskins was still hanging up.",
+              "emotion": "surprised",
+              "focus": "C"
+            },
+            {
+              "speaker": "N",
+              "text": "One man had gone out without his coat.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The last log entry had been written days earlier.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "They were never found.",
+              "emotion": "scared",
+              "fx": "shake",
+              "focus": "C"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, a theory explains it. Unluckily, nobody survived to confirm it.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Like a giant wave sweeping away a tiny speck from a high rock.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "The tragic disappearance left the lighthouse completely empty.",
+              "emotion": "neutral",
+              "focus": "C"
+            },
+            {
+              "speaker": "N",
+              "text": "And the keepers vanished.",
+              "emotion": "surprised",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

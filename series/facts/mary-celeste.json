@@ -1,0 +1,202 @@
+{
+  "id": "fact-mary-celeste",
+  "kind": "fact",
+  "title": "The Ghost Ship Mystery",
+  "interactive": false,
+  "branching": false,
+  "description": "The strange true story of the Mary Celeste found abandoned in the Atlantic in 1872.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#mystery"
+  ],
+  "tags": [
+    "mary celeste",
+    "ghost ship",
+    "1872",
+    "true mystery",
+    "atlantic ocean"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Captain Briggs",
+      "role": "Captain",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": [
+          "beard"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Sailor",
+      "role": "Finder",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "tan",
+        "hair": "messy",
+        "hairColor": "blonde",
+        "top": "shirt",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "brown",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Captain Briggs",
+    "B": "Sailor"
+  },
+  "looks": {
+    "A": {
+      "name": "Captain Briggs",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#1E1E22",
+      "accent": "#3E6FB0",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": true,
+      "mustache": true,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Sailor",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#D9A27A",
+      "hair": "#E2BC5C",
+      "hairStyle": "messy",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#5A341A",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#5A341A",
+      "accent": "#F2F2F2",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Ghost Ship Mystery",
+      "hook": "A ghost ship found *drifting* with nobody on board.",
+      "segments": [
+        {
+          "scene": "deck",
+          "night": false,
+          "cast": [
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In December 1872, the ship Dei Gratia found the Mary Celeste drifting in the Atlantic between the Azores and Portugal.",
+              "emotion": "surprised",
+              "focus": "B",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "Nobody was on board.",
+              "emotion": "worried",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Its cargo of alcohol was almost all there, and there was food and water for months.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "The crew's belongings were left behind.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, the lifeboat was missing.",
+              "emotion": "surprised",
+              "focus": "B",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "Captain Benjamin Briggs, his wife, daughter and the crew were never found.",
+              "emotion": "crying",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Theories include fear of an explosion from the alcohol fumes making them leave in the lifeboat.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "That is how a ship can sail on while everyone vanishes into thin air.",
+              "emotion": "surprised",
+              "focus": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

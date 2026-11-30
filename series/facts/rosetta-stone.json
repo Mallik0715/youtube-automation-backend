@@ -1,0 +1,213 @@
+{
+  "id": "fact-rosetta-stone",
+  "kind": "fact",
+  "title": "The Stone That Cracked Hieroglyphs",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how a accidental discovery by French soldiers led to cracking the code of hieroglyphs.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#egypt"
+  ],
+  "tags": [
+    "Rosetta Stone",
+    "hieroglyphs",
+    "history",
+    "Jean-Francois Champollion",
+    "British Museum"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Soldier",
+      "role": "French Soldier",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "tan",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "uniform",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "white",
+        "extras": [
+          "cap"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Champollion",
+      "role": "Scholar",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "messy",
+        "hairColor": "black",
+        "top": "coat",
+        "topColor": "grey",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": [
+          "glasses"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Soldier",
+    "B": "Champollion"
+  },
+  "looks": {
+    "A": {
+      "name": "Soldier",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#D9A27A",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#F2F2F2",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#F2F2F2",
+      "accent": "#3E6FB0",
+      "top": "uniform",
+      "bottom": "pants",
+      "tie": true,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": "#2b4e7b",
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Champollion",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#1F1A17",
+      "hairStyle": "messy",
+      "hairPath": null,
+      "shirt": "#8A9099",
+      "shirtDark": "#6c7077",
+      "sleeve": "#8A9099",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#5a5e63",
+      "overalls": "#1E1E22",
+      "accent": "#8A9099",
+      "top": "coat",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Stone That Cracked Hieroglyphs",
+      "hook": "A broken rock finally *unlocked* ancient Egyptian secrets.",
+      "segments": [
+        {
+          "scene": "gate",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In 1799, French soldiers rebuilding a fort near Rosetta in Egypt found a stone slab with writing.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "The same message was carved in three scripts: hieroglyphs, a later Egyptian script, and ancient Greek.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Because scholars could read Greek, it was a key to hieroglyphs.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "museum",
+          "night": false,
+          "cast": [
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In 1822, Jean-Francois Champollion announced he had cracked it.",
+              "emotion": "smug",
+              "focus": "B",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, the stone has been in the British Museum since 1802.",
+              "emotion": "surprised",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "It worked like a translation dictionary handed down across thousands of years.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "This single rock opened the door to reading an entire lost civilization.",
+              "emotion": "happy",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Now, that is how you read between the lines.",
+              "emotion": "smug",
+              "focus": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

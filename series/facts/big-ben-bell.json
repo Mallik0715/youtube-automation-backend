@@ -1,0 +1,155 @@
+{
+  "id": "fact-big-ben-bell",
+  "kind": "fact",
+  "title": "Big Ben Is Not A Tower",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover the surprising truth about London's most famous landmark and its massive cracked bell.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#bigben",
+    "#london",
+    "#history"
+  ],
+  "tags": [
+    "Big Ben history",
+    "Elizabeth Tower",
+    "London clock tower",
+    "Big Ben bell crack",
+    "Houses of Parliament"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Narrator",
+      "role": "Guide",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Narrator"
+  },
+  "looks": {
+    "A": {
+      "name": "Narrator",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#1E1E22",
+      "accent": "#3E6FB0",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "Big Ben Is Not A Tower",
+      "hook": "*Big Ben* is not the clock tower!",
+      "segments": [
+        {
+          "scene": "street",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Big Ben is actually not the clock tower at all!",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "In 1859, the great bell was installed inside the tower at the Houses of Parliament in London.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Big Ben is just the nickname of this massive bell.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The bell weighs about 13.7 tons.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, it cracked soon after it was installed.",
+              "emotion": "worried",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "Workers turned the bell so the hammer hits a different spot.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It still rings with that exact crack today.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Later, in 2012, the tower was officially named the Elizabeth Tower for Queen Elizabeth the Second's Diamond Jubilee.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "So next time you look at the famous London landmark, remember you are looking at the Elizabeth Tower, not Big Ben!",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

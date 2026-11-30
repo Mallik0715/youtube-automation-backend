@@ -1,0 +1,169 @@
+{
+  "id": "fact-roy-sullivan",
+  "kind": "fact",
+  "title": "The Man Struck By Lightning 7 Times",
+  "interactive": false,
+  "branching": false,
+  "description": "Meet Roy Sullivan, the Virginia park ranger who survived seven lightning strikes and set a world record.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#lightning",
+    "#worldrecord",
+    "#history"
+  ],
+  "tags": [
+    "Roy Sullivan",
+    "lightning strikes",
+    "park ranger",
+    "world record",
+    "Shenandoah National Park"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Roy Sullivan",
+      "role": "Park Ranger",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "tan",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "green",
+        "bottom": "pants",
+        "bottomColor": "brown",
+        "extras": [
+          "hat"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Roy Sullivan"
+  },
+  "looks": {
+    "A": {
+      "name": "Roy Sullivan",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#D9A27A",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3F8F5F",
+      "shirtDark": "#31704a",
+      "sleeve": "#3F8F5F",
+      "pants": "#5A341A",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#295d3e",
+      "overalls": "#5A341A",
+      "accent": "#3F8F5F",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Man Struck By Lightning 7 Times",
+      "hook": "He survived being struck by *lightning* seven times.",
+      "segments": [
+        {
+          "scene": "park",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "He survived being struck by lightning seven times.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In nineteen forty-two, Roy Sullivan worked as a park ranger in Shenandoah National Park in Virginia.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Park rangers spend a lot of time outdoors in mountains, where storms are common.",
+              "emotion": "worried",
+              "focus": "A",
+              "sfx": "thunder"
+            },
+            {
+              "speaker": "N",
+              "text": "Between nineteen forty-two and nineteen seventy-seven, the weather found him repeatedly.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "A bolt struck, burning off his eyebrows.",
+              "emotion": "scared",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Another strike set his hair on fire and burned his hat.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Hit after hit battered his body across decades.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Yet after seven separate disasters, he survived every single one.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Just like a metal rod safely grounding a massive surge of electricity into the earth, his body somehow took the blows and kept standing.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He now holds the official world record for being struck by lightning the most times.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He proved that lightning can definitely strike the exact same place more than once.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

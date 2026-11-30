@@ -1,0 +1,238 @@
+{
+  "id": "fact-oxford-aztecs",
+  "kind": "fact",
+  "title": "Oxford Older Than The Aztecs",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover the surprising historical fact of how Oxford University existed long before the Aztec capital.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#oxford",
+    "#aztecs"
+  ],
+  "tags": [
+    "Oxford University history",
+    "Aztec capital Tenochtitlan",
+    "historical timeline facts",
+    "Oxford older than Aztecs",
+    "ancient universities"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Scholar",
+      "role": "Oxford student",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "robe",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": []
+      }
+    },
+    {
+      "code": "B",
+      "name": "Builder",
+      "role": "Aztec builder",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "tan",
+        "hair": "long",
+        "hairColor": "black",
+        "top": "shirt",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "red",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Scholar",
+    "B": "Builder"
+  },
+  "looks": {
+    "A": {
+      "name": "Scholar",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#1E1E22",
+      "accent": "#3E6FB0",
+      "top": "hoodie",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Builder",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#D9A27A",
+      "hair": "#1F1A17",
+      "hairStyle": "long",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#D63C3C",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#D63C3C",
+      "accent": "#F2F2F2",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "Oxford Older Than The Aztecs",
+      "hook": "Oxford is older than the *Aztecs*!",
+      "segments": [
+        {
+          "scene": "gate",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Oxford is older than the Aztecs!",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "In England, there was teaching at Oxford by the year 1096.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The university then grew very quickly from 1167.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "A",
+              "text": "We are studying books right now!",
+              "emotion": "happy"
+            },
+            {
+              "speaker": "N",
+              "text": "Meanwhile, the great Aztec city of Tenochtitlan was founded later.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "temple",
+          "night": false,
+          "cast": [
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Their capital city was founded in 1325.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "B",
+              "text": "We are building our new capital city today.",
+              "emotion": "happy"
+            },
+            {
+              "speaker": "N",
+              "text": "This was more than two hundred years after Oxford started.",
+              "emotion": "surprised",
+              "focus": "B",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "So Oxford University was already old when the Aztec Empire's great city was built.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, education had a very long head start.",
+              "emotion": "relieved",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Think of it like a school building standing for centuries before a new town is even planned.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Because of this, students walked through Oxford halls long before Aztec emperors ruled.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Next time you visit Oxford, remember it beat the Aztecs to the punch.",
+              "emotion": "smug",
+              "focus": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

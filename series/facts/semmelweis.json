@@ -1,0 +1,222 @@
+{
+  "id": "fact-semmelweis",
+  "kind": "fact",
+  "title": "The Doctor Who Said Wash Your Hands",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how Ignaz Semmelweis saved mothers in 1847 Vienna by introducing handwashing, long before germ theory.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#science",
+    "#medical"
+  ],
+  "tags": [
+    "Ignaz Semmelweis",
+    "Vienna General Hospital",
+    "handwashing history",
+    "germ theory",
+    "medical history"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Ignaz Semmelweis",
+      "role": "Doctor",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "coat",
+        "topColor": "grey",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": [
+          "beard"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Doctor",
+      "role": "Hospital Doctor",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "sidepart",
+        "hairColor": "blonde",
+        "top": "suit",
+        "topColor": "dark blue",
+        "bottom": "pants",
+        "bottomColor": "dark blue",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Ignaz Semmelweis",
+    "B": "Doctor"
+  },
+  "looks": {
+    "A": {
+      "name": "Ignaz Semmelweis",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#8A9099",
+      "shirtDark": "#6c7077",
+      "sleeve": "#8A9099",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#5a5e63",
+      "overalls": "#1E1E22",
+      "accent": "#8A9099",
+      "top": "coat",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": true,
+      "mustache": true,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Doctor",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#E2BC5C",
+      "hairStyle": "sidepart",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#3E6FB0",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#3E6FB0",
+      "accent": "#3E6FB0",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Doctor Who Said Wash Your Hands",
+      "hook": "He saved lives by telling *doctors* to *wash hands*.",
+      "segments": [
+        {
+          "scene": "hospital",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In 1847 at Vienna General Hospital, Doctor Ignaz Semmelweis noticed a horrifying pattern.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Many more mothers died of fever in the ward run by doctors than in the ward run by midwives.",
+              "emotion": "worried",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "The doctors often came straight from examining dead bodies to help the patients.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "He made them wash their hands in a chlorine solution.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "Suddenly, deaths fell sharply across the hospital ward.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, many doctors refused to believe him and were deeply offended.",
+              "emotion": "angry",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "He lost his job for telling the medical staff to clean up.",
+              "emotion": "neutral",
+              "focus": "A",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "Years later, germ theory finally proved him completely right.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Just like scrubbing dirt off a muddy boot stops it from spreading across a clean floor.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "His insistence on basic cleanliness changed modern medicine forever.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "And that is how a simple wash saved countless lives.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

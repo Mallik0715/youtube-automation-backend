@@ -1,0 +1,250 @@
+{
+  "id": "fact-apollo-13-filter",
+  "kind": "fact",
+  "title": "The Square Peg of Apollo 13",
+  "interactive": false,
+  "branching": false,
+  "description": "How engineers and astronauts used tape and cardboard to survive.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#apollo13",
+    "#space",
+    "#nasa"
+  ],
+  "tags": [
+    "Apollo 13",
+    "space history",
+    "NASA engineering",
+    "Jack Swigert",
+    "true story"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Jack Swigert",
+      "role": "Astronaut",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "tan",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "white",
+        "extras": []
+      }
+    },
+    {
+      "code": "B",
+      "name": "Engineer",
+      "role": "Mission Control",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "black",
+        "top": "shirt",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": [
+          "glasses"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Jack Swigert",
+    "B": "Engineer"
+  },
+  "looks": {
+    "A": {
+      "name": "Jack Swigert",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#D9A27A",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#F2F2F2",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#F2F2F2",
+      "accent": "#F2F2F2",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Engineer",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#1F1A17",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#1E1E22",
+      "accent": "#3E6FB0",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Square Peg of Apollo 13",
+      "hook": "A *square* peg literally saved the Apollo 13 *crew*.",
+      "segments": [
+        {
+          "scene": "controlroom",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In April 1970, on the way to the Moon, an oxygen tank on Apollo 13 exploded.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "A",
+              "text": "Houston, we've had a problem.",
+              "emotion": "worried"
+            },
+            {
+              "speaker": "N",
+              "text": "The three astronauts moved into the small lunar module to use it as a lifeboat.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Carbon dioxide from their breath began to build up dangerously.",
+              "emotion": "scared",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The spare air filters from the main ship were square, but the lunar module holders were round.",
+              "emotion": "surprised",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "lab",
+          "night": false,
+          "cast": [
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Engineers in Mission Control in Houston built a fix from things on board.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "They used plastic bags, cardboard, hoses, and duct tape.",
+              "emotion": "neutral",
+              "focus": "B",
+              "sfx": "pop"
+            },
+            {
+              "speaker": "N",
+              "text": "They read the instructions over the radio to the crew.",
+              "emotion": "neutral",
+              "focus": "B"
+            }
+          ]
+        },
+        {
+          "scene": "controlroom",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "The crew built the device, and it actually worked.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, their journey was perilous, but they landed safely in the Pacific on April 17, 1970.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Just like squeezing a square filter into a round hole, they forced survival.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Because of this duct tape fix, the astronauts made it home.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Sometimes a square peg really does fit if you have enough tape.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": "fact-ig-nobel-sock",
+  "kind": "fact",
+  "title": "Socks Over Shoes",
+  "interactive": false,
+  "branching": false,
+  "description": "Researchers tested a local tip for walking on ice by putting socks over shoes.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#science",
+    "#funny"
+  ],
+  "tags": [
+    "socks over shoes",
+    "ice grip",
+    "ig nobel prize",
+    "university of otago",
+    "science experiment"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Volunteer",
+      "role": "Test Walker",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "light",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "jacket",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Volunteer"
+  },
+  "looks": {
+    "A": {
+      "name": "Volunteer",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#EDC09A",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#1E1E22",
+      "accent": "#3E6FB0",
+      "top": "jacket",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "Socks Over Shoes",
+      "hook": "Wear socks over your *shoes* on ice!",
+      "segments": [
+        {
+          "scene": "snow",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In two thousand and nine, researchers at the University of Otago in New Zealand tested an old local tip.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "They tested wearing socks over your shoes on icy footpaths.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Volunteers walked down an icy slope without socks first.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Then they pulled socks over their shoes and walked down the slope again.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The socks gave better grip, and walkers felt more confident.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, you look ridiculous.",
+              "emotion": "smug",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "A rough surface grips better than a smooth one.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The study won an Ig Nobel Prize, given for research that first makes people laugh and then makes them think.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "So next time it snows, put socks over your shoes.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

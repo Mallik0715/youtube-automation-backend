@@ -1,0 +1,159 @@
+{
+  "id": "fact-golf-on-moon",
+  "kind": "fact",
+  "title": "The First Moon Golfer",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how Apollo 14 astronaut Alan Shepard played golf in space in 1971 using a makeshift club.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#space",
+    "#golf"
+  ],
+  "tags": [
+    "Apollo 14",
+    "Alan Shepard",
+    "Moon golf",
+    "space history",
+    "golf on the moon"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Alan Shepard",
+      "role": "Astronaut",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "white",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Alan Shepard"
+  },
+  "looks": {
+    "A": {
+      "name": "Alan Shepard",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#F2F2F2",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#F2F2F2",
+      "accent": "#F2F2F2",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The First Moon Golfer",
+      "hook": "An astronaut smuggled a *golf club* to the Moon!",
+      "segments": [
+        {
+          "scene": "controlroom",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "On February 6th, 1971, Apollo 14 astronaut Alan Shepard secretly brought two golf balls and a club head to the Moon.",
+              "emotion": "neutral",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "He attached the club head to a tool handle.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Stuck in his bulky spacesuit, he could only swing with one arm.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He hit the first ball, but it only went a short way.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He swung again at the second ball.",
+              "emotion": "happy",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "A",
+              "text": "Miles and miles and miles.",
+              "emotion": "smug"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, analysis of the photos later showed it went about 40 yards.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Just like practicing a swing in your backyard with a tiny plastic bat.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He became the first person to play golf on the Moon.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Now that is taking a *long drive* off the tee.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

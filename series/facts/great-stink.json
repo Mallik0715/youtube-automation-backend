@@ -1,0 +1,156 @@
+{
+  "id": "fact-great-stink",
+  "kind": "fact",
+  "title": "The Great Stink of London",
+  "interactive": false,
+  "branching": false,
+  "description": "How a terrible summer smell in 1858 forced London to build a massive new sewer system.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#london",
+    "#history"
+  ],
+  "tags": [
+    "Great Stink London",
+    "River Thames history",
+    "Joseph Bazalgette",
+    "1858 history",
+    "London sewers"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Joseph",
+      "role": "Engineer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "sidepart",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "grey",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": [
+          "moustache"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Joseph"
+  },
+  "looks": {
+    "A": {
+      "name": "Joseph",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "sidepart",
+      "hairPath": null,
+      "shirt": "#8A9099",
+      "shirtDark": "#6c7077",
+      "sleeve": "#8A9099",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#5a5e63",
+      "overalls": "#1E1E22",
+      "accent": "#8A9099",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": true,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Great Stink of London",
+      "hook": "A disgusting *smell* forced the government to act!",
+      "segments": [
+        {
+          "scene": "street",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "A terrible smell forced the government to abandon Parliament.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "In the summer of 1858, London was hit by a massive heatwave.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The River Thames was completely full of sewage.",
+              "emotion": "worried",
+              "focus": "A",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "The unbearable odor became known as the Great Stink.",
+              "emotion": "scared",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Curtains in the Houses of Parliament were soaked in chemicals to block the stench.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Desperate politicians even discussed moving away entirely.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Parliament quickly approved a huge new sewer system designed by engineer Joseph Bazalgette.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "His brilliant sewers were built over the next years and are still used today.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "And that is how a giant stink saved the city.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

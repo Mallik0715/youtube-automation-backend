@@ -1,0 +1,148 @@
+{
+  "id": "fact-popsicle",
+  "kind": "fact",
+  "title": "The 11-Year-Old Who Invented The Popsicle",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how a frozen cup of soda water on a cold night led to the creation of the famous Popsicle.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#invention"
+  ],
+  "tags": [
+    "popsicle history",
+    "frank epperson",
+    "how popsicles were invented",
+    "1905 history",
+    "accidental inventions"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Frank",
+      "role": "11-year-old inventor",
+      "look": {
+        "age": "child",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "messy",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "brown",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Frank"
+  },
+  "looks": {
+    "A": {
+      "name": "Frank",
+      "custom": true,
+      "size": 0.74,
+      "headScale": 1.2,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "messy",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#5A341A",
+      "shoes": "#D63C3C",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#5A341A",
+      "accent": "#3E6FB0",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The 11-Year-Old Who Invented The Popsicl",
+      "hook": "An 11-year-old invented the *Popsicle* by accident!",
+      "segments": [
+        {
+          "scene": "home",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "An 11-year-old invented the Popsicle by accident!",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In nineteen hundred and five, in the San Francisco area, eleven-year-old Frank Epperson left a cup of soda water with a stirring stick in it outside.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He left it outside on a cold night.",
+              "emotion": "worried",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "In the morning, it had frozen around the stick.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "pop"
+            },
+            {
+              "speaker": "N",
+              "text": "Years later, in nineteen twenty-three, he patented it as the Epsicle.",
+              "emotion": "smug",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "His children called it pop's sicle, and the name became Popsicle.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "That is how a chilly night created a sweet treat.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Next time you grab a frozen treat, remember the kid who left his drink outside.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

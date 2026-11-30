@@ -1,0 +1,165 @@
+{
+  "id": "fact-nintendo-cards",
+  "kind": "fact",
+  "title": "Nintendo's Wild Humble Beginnings",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how Nintendo went from hand-painted playing cards, taxis, and instant rice to global video game giants.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#nintendo",
+    "#gaminghistory",
+    "#history"
+  ],
+  "tags": [
+    "nintendo history",
+    "how nintendo started",
+    "fun facts",
+    "gaming trivia",
+    "fusajiro yamauchi"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Fusajiro Yamauchi",
+      "role": "Founder",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "black",
+        "top": "shirt",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": [
+          "moustache"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Fusajiro Yamauchi"
+  },
+  "looks": {
+    "A": {
+      "name": "Fusajiro Yamauchi",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#1F1A17",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#1E1E22",
+      "accent": "#F2F2F2",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": true,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "Nintendo's Wild Humble Beginnings",
+      "hook": "Nintendo started as a *playing card* company!",
+      "segments": [
+        {
+          "scene": "village",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Nintendo started by making playing cards.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In 1889, Fusajiro Yamauchi founded the company in Kyoto, Japan.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It made hanafuda, traditional Japanese playing cards, painted by hand.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "office",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Over the years it tried other businesses, including a taxi company and instant rice.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, in the 1970s and 80s it moved into video games.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In 1985, the Nintendo Entertainment System and Super Mario Bros made it famous worldwide.",
+              "emotion": "happy",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "It is like starting a restaurant, selling shoes and books, and finally inventing the lightbulb.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "This shift to video games created a global gaming empire.",
+              "emotion": "smug",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Not bad for a humble deck of cards.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

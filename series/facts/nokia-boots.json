@@ -1,0 +1,156 @@
+{
+  "id": "fact-nokia-boots",
+  "kind": "fact",
+  "title": "Nokia's Wild Rubber Boot Past",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how Nokia started as a paper mill before making rubber boots, car tyres, cables, and eventually mobile phones.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#nokia",
+    "#funfacts"
+  ],
+  "tags": [
+    "Nokia history",
+    "rubber boots",
+    "mobile phones",
+    "Finland 1865",
+    "paper mill"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Founder",
+      "role": "Paper mill founder",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "sidepart",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": [
+          "moustache"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Founder"
+  },
+  "looks": {
+    "A": {
+      "name": "Founder",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "sidepart",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#1E1E22",
+      "accent": "#F2F2F2",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": true,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "Nokia's Wild Rubber Boot Past",
+      "hook": "The world's biggest phone maker used to make *rubber boots*.",
+      "segments": [
+        {
+          "scene": "village",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "The world's biggest phone maker used to make rubber boots.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In 1865 in Finland, Nokia began as a paper mill, named after a town by the Nokia river.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Over the next century, it merged with a rubber company and a cable company.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The company made rubber boots, car tyres, cables, and toilet paper.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In the 1990s, it focused on mobile phones and became the biggest phone maker in the world.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "pop"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, those exact rubber boots are still made today by a separate company.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Just like a kitchen appliance brand branching out into smartphones, Nokia expanded its empire.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Because of this pivot, a paper mill transformed into a global mobile giant.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "So before you answer a call on a classic device, remember they started in mud with rubber boots.",
+              "emotion": "surprised",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

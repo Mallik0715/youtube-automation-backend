@@ -1,0 +1,161 @@
+{
+  "id": "fact-curiosity-birthday",
+  "kind": "fact",
+  "title": "The Lonely Martian Birthday Song",
+  "interactive": false,
+  "branching": false,
+  "description": "NASA's Curiosity rover celebrated its first year on Mars by singing Happy Birthday entirely to itself.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#mars",
+    "#curiosity",
+    "#space"
+  ],
+  "tags": [
+    "mars rover",
+    "curiosity rover",
+    "nasa mars",
+    "happy birthday mars",
+    "space history"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Curiosity",
+      "role": "Rover",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "broad",
+        "skin": "pale",
+        "hair": "bald",
+        "hairColor": "grey",
+        "top": "suit",
+        "topColor": "silver",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Curiosity"
+  },
+  "looks": {
+    "A": {
+      "name": "Curiosity",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "broad",
+      "skin": "#F8DCC8",
+      "hair": "#B9BCC4",
+      "hairStyle": "bald",
+      "hairPath": null,
+      "shirt": "#C3C6CF",
+      "shirtDark": "#989aa1",
+      "sleeve": "#C3C6CF",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#7f8187",
+      "overalls": "#1E1E22",
+      "accent": "#C3C6CF",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Lonely Martian Birthday Song",
+      "hook": "A lonely *robot* sang to itself on Mars.",
+      "segments": [
+        {
+          "scene": "desert",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "A lonely robot sang to itself on Mars.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "On August fifth, twenty thirteen, exactly one year after landing, NASA's Curiosity rover celebrated.",
+              "emotion": "neutral",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "It was completely alone, millions of kilometres away from any human.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Instead of speaking, it made a part of its science instrument vibrate.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The vibrations shifted through different frequencies, producing the actual notes.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The machine played Happy Birthday to itself across the red dust.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "NASA announced it was strictly a one-time celebration.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Like a musician humming a tune in an empty elevator, but on an entire planet.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Because of this, a robotic voice echoed where no living ears could hear.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Even millions of kilometres out in space, nobody forgot the robot's special day.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

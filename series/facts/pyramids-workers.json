@@ -1,0 +1,230 @@
+{
+  "id": "fact-pyramids-workers",
+  "kind": "fact",
+  "title": "Who Really Built the Pyramids",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover the shocking truth about the paid laborers and bakeries behind the Egyptian pyramids.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#pyramids",
+    "#egypt"
+  ],
+  "tags": [
+    "who built the pyramids",
+    "pyramid workers",
+    "ancient egypt history",
+    "giza tombs",
+    "slaves pyramids myth"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Archaeologist",
+      "role": "Discovering tombs",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "tan",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "beige",
+        "bottom": "pants",
+        "bottomColor": "brown",
+        "extras": [
+          "glasses"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Worker",
+      "role": "Ancient laborer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "broad",
+        "skin": "tan",
+        "hair": "buzz",
+        "hairColor": "black",
+        "top": "tee",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "tan",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Archaeologist",
+    "B": "Worker"
+  },
+  "looks": {
+    "A": {
+      "name": "Archaeologist",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#D9A27A",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#D8C3A0",
+      "shirtDark": "#a8987d",
+      "sleeve": "#D8C3A0",
+      "pants": "#5A341A",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#8c7f68",
+      "overalls": "#5A341A",
+      "accent": "#D8C3A0",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Worker",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "broad",
+      "skin": "#D9A27A",
+      "hair": "#1F1A17",
+      "hairStyle": "buzz",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#C79A6A",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#C79A6A",
+      "accent": "#F2F2F2",
+      "top": "tee",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "Who Really Built the Pyramids",
+      "hook": "*Slaves* definitely did not build the great pyramids.",
+      "segments": [
+        {
+          "scene": "desert",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "For a long time, people believed the pyramids of Egypt were built by slaves.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Then in the 1990s, archaeologists found ancient tombs near the pyramids at Giza.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "The workers were buried with honour, with bread and beer for the afterlife.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "temple",
+          "night": false,
+          "cast": [
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "They were even buried close to the king's pyramid, which slaves would never have been allowed.",
+              "emotion": "surprised",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "The workers were paid labourers, complete with bakeries and medical care.",
+              "emotion": "happy",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Some teams even left graffiti naming their gangs, like Friends of Khufu.",
+              "emotion": "smug",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, they got bread and beer.",
+              "emotion": "relieved",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, nobody asked if they wanted t-shirts too.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Like a massive corporate construction project, the whole site ran on organized labor.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Because of this discovery, history completely changed how we view the ancient builders.",
+              "emotion": "surprised",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "So it turns out slaves definitely did not build the great pyramids.",
+              "emotion": "smug",
+              "focus": "B",
+              "sfx": "boom"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

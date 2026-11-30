@@ -1,0 +1,200 @@
+{
+  "id": "fact-wojtek-bear",
+  "kind": "fact",
+  "title": "The Bear Who Was a Private",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover the true story of Wojtek, a brown bear cub bought by Polish soldiers who officially joined the military and helped at Monte Cassino.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#bear",
+    "#history",
+    "#wwii"
+  ],
+  "tags": [
+    "Wojtek the bear",
+    "Polish army bear",
+    "Battle of Monte Cassino",
+    "World War 2 stories",
+    "Edinburgh Zoo bear"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Wojtek",
+      "role": "Bear",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "broad",
+        "skin": "brown",
+        "hair": "long",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "brown",
+        "bottom": "pants",
+        "bottomColor": "brown",
+        "extras": []
+      }
+    },
+    {
+      "code": "B",
+      "name": "Soldier",
+      "role": "Polish soldier",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "uniform",
+        "topColor": "green",
+        "bottom": "pants",
+        "bottomColor": "green",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Wojtek",
+    "B": "Soldier"
+  },
+  "looks": {
+    "A": {
+      "name": "Wojtek",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "broad",
+      "skin": "#B97F55",
+      "hair": "#5A341A",
+      "hairStyle": "long",
+      "hairPath": null,
+      "shirt": "#5A341A",
+      "shirtDark": "#462914",
+      "sleeve": "#5A341A",
+      "pants": "#5A341A",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#3b2211",
+      "overalls": "#5A341A",
+      "accent": "#5A341A",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Soldier",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3F8F5F",
+      "shirtDark": "#31704a",
+      "sleeve": "#3F8F5F",
+      "pants": "#3F8F5F",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#295d3e",
+      "overalls": "#3F8F5F",
+      "accent": "#3F8F5F",
+      "top": "uniform",
+      "bottom": "pants",
+      "tie": true,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Bear Who Was a Private",
+      "hook": "A real bear was enlisted as an army private!",
+      "segments": [
+        {
+          "scene": "desert",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In nineteen forty-two in Iran, Polish soldiers bought a young brown bear cub and named him Wojtek.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He grew up with them, drank from bottles, wrestled with soldiers and rode in their trucks.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "To take him on a ship to Italy, he was officially enlisted as a private in the Polish II Corps.",
+              "emotion": "surprised",
+              "focus": "B"
+            }
+          ]
+        },
+        {
+          "scene": "snow",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "At the Battle of Monte Cassino in nineteen forty-four he is said to have helped carry ammunition boxes.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "After the war he lived at Edinburgh Zoo in Scotland until nineteen sixty-three.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "That is how a bear became a private!",
+              "emotion": "happy",
+              "focus": "A",
+              "sfx": "stinger"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

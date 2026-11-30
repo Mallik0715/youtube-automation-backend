@@ -1,0 +1,241 @@
+{
+  "id": "fact-potato-king",
+  "kind": "fact",
+  "title": "The Potato He Guarded So People Would Steal It",
+  "interactive": false,
+  "branching": false,
+  "description": "How 18th-century Prussia tricked peasants into growing life-saving potatoes through reverse psychology.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#funfacts",
+    "#king"
+  ],
+  "tags": [
+    "Frederick the Great",
+    "potato history",
+    "Prussia history",
+    "strange historical facts",
+    "true historical stories"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "King Frederick",
+      "role": "King of Prussia",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "sidepart",
+        "hairColor": "grey",
+        "top": "coat",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "white",
+        "extras": [
+          "tricorne",
+          "cane"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Peasant",
+      "role": "Prussian Peasant",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "tan",
+        "hair": "messy",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "brown",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": [
+          "cap"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "King Frederick",
+    "B": "Peasant"
+  },
+  "looks": {
+    "A": {
+      "name": "King Frederick",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#B9BCC4",
+      "hairStyle": "sidepart",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#F2F2F2",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#F2F2F2",
+      "accent": "#3E6FB0",
+      "top": "coat",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Peasant",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#D9A27A",
+      "hair": "#5A341A",
+      "hairStyle": "messy",
+      "hairPath": null,
+      "shirt": "#5A341A",
+      "shirtDark": "#462914",
+      "sleeve": "#5A341A",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#3b2211",
+      "overalls": "#8A9099",
+      "accent": "#5A341A",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": "#3f2412",
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Potato He Guarded So People Would St",
+      "hook": "A king made people eat *potatoes* by making them illegal to steal.",
+      "segments": [
+        {
+          "scene": "village",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In 18th century Prussia, King Frederick the Great wanted peasants to grow potatoes to stop famines.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The trouble was that people did not trust them at all.",
+              "emotion": "worried",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "So the king planted a royal potato field and had armed soldiers guard it.",
+              "emotion": "smug",
+              "focus": "A",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "Except he told the guards not to guard it too well.",
+              "emotion": "surprised",
+              "focus": "B"
+            }
+          ]
+        },
+        {
+          "scene": "road",
+          "night": false,
+          "cast": [
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Peasants figured anything guarded by soldiers must be extremely valuable.",
+              "emotion": "smug",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "They sneaked into the field at night and stole the potatoes.",
+              "emotion": "surprised",
+              "focus": "B",
+              "sfx": "footsteps"
+            },
+            {
+              "speaker": "N",
+              "text": "Then they took them home and planted them in their own gardens.",
+              "emotion": "happy",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, potatoes survived bad weather and grew very well.",
+              "emotion": "relieved",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, historians say the guarding story is just a legend.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Just like locking up your Wi-Fi router makes everyone want the password.",
+              "emotion": "smug",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "His actual potato orders of 1756 forced the crop across the land.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "That is how a king used reverse psychology to feed a nation.",
+              "emotion": "happy",
+              "focus": "B",
+              "sfx": "boom"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

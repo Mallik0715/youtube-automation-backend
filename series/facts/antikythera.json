@@ -1,0 +1,230 @@
+{
+  "id": "fact-antikythera",
+  "kind": "fact",
+  "title": "The 2,000-Year-Old Computer",
+  "interactive": false,
+  "branching": false,
+  "description": "In 1901, sponge divers discovered an ancient shipwreck containing a hand-cranked bronze machine with tiny gears.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#science"
+  ],
+  "tags": [
+    "Antikythera mechanism",
+    "ancient computer",
+    "history facts",
+    "shipwreck discovery",
+    "archaeology"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Diver",
+      "role": "Sponge diver",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "tan",
+        "hair": "short",
+        "hairColor": "black",
+        "top": "shirt",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "blue",
+        "extras": []
+      }
+    },
+    {
+      "code": "B",
+      "name": "Scientist",
+      "role": "Researcher",
+      "look": {
+        "age": "adult",
+        "gender": "female",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "bun",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "grey",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": [
+          "glasses"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Diver",
+    "B": "Scientist"
+  },
+  "looks": {
+    "A": {
+      "name": "Diver",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#D9A27A",
+      "hair": "#1F1A17",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#3E6FB0",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#3E6FB0",
+      "accent": "#F2F2F2",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Scientist",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "bun",
+      "hairPath": null,
+      "shirt": "#8A9099",
+      "shirtDark": "#6c7077",
+      "sleeve": "#8A9099",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#5a5e63",
+      "overalls": "#8A9099",
+      "accent": "#8A9099",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": true,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The 2,000-Year-Old Computer",
+      "hook": "Divers found a *computer* from two thousand years ago.",
+      "segments": [
+        {
+          "scene": "shore",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In nineteen hundred and one, sponge divers found an ancient shipwreck off the Greek island of Antikythera.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "Among statues and coins was a lump of corroded bronze.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Inside were tiny gears.",
+              "emotion": "surprised",
+              "fx": "shake",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "lab",
+          "night": false,
+          "cast": [
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Scientists using X-ray scans later showed it was a hand-cranked machine.",
+              "emotion": "neutral",
+              "focus": "B",
+              "sfx": "pop"
+            },
+            {
+              "speaker": "N",
+              "text": "It was about two thousand years old.",
+              "emotion": "surprised",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "It predicted the positions of the Sun and Moon, eclipses and the dates of the Olympic Games.",
+              "emotion": "happy",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Nothing as complex is known again for over a thousand years.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "It is called the first analogue computer.",
+              "emotion": "smug",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Like a complex clockwork guiding the cosmos.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Ancient engineering changed history.",
+              "emotion": "happy",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Divers found a computer from two thousand years ago.",
+              "emotion": "surprised",
+              "focus": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

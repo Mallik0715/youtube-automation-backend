@@ -1,0 +1,212 @@
+{
+  "id": "fact-dinosaur-girl",
+  "kind": "fact",
+  "title": "The 12-Year-Old Fossil Hunter",
+  "interactive": false,
+  "branching": false,
+  "description": "Mary Anning found a massive ichthyosaur skeleton in Lyme Regis in 1811 and became a legendary fossil hunter.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#science",
+    "#fossils"
+  ],
+  "tags": [
+    "Mary Anning",
+    "ichthyosaur",
+    "fossils",
+    "Lyme Regis",
+    "sea monster"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Mary Anning",
+      "role": "Fossil hunter",
+      "look": {
+        "age": "child",
+        "gender": "female",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "long",
+        "hairColor": "brown",
+        "top": "coat",
+        "topColor": "brown",
+        "bottom": "skirt",
+        "bottomColor": "grey"
+      }
+    },
+    {
+      "code": "B",
+      "name": "Brother",
+      "role": "Helper",
+      "look": {
+        "age": "child",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "brown"
+      }
+    }
+  ],
+  "names": {
+    "A": "Mary Anning",
+    "B": "Brother"
+  },
+  "looks": {
+    "A": {
+      "name": "Mary Anning",
+      "custom": true,
+      "size": 0.74,
+      "headScale": 1.2,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "long",
+      "hairPath": null,
+      "shirt": "#5A341A",
+      "shirtDark": "#462914",
+      "sleeve": "#5A341A",
+      "pants": "#8A9099",
+      "shoes": "#D63C3C",
+      "strings": "#F2F2F2",
+      "shawl": "#3b2211",
+      "overalls": "#8A9099",
+      "accent": "#5A341A",
+      "top": "coat",
+      "bottom": "skirt",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Brother",
+      "custom": true,
+      "size": 0.74,
+      "headScale": 1.2,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#5A341A",
+      "shoes": "#D63C3C",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#5A341A",
+      "accent": "#F2F2F2",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The 12-Year-Old Fossil Hunter",
+      "hook": "A twelve-year-old girl discovered a *giant sea monster* in the cliffs.",
+      "segments": [
+        {
+          "scene": "shore",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In Lyme Regis, England, around 1811, twelve-year-old Mary Anning searched the shore for fossils.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "She sold her finds on the beach to help her poor family survive.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Then, she and her brother spotted something huge embedded in the steep rock.",
+              "emotion": "surprised",
+              "focus": "B",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "First, they uncovered a strange giant skull.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Next, the rest of the massive skeleton emerged from the crumbling stone.",
+              "emotion": "surprised",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "They had found an ichthyosaur, a giant sea reptile.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, male scientists used her incredible discoveries but often failed to credit her.",
+              "emotion": "neutral",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Like a puzzle solver finding the missing piece, Mary unlocked a hidden prehistoric world.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "She later went on to discover the first complete plesiosaur.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Today, she is finally recognised as one of the great fossil hunters.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

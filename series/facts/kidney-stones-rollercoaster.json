@@ -1,0 +1,165 @@
+{
+  "id": "fact-kidney-stones-rollercoaster",
+  "kind": "fact",
+  "title": "Roller Coaster Kidney Stone Cure",
+  "interactive": false,
+  "branching": false,
+  "description": "How a doctor used Disney's Big Thunder Mountain roller coaster to help patients pass kidney stones.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#science",
+    "#disney",
+    "#health"
+  ],
+  "tags": [
+    "kidney stones",
+    "roller coaster cure",
+    "Big Thunder Mountain",
+    "Ig Nobel prize",
+    "medical oddities"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "David Wartinger",
+      "role": "Doctor",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": [
+          "glasses"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "David Wartinger"
+  },
+  "looks": {
+    "A": {
+      "name": "David Wartinger",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#1E1E22",
+      "accent": "#3E6FB0",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "Roller Coaster Kidney Stone Cure",
+      "hook": "Roller coasters can *cure* painful kidney stones!",
+      "segments": [
+        {
+          "scene": "lab",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Roller coasters can cure painful kidney stones!",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In Michigan, doctor David Wartinger kept hearing patients pass stones after riding Disney's Big Thunder Mountain.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He built a 3D-printed model of a kidney filled with real stones and urine.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He packed the kidney inside a backpack and rode the roller coaster many times.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "whoosh"
+            }
+          ]
+        },
+        {
+          "scene": "park",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Sitting in the back seat made the stones pass much more often.",
+              "emotion": "smug",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, his bizarre experiment worked.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It is like shaking a ketchup bottle to get the last drops out.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The study won the 2018 Ig Nobel Prize.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Next time you need medical help, just check the amusement park line.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "id": "fact-sailing-stones",
+  "kind": "fact",
+  "title": "The Rocks That Move By Themselves",
+  "interactive": false,
+  "branching": false,
+  "description": "For decades nobody had seen Death Valley rocks move until scientists filmed it in 2014.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#science",
+    "#mystery"
+  ],
+  "tags": [
+    "death valley",
+    "moving rocks",
+    "racetrack playa",
+    "science mystery",
+    "desert rocks"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Scientist",
+      "role": "Researcher",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "tan",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "jacket",
+        "topColor": "beige",
+        "bottom": "pants",
+        "bottomColor": "brown",
+        "extras": [
+          "glasses"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Scientist"
+  },
+  "looks": {
+    "A": {
+      "name": "Scientist",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#D9A27A",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#D8C3A0",
+      "shirtDark": "#a8987d",
+      "sleeve": "#D8C3A0",
+      "pants": "#5A341A",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#8c7f68",
+      "overalls": "#5A341A",
+      "accent": "#D8C3A0",
+      "top": "jacket",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Rocks That Move By Themselves",
+      "hook": "Watch these heavy *rocks* move across the desert.",
+      "segments": [
+        {
+          "scene": "desert",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Heavy rocks leave long tracks across the flat ground in Death Valley, but for decades nobody had seen them move.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "In 2014 scientists filmed it with GPS and cameras.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "On rare winter days a thin layer of water freezes into thin sheets of ice.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "When the sun breaks the ice and a light wind blows, the floating ice sheets push the rocks slowly, a few metres a minute.",
+              "emotion": "smug",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Think of a raft of ice pushing a pebble across a pond.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Wind and ice made the rocks move by themselves.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

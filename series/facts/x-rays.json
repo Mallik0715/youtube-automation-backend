@@ -1,0 +1,229 @@
+{
+  "id": "fact-x-rays",
+  "kind": "fact",
+  "title": "The Glow That Showed Bones",
+  "interactive": false,
+  "branching": false,
+  "description": "How Wilhelm Rontgen accidentally discovered X-rays in 1895 and shocked the world.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#science",
+    "#history",
+    "#physics"
+  ],
+  "tags": [
+    "Wilhelm Rontgen",
+    "X-rays",
+    "history of science",
+    "Nobel Prize",
+    "bones"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Wilhelm Rontgen",
+      "role": "Physicist",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "black",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": [
+          "beard"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Anna Bertha",
+      "role": "His wife",
+      "look": {
+        "age": "adult",
+        "gender": "female",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "bun",
+        "hairColor": "brown",
+        "top": "dress",
+        "topColor": "blue",
+        "bottom": "skirt",
+        "bottomColor": "blue",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Wilhelm Rontgen",
+    "B": "Anna Bertha"
+  },
+  "looks": {
+    "A": {
+      "name": "Wilhelm Rontgen",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#1E1E22",
+      "shirtDark": "#17171b",
+      "sleeve": "#1E1E22",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#141416",
+      "overalls": "#1E1E22",
+      "accent": "#1E1E22",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": true,
+      "mustache": true,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Anna Bertha",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "bun",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#3E6FB0",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#3E6FB0",
+      "accent": "#3E6FB0",
+      "top": "tee",
+      "bottom": "skirt",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": true,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Glow That Showed Bones",
+      "hook": "He discovered *X-rays* by accident in the dark!",
+      "segments": [
+        {
+          "scene": "room",
+          "night": true,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In November 1895 in Germany, physicist Wilhelm Rontgen tested a glass tube covered in black cardboard in a dark room.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Suddenly, a screen across the room started to glow.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "Invisible rays were passing straight through the cardboard.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He called them X-rays because X means unknown.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "room",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "He took a picture of his wife Anna Bertha's hand.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The picture showed her bones and her ring.",
+              "emotion": "surprised",
+              "focus": "B"
+            },
+            {
+              "speaker": "B",
+              "text": "I have seen my death.",
+              "emotion": "scared"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, his groundbreaking work did not go unnoticed.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He won the very first Nobel Prize in Physics in 1901.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "X-rays became a massive medical breakthrough.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It all started with an unknown glow in the dark.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

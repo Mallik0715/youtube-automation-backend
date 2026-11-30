@@ -1,0 +1,151 @@
+{
+  "id": "fact-stanislav-petrov",
+  "kind": "fact",
+  "title": "The Man Who Said No",
+  "interactive": false,
+  "branching": false,
+  "description": "Soviet officer Stanislav Petrov saved the world from nuclear war by ignoring a false computer alarm in 1983.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#coldwar",
+    "#hero"
+  ],
+  "tags": [
+    "Stanislav Petrov",
+    "1983 missile alarm",
+    "Cold War history",
+    "Soviet officer false alarm",
+    "nuclear war averted"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Stanislav Petrov",
+      "role": "Soviet officer on duty",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "uniform",
+        "topColor": "olive",
+        "bottom": "pants",
+        "bottomColor": "olive",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Stanislav Petrov"
+  },
+  "looks": {
+    "A": {
+      "name": "Stanislav Petrov",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#7A7A3A",
+      "shirtDark": "#5f5f2d",
+      "sleeve": "#7A7A3A",
+      "pants": "#7A7A3A",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#4f4f26",
+      "overalls": "#7A7A3A",
+      "accent": "#7A7A3A",
+      "top": "uniform",
+      "bottom": "pants",
+      "tie": true,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Man Who Said No",
+      "hook": "He refused to report a *nuclear* missile attack.",
+      "segments": [
+        {
+          "scene": "controlroom",
+          "night": true,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "He refused to report a nuclear missile attack.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "In September 1983 near Moscow, Soviet officer Stanislav Petrov was on duty at an early-warning centre.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The computer reported that the USA had launched missiles toward the Soviet Union.",
+              "emotion": "worried",
+              "fx": "shake",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "First one missile flashed on the screen, then five more.",
+              "emotion": "scared",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He was supposed to report it up the chain, which could have led to a counter-attack.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He judged it a false alarm, because a real attack would use hundreds of missiles.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Instead of launching a war, he reported a system error.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He was right: the satellite had mistaken sunlight reflecting off clouds for missiles.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

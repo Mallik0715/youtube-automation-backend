@@ -1,0 +1,162 @@
+{
+  "id": "fact-golden-record",
+  "kind": "fact",
+  "title": "The Record Sent to Aliens",
+  "interactive": false,
+  "branching": false,
+  "description": "NASA launched the Voyager spacecraft in 1977 carrying a gold-plated record containing sounds and pictures of Earth.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#space",
+    "#nasa"
+  ],
+  "tags": [
+    "Voyager spacecraft",
+    "Carl Sagan",
+    "golden record",
+    "interstellar space",
+    "NASA 1977"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Carl Sagan",
+      "role": "Astronomer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "sidepart",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "brown",
+        "bottom": "pants",
+        "bottomColor": "brown",
+        "extras": [
+          "glasses"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Carl Sagan"
+  },
+  "looks": {
+    "A": {
+      "name": "Carl Sagan",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "sidepart",
+      "hairPath": null,
+      "shirt": "#5A341A",
+      "shirtDark": "#462914",
+      "sleeve": "#5A341A",
+      "pants": "#5A341A",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#3b2211",
+      "overalls": "#5A341A",
+      "accent": "#5A341A",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Record Sent to Aliens",
+      "hook": "A golden record for aliens has been travelling since 1977.",
+      "segments": [
+        {
+          "scene": "lab",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In 1977, NASA launched two Voyager spacecraft into space.",
+              "emotion": "neutral",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "A team led by astronomer Carl Sagan chose what to pack.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Each carried a gold-plated record with sounds and pictures of Earth.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Greetings in fifty-five languages were added.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Music including Chuck Berry's Johnny B. Goode was included.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Whale songs, thunder, and a baby crying were also recorded.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The cover even shows aliens how to play it.",
+              "emotion": "smug",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In 2012, Voyager 1 became the first human-made object to reach interstellar space.",
+              "emotion": "surprised",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It is still sending signals today.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "That golden record is still out there looking for a listener.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

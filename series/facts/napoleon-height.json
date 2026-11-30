@@ -1,0 +1,138 @@
+{
+  "id": "fact-napoleon-height",
+  "kind": "fact",
+  "title": "Napoleon Was Not Short",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover the true height of Napoleon Bonaparte and why everyone thinks he was short.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#napoleon",
+    "#facts"
+  ],
+  "tags": [
+    "Napoleon height",
+    "was Napoleon short",
+    "history facts",
+    "Napoleon Bonaparte",
+    "historical myths"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Napoleon",
+      "role": "Emperor",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "slick",
+        "hairColor": "black",
+        "top": "suit",
+        "topColor": "green",
+        "bottom": "pants",
+        "bottomColor": "white",
+        "extras": [
+          "hat"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Napoleon"
+  },
+  "looks": {
+    "A": {
+      "name": "Napoleon",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#1F1A17",
+      "hairStyle": "slick",
+      "hairPath": null,
+      "shirt": "#3F8F5F",
+      "shirtDark": "#31704a",
+      "sleeve": "#3F8F5F",
+      "pants": "#F2F2F2",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#295d3e",
+      "overalls": "#F2F2F2",
+      "accent": "#3F8F5F",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "Napoleon Was Not Short",
+      "hook": "Napoleon Bonaparte was actually not *short* at all.",
+      "segments": [
+        {
+          "scene": "street",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Napoleon Bonaparte is famous for being short, but he was about 1.69 metres, around 5 feet 7 inches.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "This height was average or a bit above for a Frenchman of his time.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "At his death he was measured as 5 feet 2 in French inches, which were longer than English inches.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "British cartoonists drew him as a tiny man to mock him.",
+              "emotion": "angry",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He was often surrounded by his tall Imperial Guard.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He was called le petit caporal, the little corporal, as a nickname of affection.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

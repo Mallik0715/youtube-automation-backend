@@ -1,0 +1,159 @@
+{
+  "id": "fact-sinking-venice",
+  "kind": "fact",
+  "title": "The City Built on Wooden Poles",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how Venice was built on millions of wooden poles driven into the mud and how it fights rising seas today.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#venice",
+    "#history"
+  ],
+  "tags": [
+    "venice history",
+    "wooden poles",
+    "mose barriers",
+    "lagoon",
+    "st marks square"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Builder",
+      "role": "Ancient worker",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "broad",
+        "skin": "tan",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "brown",
+        "bottom": "pants",
+        "bottomColor": "tan"
+      }
+    }
+  ],
+  "names": {
+    "A": "Builder"
+  },
+  "looks": {
+    "A": {
+      "name": "Builder",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "broad",
+      "skin": "#D9A27A",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#5A341A",
+      "shirtDark": "#462914",
+      "sleeve": "#5A341A",
+      "pants": "#C79A6A",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#3b2211",
+      "overalls": "#C79A6A",
+      "accent": "#5A341A",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The City Built on Wooden Poles",
+      "hook": "Venice stands on *millions* of submerged wooden poles!",
+      "segments": [
+        {
+          "scene": "shore",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Venice, Italy, is built on islands in a lagoon.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Its buildings stand on millions of wooden poles driven into the mud many hundreds of years ago.",
+              "emotion": "neutral",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "Underwater, with no oxygen, the wood does not rot.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Instead, it has hardened over time like stone.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The city slowly sinks while the sea rises.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "High tides frequently flood St Mark's Square.",
+              "emotion": "worried",
+              "focus": "A",
+              "sfx": "thunder"
+            },
+            {
+              "speaker": "N",
+              "text": "In 2020 a system of giant barriers called MOSE was first raised.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "These massive gates keep the high tides out of the ancient lagoon.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Wood underwater lasts forever, but rising seas require modern engineering.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Those ancient poles keep holding up the floating city.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

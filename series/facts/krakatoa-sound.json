@@ -1,0 +1,227 @@
+{
+  "id": "fact-krakatoa-sound",
+  "kind": "fact",
+  "title": "The Loudest Sound in History",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover the incredible true story of the Krakatoa eruption in 1883, which produced the loudest sound in recorded history.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#volcano",
+    "#science"
+  ],
+  "tags": [
+    "Krakatoa eruption 1883",
+    "loudest sound in history",
+    "volcano explosion",
+    "Rodrigues Island",
+    "weather pressure wave"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Villager",
+      "role": "Island Resident",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "tan",
+        "hair": "short",
+        "hairColor": "black",
+        "top": "shirt",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "brown",
+        "extras": []
+      }
+    },
+    {
+      "code": "B",
+      "name": "Observer",
+      "role": "Weather Scientist",
+      "look": {
+        "age": "elder",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "sidepart",
+        "hairColor": "grey",
+        "top": "suit",
+        "topColor": "navy",
+        "bottom": "pants",
+        "bottomColor": "navy",
+        "extras": [
+          "glasses"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Villager",
+    "B": "Observer"
+  },
+  "looks": {
+    "A": {
+      "name": "Villager",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#D9A27A",
+      "hair": "#1F1A17",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#5A341A",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#5A341A",
+      "accent": "#F2F2F2",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Observer",
+      "custom": true,
+      "size": 0.96,
+      "headScale": 1,
+      "stoop": 4,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#B9BCC4",
+      "hairStyle": "sidepart",
+      "hairPath": null,
+      "shirt": "#2B3A67",
+      "shirtDark": "#222d50",
+      "sleeve": "#2B3A67",
+      "pants": "#2B3A67",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#1c2643",
+      "overalls": "#2B3A67",
+      "accent": "#2B3A67",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": true,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Loudest Sound in History",
+      "hook": "Heard from *4,800* kilometres away!",
+      "segments": [
+        {
+          "scene": "shore",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "On August twenty-seventh, eighteen eighty-three, the volcano Krakatoa in Indonesia erupted.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "Its final explosion was heard on Rodrigues Island, about four thousand eight hundred kilometres away.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "There, people thought it was distant gunfire.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "island",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "It is called the loudest sound in recorded history.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, the eruption caused huge waves.",
+              "emotion": "scared",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "It is like a giant speaker turning the whole planet into a vibrating guitar string.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "office",
+          "night": false,
+          "cast": [
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Weather stations around the world recorded the pressure wave passing several times.",
+              "emotion": "surprised",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Dust in the sky made sunsets red around the world.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "And that is how a mountain roar travelled across the globe.",
+              "emotion": "surprised",
+              "focus": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

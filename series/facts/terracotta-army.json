@@ -1,0 +1,160 @@
+{
+  "id": "fact-terracotta-army",
+  "kind": "fact",
+  "title": "Farmers Found an Ancient Army",
+  "interactive": false,
+  "branching": false,
+  "description": "Watch how farmers in China accidentally uncovered the famous Terracotta Army while digging a well.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#china",
+    "#ancient"
+  ],
+  "tags": [
+    "terracotta army",
+    "china history",
+    "archeology discovery",
+    "emperor qin shi huang",
+    "farmers find army"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Farmer",
+      "role": "Farmer digging a well",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "tan",
+        "hair": "short",
+        "hairColor": "black",
+        "top": "shirt",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "brown",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Farmer"
+  },
+  "looks": {
+    "A": {
+      "name": "Farmer",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#D9A27A",
+      "hair": "#1F1A17",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#5A341A",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#5A341A",
+      "accent": "#3E6FB0",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "Farmers Found an Ancient Army",
+      "hook": "Digging a well, they found an *underground* army.",
+      "segments": [
+        {
+          "scene": "well",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In March 1974, near Xi'an, China, farmers digging a well found pieces of a clay figure.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It was part of the Terracotta Army.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Thousands of life-size clay soldiers, horses and chariots were buried about 2,200 years ago.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "They were built to guard the tomb of China's first emperor, Qin Shi Huang.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Remarkably, each soldier's face is different.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "They were originally painted in bright colours.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, the paint faded quickly in the air once dug up.",
+              "emotion": "worried",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "Just like opening a sealed package ruins the original factory finish.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "This accidental discovery revealed one of the greatest archaeological finds in history.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "So remember, next time you dig a well, you might just find an emperor's guard.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

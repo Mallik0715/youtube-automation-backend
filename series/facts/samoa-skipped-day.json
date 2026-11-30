@@ -1,0 +1,148 @@
+{
+  "id": "fact-samoa-skipped-day",
+  "kind": "fact",
+  "title": "The Country That Skipped A Day",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how the nation of Samoa jumped across the International Date Line and erased a day from its calendar in 2011.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#samoa",
+    "#history",
+    "#calendar"
+  ],
+  "tags": [
+    "Samoa time zone",
+    "skipped a day",
+    "International Date Line",
+    "2011 calendar change",
+    "Samoa trade Australia"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Samoan Resident",
+      "role": "Local resident",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "brown",
+        "hair": "short",
+        "hairColor": "black",
+        "top": "shirt",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Samoan Resident"
+  },
+  "looks": {
+    "A": {
+      "name": "Samoan Resident",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#B97F55",
+      "hair": "#1F1A17",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#1E1E22",
+      "accent": "#3E6FB0",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Country That Skipped A Day",
+      "hook": "Samoa jumped straight to Saturday, skipping *Friday* completely!",
+      "segments": [
+        {
+          "scene": "island",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Samoa sat just east of the International Date Line, sharing its day with the USA.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Most of its trade was with Australia and New Zealand, which were nearly a day ahead.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "So at the end of Thursday 29 December 2011, Samoa jumped straight to Saturday 31 December.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "Friday 30 December 2011 never happened there.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "People with birthdays that day had none that year.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Like erasing a page from a book because the neighbors were reading tomorrow.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Trade matched the calendar of its partners, bringing Australia and New Zealand closer in time.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "You can travel to tomorrow without even leaving *today*.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

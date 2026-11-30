@@ -1,0 +1,210 @@
+{
+  "id": "fact-cow-eyes",
+  "kind": "fact",
+  "title": "Painted Cow Eyes Trick Lions",
+  "interactive": false,
+  "branching": false,
+  "description": "Researchers in Botswana discovered that painting large eyes on the rear ends of hundreds of cows stopped lions from attacking them.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#science",
+    "#botswana",
+    "#cows"
+  ],
+  "tags": [
+    "painted cow eyes",
+    "lions and cows",
+    "botswana research",
+    "protecting cattle",
+    "lion ambush"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Researcher",
+      "role": "Scientist",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "tan",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "khaki",
+        "bottom": "pants",
+        "bottomColor": "brown",
+        "extras": [
+          "glasses"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Cow",
+      "role": "Cattle",
+      "look": {
+        "age": "adult",
+        "gender": "female",
+        "build": "broad",
+        "skin": "brown",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "uniform",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "white",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Researcher",
+    "B": "Cow"
+  },
+  "looks": {
+    "A": {
+      "name": "Researcher",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#D9A27A",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#B5A37A",
+      "shirtDark": "#8d7f5f",
+      "sleeve": "#B5A37A",
+      "pants": "#5A341A",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#766a4f",
+      "overalls": "#5A341A",
+      "accent": "#B5A37A",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Cow",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "broad",
+      "skin": "#B97F55",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#F2F2F2",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#F2F2F2",
+      "accent": "#F2F2F2",
+      "top": "uniform",
+      "bottom": "pants",
+      "tie": true,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "Painted Cow Eyes Trick Lions",
+      "hook": "Can *painted eyes* save a cow from a lion?",
+      "segments": [
+        {
+          "scene": "desert",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Can painted eyes save a cow from a hungry lion?",
+              "emotion": "surprised",
+              "focus": "B",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "In Botswana, lions often attack cattle from behind, ambushing them in the fields.",
+              "emotion": "worried",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Researchers painted large eyes on the rear ends of hundreds of cows.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Over about four years, something amazing happened across the herds.",
+              "emotion": "happy",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Cows with painted eyes were much less likely to be killed by lions than unpainted cows.",
+              "emotion": "relieved",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Lions seem to give up the hunt completely when they think they have been seen.",
+              "emotion": "smug",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Just like a stealthy player spotted in a game, the big cats walk away.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "This clever idea could help farmers protect cattle safely without killing lions.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "So next time you are hiding, just remember that fake eyes might just save your backside.",
+              "emotion": "smug",
+              "focus": "B",
+              "sfx": "pop"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

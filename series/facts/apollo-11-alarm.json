@@ -1,0 +1,229 @@
+{
+  "id": "fact-apollo-11-alarm",
+  "kind": "fact",
+  "title": "Apollo 11 Computer Overload",
+  "interactive": false,
+  "branching": false,
+  "description": "How a 1202 computer alarm and a boulder field nearly stopped the historic Moon landing in 1969.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#space",
+    "#apollo11",
+    "#history"
+  ],
+  "tags": [
+    "apollo 11",
+    "moon landing",
+    "jack garman",
+    "neil armstrong",
+    "1202 alarm"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Jack Garman",
+      "role": "Engineer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "blue",
+        "extras": [
+          "glasses"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Neil Armstrong",
+      "role": "Astronaut",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "white",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Jack Garman",
+    "B": "Neil Armstrong"
+  },
+  "looks": {
+    "A": {
+      "name": "Jack Garman",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#3E6FB0",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#3E6FB0",
+      "accent": "#F2F2F2",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Neil Armstrong",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#F2F2F2",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#F2F2F2",
+      "accent": "#F2F2F2",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "Apollo 11 Computer Overload",
+      "hook": "Computer *alarms* flashed as Apollo 11 landed.",
+      "segments": [
+        {
+          "scene": "meeting",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Computer *alarms* flashed during the Moon landing.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "On July 20, 1969, the lunar module Eagle descended to the Moon.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The guidance computer kept flashing alarms called 1202 and 1201.",
+              "emotion": "worried",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "These terrifying codes meant the computer was completely overloaded.",
+              "emotion": "scared",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In Mission Control, young engineer Jack Garman knew the truth.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He knew the computer would drop less important tasks and keep flying.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The call was made to go on.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "controlroom",
+          "night": false,
+          "cast": [
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Unluckily, Neil Armstrong then saw the planned spot was full of boulders.",
+              "emotion": "surprised",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "He took control and flew on by hand.",
+              "emotion": "worried",
+              "fx": "shake",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "He landed with only seconds of fuel to spare.",
+              "emotion": "relieved",
+              "focus": "B"
+            },
+            {
+              "speaker": "B",
+              "text": "The Eagle has landed.",
+              "emotion": "happy"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

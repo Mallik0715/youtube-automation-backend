@@ -1,0 +1,246 @@
+{
+  "id": "fact-titanic-key",
+  "kind": "fact",
+  "title": "The Key That Missed the Titanic",
+  "interactive": false,
+  "branching": false,
+  "description": "How a misplaced locker key left behind in April 1912 may have cost the Titanic its lookouts' binoculars.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#titanic",
+    "#history",
+    "#ocean"
+  ],
+  "tags": [
+    "titanic key",
+    "david blair",
+    "fred fleet",
+    "titanic history",
+    "titanic binoculars"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "David Blair",
+      "role": "Ship Officer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "uniform",
+        "topColor": "navy",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": [
+          "cap"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Fred Fleet",
+      "role": "Lookout",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "messy",
+        "hairColor": "blonde",
+        "top": "coat",
+        "topColor": "grey",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "David Blair",
+    "B": "Fred Fleet"
+  },
+  "looks": {
+    "A": {
+      "name": "David Blair",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#2B3A67",
+      "shirtDark": "#222d50",
+      "sleeve": "#2B3A67",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#1c2643",
+      "overalls": "#1E1E22",
+      "accent": "#2B3A67",
+      "top": "uniform",
+      "bottom": "pants",
+      "tie": true,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": "#1e2948",
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Fred Fleet",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#E2BC5C",
+      "hairStyle": "messy",
+      "hairPath": null,
+      "shirt": "#8A9099",
+      "shirtDark": "#6c7077",
+      "sleeve": "#8A9099",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#5a5e63",
+      "overalls": "#1E1E22",
+      "accent": "#8A9099",
+      "top": "coat",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Key That Missed the Titanic",
+      "hook": "A single pocket key doomed the *Titanic*!",
+      "segments": [
+        {
+          "scene": "gate",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In April 1912, Officer David Blair was moved off the Titanic's crew just before its first voyage.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He left the ship at Southampton and accidentally kept a key.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "The key was believed to be for the locker holding the lookouts' binoculars.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "deck",
+          "night": true,
+          "cast": [
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "The lookouts sailed without binoculars into the dark ocean.",
+              "emotion": "worried",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "On April 14, the Titanic hit an iceberg and sank.",
+              "emotion": "scared",
+              "fx": "shake",
+              "focus": "B",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "A lookout, Fred Fleet, later said binoculars might have helped them see it sooner.",
+              "emotion": "crying",
+              "focus": "B"
+            }
+          ]
+        },
+        {
+          "scene": "room",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Luckily, it made history anyway.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, twenty-two hundred people paid the price for a misplaced pocket item.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Just like locking a toolbox and misplacing the only copy, losing access to critical tools blinds the whole crew.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The missing key changed maritime safety forever.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The key was eventually sold at auction in 2007 for ninety thousand pounds.",
+              "emotion": "smug",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "That is one expensive piece of lost metal!",
+              "emotion": "surprised",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

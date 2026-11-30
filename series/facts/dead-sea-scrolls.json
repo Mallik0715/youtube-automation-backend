@@ -1,0 +1,169 @@
+{
+  "id": "fact-dead-sea-scrolls",
+  "kind": "fact",
+  "title": "The Shepherd Who Found the Dead Sea Scrolls",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how a young Bedouin shepherd searching for a lost goat in 1946 accidentally discovered the ancient Dead Sea Scrolls.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#archaeology",
+    "#biblical"
+  ],
+  "tags": [
+    "Dead Sea Scrolls",
+    "Bedouin shepherd",
+    "ancient history",
+    "archaeological discovery",
+    "Hebrew Bible"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Shepherd",
+      "role": "Bedouin shepherd",
+      "look": {
+        "age": "teen",
+        "gender": "male",
+        "build": "slim",
+        "skin": "tan",
+        "hair": "short",
+        "hairColor": "black",
+        "top": "shirt",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "brown",
+        "extras": [
+          "headscarf"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Shepherd"
+  },
+  "looks": {
+    "A": {
+      "name": "Shepherd",
+      "custom": true,
+      "size": 0.9,
+      "headScale": 1.07,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#D9A27A",
+      "hair": "#1F1A17",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#5A341A",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#5A341A",
+      "accent": "#F2F2F2",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Shepherd Who Found the Dead Sea Scro",
+      "hook": "A stray goat hid the oldest *Bible* manuscripts.",
+      "segments": [
+        {
+          "scene": "desert",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "A stray goat launched the discovery of a two-thousand-year-old library.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "Around 1946 to 1947, a young Bedouin shepherd searched for a lost goat near Qumran by the Dead Sea.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He threw a stone into a dark cave.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He heard pottery break.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "pop"
+            },
+            {
+              "speaker": "N",
+              "text": "Inside the cave were clay jars containing ancient scrolls.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Over the next years, many more caves were found.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "They held fragments of about nine hundred manuscripts.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Some were over two thousand years old.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Among them were the oldest known copies of books of the Hebrew Bible.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Finding a missing animal led to uncovering history.",
+              "emotion": "smug",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "That is how a lost goat wrote its name into archaeology.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

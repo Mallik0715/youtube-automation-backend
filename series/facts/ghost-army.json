@@ -1,0 +1,168 @@
+{
+  "id": "fact-ghost-army",
+  "kind": "fact",
+  "title": "The Army Made Of Balloons",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover the true story of the Ghost Army in World War Two, an elite unit that used inflatable rubber tanks and sound effects to trick the enemy.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#military",
+    "#ww2"
+  ],
+  "tags": [
+    "ghost army",
+    "world war two history",
+    "inflatable tanks",
+    "23rd headquarters special troops",
+    "military deception"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Soldier",
+      "role": "Ghost Army Artist",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "uniform",
+        "topColor": "green",
+        "bottom": "pants",
+        "bottomColor": "green",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Soldier"
+  },
+  "looks": {
+    "A": {
+      "name": "Soldier",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3F8F5F",
+      "shirtDark": "#31704a",
+      "sleeve": "#3F8F5F",
+      "pants": "#3F8F5F",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#295d3e",
+      "overalls": "#3F8F5F",
+      "accent": "#3F8F5F",
+      "top": "uniform",
+      "bottom": "pants",
+      "tie": true,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Army Made Of Balloons",
+      "hook": "Soldiers *lifted* a heavy tank completely by *hand*.",
+      "segments": [
+        {
+          "scene": "camp",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Soldiers lifted an inflatable tank by hand.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "During World War Two, the US 23rd Headquarters Special Troops, known as the Ghost Army, had about eleven hundred men.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "A",
+              "text": "We brought artists and sound engineers.",
+              "emotion": "happy"
+            },
+            {
+              "speaker": "N",
+              "text": "They used inflatable rubber tanks, trucks, and planes.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "A",
+              "text": "We played recorded battle sounds from huge speakers.",
+              "emotion": "smug"
+            },
+            {
+              "speaker": "N",
+              "text": "They also sent fake radio messages.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "A",
+              "text": "Our goal was to trick the enemy.",
+              "emotion": "smug"
+            },
+            {
+              "speaker": "N",
+              "text": "They made the enemy think large armies were where they were not.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Their mission stayed secret for decades after the war.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Like a movie prop department on the front lines.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "An entire fake war fooled the real enemy.",
+              "emotion": "smug",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "That is how balloons beat battalions.",
+              "emotion": "surprised",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

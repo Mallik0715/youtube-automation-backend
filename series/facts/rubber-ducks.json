@@ -1,0 +1,173 @@
+{
+  "id": "fact-rubber-ducks",
+  "kind": "fact",
+  "title": "The 28,000 Floating Bath Toys",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how a cargo spill of plastic bath toys helped scientists map ocean currents across the globe.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#science",
+    "#history"
+  ],
+  "tags": [
+    "friendly floatees",
+    "ocean currents",
+    "curtis ebbesmeyer",
+    "rubber ducks",
+    "plastic toys"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Curtis Ebbesmeyer",
+      "role": "Oceanographer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "sidepart",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": [
+          "glasses"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Curtis Ebbesmeyer"
+  },
+  "looks": {
+    "A": {
+      "name": "Curtis Ebbesmeyer",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "sidepart",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#8A9099",
+      "accent": "#3E6FB0",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The 28,000 Floating Bath Toys",
+      "hook": "Thousands of *bath toys* spent decades crossing oceans!",
+      "segments": [
+        {
+          "scene": "road",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Thousands of plastic bath toys spent decades crossing the world's oceans.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In January 1992, a container ship in the North Pacific lost containers during a violent storm.",
+              "emotion": "worried",
+              "focus": "A",
+              "sfx": "thunder"
+            },
+            {
+              "speaker": "N",
+              "text": "One container held about 28,000 plastic bath toys, including yellow ducks, blue turtles, red beavers, and green frogs.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Over the following years, the colorful toys drifted across vast oceans.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Some of them eventually reached Alaska, Hawaii, and even further shores.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Oceanographer Curtis Ebbesmeyer tracked precisely where the toys washed up.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He used their incredible journeys to study and map ocean currents.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Because of their cheerful appearance and journey, they became known as the Friendly Floatees.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, a major shipping disaster became a massive marine science breakthrough.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Just like rubber ducks riding water down a bathtub drain, they simply followed the hidden rivers of the sea.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Their epic voyages completely changed how scientists understand global water movement.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Who knew a tiny bath toy could map the ocean?",
+              "emotion": "surprised",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

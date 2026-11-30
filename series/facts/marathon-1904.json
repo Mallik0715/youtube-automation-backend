@@ -1,0 +1,287 @@
+{
+  "id": "fact-marathon-1904",
+  "kind": "fact",
+  "title": "The Wildest Olympic Marathon",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover the chaotic 1904 St. Louis Olympic marathon where drivers, naps, and poison decided the race.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#olympics",
+    "#history",
+    "#sports"
+  ],
+  "tags": [
+    "1904 olympics",
+    "st louis marathon",
+    "fred lorz",
+    "thomas Hicks",
+    "andarin carvajal"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Fred Lorz",
+      "role": "Runner",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "tee",
+        "topColor": "white",
+        "bottom": "shorts",
+        "bottomColor": "blue"
+      }
+    },
+    {
+      "code": "B",
+      "name": "Thomas Hicks",
+      "role": "Winner",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "blonde",
+        "top": "tee",
+        "topColor": "grey",
+        "bottom": "shorts",
+        "bottomColor": "black"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Andarin Carvajal",
+      "role": "Cuban Runner",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "tan",
+        "hair": "messy",
+        "hairColor": "black",
+        "top": "shirt",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "brown"
+      }
+    }
+  ],
+  "names": {
+    "A": "Fred Lorz",
+    "B": "Thomas Hicks",
+    "C": "Andarin Carvajal"
+  },
+  "looks": {
+    "A": {
+      "name": "Fred Lorz",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#3E6FB0",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#3E6FB0",
+      "accent": "#F2F2F2",
+      "top": "tee",
+      "bottom": "shorts",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Thomas Hicks",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#E2BC5C",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#8A9099",
+      "shirtDark": "#6c7077",
+      "sleeve": "#8A9099",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#5a5e63",
+      "overalls": "#1E1E22",
+      "accent": "#8A9099",
+      "top": "tee",
+      "bottom": "shorts",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "C": {
+      "name": "Andarin Carvajal",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#D9A27A",
+      "hair": "#1F1A17",
+      "hairStyle": "messy",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#5A341A",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#5A341A",
+      "accent": "#F2F2F2",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Wildest Olympic Marathon",
+      "hook": "The *strangest* Olympic marathon featured car rides and poison!",
+      "segments": [
+        {
+          "scene": "road",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In 1904, St. Louis hosted an Olympic marathon on a hot afternoon on dusty roads with only one water stop.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Fred Lorz got cramps and rode about eleven miles in a car.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He got out and ran into the stadium first.",
+              "emotion": "smug",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "gate",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "He was about to get the medal when officials found out.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, he was banned.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "road",
+          "night": false,
+          "cast": [
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "The real winner, Thomas Hicks, received doses of strychnine mixed with egg white and brandy by his trainers.",
+              "emotion": "worried",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "He had to be held up near the end.",
+              "emotion": "crying",
+              "focus": "B"
+            }
+          ]
+        },
+        {
+          "scene": "road",
+          "night": false,
+          "cast": [
+            "C"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Meanwhile, Cuban runner Andarin Carvajal stopped to eat apples from an orchard and took a nap.",
+              "emotion": "happy",
+              "focus": "C"
+            },
+            {
+              "speaker": "N",
+              "text": "He still finished fourth.",
+              "emotion": "surprised",
+              "focus": "C"
+            },
+            {
+              "speaker": "N",
+              "text": "Car driving definitely beats running the Olympic marathon.",
+              "emotion": "smug",
+              "focus": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

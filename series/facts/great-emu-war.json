@@ -1,0 +1,170 @@
+{
+  "id": "fact-great-emu-war",
+  "kind": "fact",
+  "title": "The War on Emu",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how twenty thousand emus defeated soldiers with machine guns in Western Australia.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#birds",
+    "#australia"
+  ],
+  "tags": [
+    "great emu war",
+    "australian history",
+    "emu attack",
+    "military history",
+    "strange history"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Major Meredith",
+      "role": "Soldier",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "tan",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "uniform",
+        "topColor": "green",
+        "bottom": "pants",
+        "bottomColor": "green",
+        "extras": [
+          "moustache"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Major Meredith"
+  },
+  "looks": {
+    "A": {
+      "name": "Major Meredith",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#D9A27A",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3F8F5F",
+      "shirtDark": "#31704a",
+      "sleeve": "#3F8F5F",
+      "pants": "#3F8F5F",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#295d3e",
+      "overalls": "#3F8F5F",
+      "accent": "#3F8F5F",
+      "top": "uniform",
+      "bottom": "pants",
+      "tie": true,
+      "glasses": false,
+      "beard": false,
+      "mustache": true,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The War on Emu",
+      "hook": "An *entire army* lost a war to birds.",
+      "segments": [
+        {
+          "scene": "road",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "An entire army lost a war to birds.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "In November 1932, in Western Australia, about 20,000 emus were eating and trampling farmers' wheat.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The government sent soldiers under Major Meredith with two machine guns.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The emus split into small groups and ran in all directions.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "They were very hard to hit, and one gun jammed.",
+              "emotion": "worried",
+              "fx": "shake",
+              "focus": "A",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "After about a week, the soldiers were withdrawn.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "A second try followed, and the emus still were not stopped.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Major Meredith said the emus could face machine guns like tanks.",
+              "emotion": "smug",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Like trying to catch water with a net, an uncoordinated target simply scatters.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Farmers later got fences to keep them out.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Who knew feathers could stop firepower?",
+              "emotion": "surprised",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
