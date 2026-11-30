@@ -297,6 +297,133 @@
         }
       ],
       "decided": "b"
+    },
+    {
+      "title": "Trapped in the Car",
+      "recap": "Milo escaped to Leo's car, learning his mom's work phone was real. Then his own bedroom was photographed.",
+      "hook": "The front door opened. *Now* what?",
+      "choice": {
+        "question": "What would you do?",
+        "a": "Lock the doors and hide in the dead car",
+        "b": "Run on foot through the dark woods to the hospital"
+      },
+      "follows": "a",
+      "ifA": [
+        {
+          "scene": "street",
+          "night": true,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Milo bolted through the yard.",
+              "emotion": "scared",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He yanked the passenger door open and dived inside.",
+              "emotion": "worried",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "Leo slammed it shut.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "boom"
+            }
+          ]
+        }
+      ],
+      "ifB": [
+        {
+          "scene": "street",
+          "night": true,
+          "cast": [
+            "A",
+            "D"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Milo trusted the unknown number.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He sprinted out the front door and jumped into Leo's car.",
+              "emotion": "scared",
+              "focus": "A",
+              "sfx": "footsteps"
+            },
+            {
+              "speaker": "D",
+              "text": "Get down, Milo!",
+              "emotion": "worried"
+            }
+          ]
+        }
+      ],
+      "segments": [
+        {
+          "scene": "street",
+          "night": true,
+          "cast": [
+            "A",
+            "D",
+            "C"
+          ],
+          "lines": [
+            {
+              "speaker": "D",
+              "text": "Look at my screen. It's your mom's work phone.",
+              "emotion": "worried"
+            },
+            {
+              "speaker": "N",
+              "text": "Milo stared at Leo's phone. His mom was still at the hospital.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Milo's phone buzzed. A new photo popped up on the screen.",
+              "emotion": "scared",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It showed his own bedroom closet. Taken one minute ago.",
+              "emotion": "worried",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The front porch door creaked open.",
+              "emotion": "scared",
+              "focus": "A",
+              "sfx": "knock"
+            },
+            {
+              "speaker": "C",
+              "text": "Leo... come outside, Leo.",
+              "emotion": "smug"
+            },
+            {
+              "speaker": "N",
+              "text": "Leo turned the key. The car engine clicked once and died.",
+              "emotion": "worried",
+              "focus": "D"
+            }
+          ]
+        }
+      ]
     }
   ],
   "names": {
