@@ -1,0 +1,220 @@
+{
+  "id": "fact-what-if-gravity-off-5s",
+  "kind": "fact",
+  "title": "What If Gravity Stopped For 5 Seconds?",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover what would happen to people, cars, and the atmosphere if gravity stopped for five seconds.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#science",
+    "#space",
+    "#whatif"
+  ],
+  "tags": [
+    "what if gravity turned off",
+    "gravity 5 seconds",
+    "earth rotation speed",
+    "science facts",
+    "physics story"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Alex",
+      "role": "Pedestrian floating upward",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "tee",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "jeans"
+      }
+    },
+    {
+      "code": "B",
+      "name": "Sam",
+      "role": "Driver lifted in a car",
+      "look": {
+        "age": "adult",
+        "gender": "female",
+        "build": "slim",
+        "skin": "tan",
+        "hair": "ponytail",
+        "hairColor": "black",
+        "top": "jacket",
+        "topColor": "red",
+        "bottom": "pants",
+        "bottomColor": "black"
+      }
+    }
+  ],
+  "names": {
+    "A": "Alex",
+    "B": "Sam"
+  },
+  "looks": {
+    "A": {
+      "name": "Alex",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#2B3A67",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#2B3A67",
+      "accent": "#3E6FB0",
+      "top": "tee",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Sam",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#D9A27A",
+      "hair": "#1F1A17",
+      "hairStyle": "ponytail",
+      "hairPath": null,
+      "shirt": "#D63C3C",
+      "shirtDark": "#a72f2f",
+      "sleeve": "#D63C3C",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#8b2727",
+      "overalls": "#1E1E22",
+      "accent": "#D63C3C",
+      "top": "jacket",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "What If Gravity Stopped For 5 Seconds?",
+      "hook": "What if Earth's gravity *turned off* for 5 seconds?",
+      "segments": [
+        {
+          "scene": "street",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "What if Earth's gravity suddenly *turned off* for five seconds?",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Imagine you are standing outside on a city street near the equator.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Below your feet, the Earth is spinning at up to 1,670 kilometers per hour.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Without gravity, you do not stay attached to the spinning planet.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Every unanchored object, car, and person instantly lifts tangentially upward into the air.",
+              "emotion": "scared",
+              "focus": "B",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "Even Earth's atmosphere expands outward slightly into space during these five seconds.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "You float helplessly into the sky, rising tens of meters high.",
+              "emotion": "scared",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Then, five seconds end, and gravity suddenly turns back on.",
+              "emotion": "surprised",
+              "focus": "B",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "Instantly, gravity slams everything right back down to the hard ground.",
+              "emotion": "scared",
+              "fx": "shake",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "It is like flying off a fast spinning playground ride, only to be snapped back down.",
+              "emotion": "worried",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Five seconds without gravity, and everything gets hurled into the air and smashed down.",
+              "emotion": "surprised",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

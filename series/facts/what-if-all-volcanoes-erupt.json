@@ -1,0 +1,237 @@
+{
+  "id": "fact-what-if-all-volcanoes-erupt",
+  "kind": "fact",
+  "title": "What If All Volcanoes Erupt At Once?",
+  "interactive": false,
+  "branching": false,
+  "description": "What happens if all 1,350 active volcanoes on Earth erupt at the exact same time? Here is the chain reaction of global consequences.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#science",
+    "#volcano",
+    "#earth"
+  ],
+  "tags": [
+    "all volcanoes erupting",
+    "what if all volcanoes erupted",
+    "volcanic winter",
+    "acid rain",
+    "1350 volcanoes"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Dr. Dave",
+      "role": "Scientist",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "jacket",
+        "topColor": "green",
+        "bottom": "pants",
+        "bottomColor": "brown",
+        "extras": [
+          "glasses"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Maya",
+      "role": "Hiker",
+      "look": {
+        "age": "adult",
+        "gender": "female",
+        "build": "average",
+        "skin": "tan",
+        "hair": "ponytail",
+        "hairColor": "black",
+        "top": "sweater",
+        "topColor": "red",
+        "bottom": "pants",
+        "bottomColor": "blue",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Dr. Dave",
+    "B": "Maya"
+  },
+  "looks": {
+    "A": {
+      "name": "Dr. Dave",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3F8F5F",
+      "shirtDark": "#31704a",
+      "sleeve": "#3F8F5F",
+      "pants": "#5A341A",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#295d3e",
+      "overalls": "#5A341A",
+      "accent": "#3F8F5F",
+      "top": "jacket",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Maya",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#D9A27A",
+      "hair": "#1F1A17",
+      "hairStyle": "ponytail",
+      "hairPath": null,
+      "shirt": "#D63C3C",
+      "shirtDark": "#a72f2f",
+      "sleeve": "#D63C3C",
+      "pants": "#3E6FB0",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#8b2727",
+      "overalls": "#3E6FB0",
+      "accent": "#D63C3C",
+      "top": "sweater",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "What If All Volcanoes Erupt At Once?",
+      "hook": "What if 1,350 volcanoes erupted *all at once*?",
+      "segments": [
+        {
+          "scene": "forest",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "What if all 1,350 active volcanoes erupted at the exact same time?",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Earth has about 1,350 potentially active volcanoes.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "If simultaneous eruptions occurred, billions of tons of ash would shoot straight into the stratosphere.",
+              "emotion": "scared",
+              "focus": "B",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "Billions of tons of sulfur dioxide would enter the stratosphere right along with it.",
+              "emotion": "worried",
+              "fx": "shake",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "street",
+          "night": true,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Sunlight would be completely blocked across the planet.",
+              "emotion": "surprised",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "It is like pulling a giant blackout curtain over the sun.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "This sudden darkness causes a global volcanic winter.",
+              "emotion": "worried",
+              "focus": "B"
+            }
+          ]
+        },
+        {
+          "scene": "snow",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Global temperatures would drop sharply worldwide.",
+              "emotion": "scared",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Then, acid rain would start falling worldwide.",
+              "emotion": "worried",
+              "focus": "B",
+              "sfx": "thunder"
+            },
+            {
+              "speaker": "N",
+              "text": "All 1,350 volcanoes erupting at once would turn Earth freezing cold under acid skies.",
+              "emotion": "surprised",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

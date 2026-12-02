@@ -1,0 +1,157 @@
+{
+  "id": "fact-what-if-never-slept",
+  "kind": "fact",
+  "title": "What If You Never Slept Again?",
+  "interactive": false,
+  "branching": false,
+  "description": "Here is what happens to your body and mind if you stop sleeping completely.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#science",
+    "#sleep",
+    "#health"
+  ],
+  "tags": [
+    "what if you never sleep",
+    "sleep deprivation",
+    "no sleep 72 hours",
+    "microsleeps",
+    "sleep science facts"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Alex",
+      "role": "exhausted person",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "messy",
+        "hairColor": "brown",
+        "top": "hoodie",
+        "topColor": "grey",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Alex"
+  },
+  "looks": {
+    "A": {
+      "name": "Alex",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "messy",
+      "hairPath": null,
+      "shirt": "#8A9099",
+      "shirtDark": "#6c7077",
+      "sleeve": "#8A9099",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#5a5e63",
+      "overalls": "#1E1E22",
+      "accent": "#8A9099",
+      "top": "hoodie",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "What If You Never Slept Again?",
+      "hook": "Staying awake forever will *destroy* your entire brain.",
+      "segments": [
+        {
+          "scene": "room",
+          "night": true,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Pulling an all-nighter forever will turn your brain into a complete disaster zone.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "After 24 hours without sleep, your coordination and judgment drop like you are legally drunk.",
+              "emotion": "worried",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "Alex wobbled across the room, unable to walk straight.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "By 72 hours, the brain panics and forces microsleeps lasting just a few seconds.",
+              "emotion": "scared",
+              "focus": "A",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "At the exact same time, the brain triggers wild hallucinations.",
+              "emotion": "scared",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Think of your brain like a smartphone running heavy apps forever without ever rebooting.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Eventually, the entire system crashes.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Long-term total sleep deprivation causes severe immune, metabolic, and cognitive collapse.",
+              "emotion": "crying",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "So if you try to stay awake forever, your own body will pull the plug for you.",
+              "emotion": "surprised",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

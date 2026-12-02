@@ -56,29 +56,50 @@ export function PhoneScreen({ chat, t }) {
   const slide = ease(t / 0.35);
   const color = (from) => (/unknown|hidden|private/i.test(from) ? "#3A3D45" : "#2E7DF6");
   return (
-    <div style={{ position: "absolute", left: 210, top: 640 + (1 - slide) * 900, width: 660, height: 1060, pointerEvents: "none" }}>
-      <svg viewBox="0 0 660 1060" width="660" height="1060">
-        <rect x="6" y="6" width="648" height="1048" rx="70" fill="#15171C" stroke={INK} strokeWidth="10" />
-        <rect x="34" y="70" width="592" height="930" rx="30" fill="#F3F4F7" />
-        <rect x="250" y="26" width="160" height="28" rx="14" fill="#000" />
-        {/* header: who it's from */}
-        <rect x="34" y="70" width="592" height="110" rx="30" fill="#FFFFFF" />
-        <circle cx="96" cy="125" r="32" fill={color(last.from)} />
-        <text x="96" y="137" textAnchor="middle" fontSize="34" fontWeight="900" fill="#fff" fontFamily="Arial, sans-serif">{last.from.slice(0, 1).toUpperCase()}</text>
-        <text x="146" y="138" fontSize="38" fontWeight="700" fill="#15171C" fontFamily="Arial, sans-serif">{last.from}</text>
+    <div style={{
+      position: "absolute", left: 230, top: 760 + (1 - slide) * 950, width: 620, height: 980, pointerEvents: "none",
+      filter: "drop-shadow(0 28px 44px rgba(0,0,0,0.55))",
+    }}>
+      <svg viewBox="0 0 620 980" width="620" height="980">
+        {/* phone outer frame + subtle side buttons */}
+        <rect x="0" y="200" width="8" height="72" rx="4" fill="#2B2F3A" />
+        <rect x="0" y="290" width="8" height="72" rx="4" fill="#2B2F3A" />
+        <rect x="612" y="240" width="8" height="105" rx="4" fill="#2B2F3A" />
+        <rect x="8" y="6" width="604" height="968" rx="74" fill="#181A20" stroke={INK} strokeWidth="10" />
+        <rect x="28" y="26" width="564" height="928" rx="56" fill="#0F1117" />
+        {/* status bar + Dynamic Island */}
+        <text x="64" y="68" fontSize="24" fontWeight="700" fill="#E5E7EB" fontFamily="Arial, sans-serif">9:41</text>
+        <rect x="235" y="42" width="150" height="34" rx="17" fill="#000" />
+        <circle cx="355" cy="59" r="7" fill="#1E293B" />
+        <rect x="500" y="50" width="44" height="20" rx="5" fill="none" stroke="#E5E7EB" strokeWidth="3" />
+        <rect x="504" y="54" width="32" height="12" rx="2" fill="#34D399" />
+        <rect x="546" y="56" width="4" height="8" rx="2" fill="#E5E7EB" />
+        {/* chat header */}
+        <rect x="28" y="92" width="564" height="96" fill="#171A23" />
+        <line x1="28" y1="188" x2="592" y2="188" stroke="#262A36" strokeWidth="2" />
+        <circle cx="88" cy="140" r="30" fill={color(last.from)} />
+        <text x="88" y="151" textAnchor="middle" fontSize="32" fontWeight="900" fill="#fff" fontFamily="Arial, sans-serif">{last.from.slice(0, 1).toUpperCase()}</text>
+        <text x="134" y="137" fontSize="34" fontWeight="700" fill="#F9FAFB" fontFamily="Arial, sans-serif">{last.from}</text>
+        <text x="134" y="166" fontSize="21" fontWeight="600" fill="#9CA3AF" fontFamily="Arial, sans-serif">iMessage · now</text>
       </svg>
-      <div style={{ position: "absolute", left: 60, right: 60, top: 210, bottom: 90, display: "flex", flexDirection: "column", justifyContent: "flex-end", gap: 18,
-        fontFamily: "Arial, Helvetica, sans-serif", fontSize: 40, lineHeight: 1.2 }}>
+      <div style={{
+        position: "absolute", left: 52, right: 52, top: 205, bottom: 56,
+        display: "flex", flexDirection: "column", justifyContent: "flex-end", gap: 16,
+        fontFamily: "Arial, Helvetica, sans-serif", fontSize: 36, lineHeight: 1.24,
+      }}>
         {msgs.map((m, i) => {
           const isLast = i === msgs.length - 1;
           if (isLast && !showLast) {
-            return <div key={i} style={{ alignSelf: "flex-start", background: "#E2E4EA", borderRadius: 30, padding: "18px 30px", fontSize: 48, letterSpacing: 6 }}>{".".repeat(1 + Math.floor(t * 8) % 3)}</div>;
+            return <div key={i} style={{ alignSelf: "flex-start", background: "#262A36", color: "#E5E7EB", borderRadius: 28, padding: "14px 26px", fontSize: 44, letterSpacing: 6 }}>{".".repeat(1 + Math.floor(t * 8) % 3)}</div>;
           }
           return (
             <div key={i} style={{ alignSelf: "flex-start", maxWidth: "88%" }}>
-              {(i === 0 || msgs[i - 1].from !== m.from) && <div style={{ fontSize: 26, color: "#6B7280", margin: "0 0 6px 10px", fontWeight: 700 }}>{m.from}</div>}
-              <div style={{ background: color(m.from), color: "#fff", borderRadius: 30, padding: "20px 28px", fontWeight: 600,
-                transform: isLast ? `scale(${0.8 + 0.2 * ease((t - 0.5) / 0.2)})` : undefined, transformOrigin: "0% 100%" }}>
+              {(i === 0 || msgs[i - 1].from !== m.from) && <div style={{ fontSize: 24, color: "#9CA3AF", margin: "0 0 6px 10px", fontWeight: 700 }}>{m.from}</div>}
+              <div style={{
+                background: color(m.from), color: "#fff", borderRadius: 28, padding: "18px 26px", fontWeight: 600,
+                boxShadow: "0 6px 16px rgba(0,0,0,0.3)",
+                transform: isLast ? `scale(${0.82 + 0.18 * ease((t - 0.5) / 0.2)})` : undefined, transformOrigin: "0% 100%",
+              }}>
                 {m.text || "📩 New message"}
               </div>
             </div>

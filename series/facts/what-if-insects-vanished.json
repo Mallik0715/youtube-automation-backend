@@ -1,0 +1,182 @@
+{
+  "id": "fact-what-if-insects-vanished",
+  "kind": "fact",
+  "title": "What If All Insects Disappeared?",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover what would happen to plants, animals, and waste if all insects suddenly vanished overnight.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#nature",
+    "#science",
+    "#insects"
+  ],
+  "tags": [
+    "what if insects disappeared",
+    "insect extinction",
+    "pollination facts",
+    "ecosystem collapse",
+    "nature facts"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Alex",
+      "role": "Park Visitor",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "light",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "tee",
+        "topColor": "green",
+        "bottom": "pants",
+        "bottomColor": "blue",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Alex"
+  },
+  "looks": {
+    "A": {
+      "name": "Alex",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#EDC09A",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3F8F5F",
+      "shirtDark": "#31704a",
+      "sleeve": "#3F8F5F",
+      "pants": "#3E6FB0",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#295d3e",
+      "overalls": "#3E6FB0",
+      "accent": "#3F8F5F",
+      "top": "tee",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "What If All Insects Disappeared?",
+      "hook": "What if every *insect* vanished tomorrow?",
+      "segments": [
+        {
+          "scene": "park",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "If every single insect vanished tomorrow, nature would collapse overnight.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Imagine waking up in a peaceful green park with no bugs anywhere.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "At first, you might celebrate having no mosquito bites or buzzing flies.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "But insects pollinate roughly eighty percent of flowering plants.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Many major food crops also rely on them to reproduce.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Suddenly, plants stop growing and food supplies shrink rapidly.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "stinger"
+            }
+          ]
+        },
+        {
+          "scene": "forest",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Next, birds, frogs, and freshwater fish lose their main food source.",
+              "emotion": "scared",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Without insects to eat, these animal populations begin to vanish.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Think of insects as nature's ultimate cleanup crew and delivery service.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Dead plants and animal waste stop decomposing efficiently on the ground.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The earth quickly becomes piled high with rotting organic matter.",
+              "emotion": "worried",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "A bug-free world sounds nice, until everything else disappears too.",
+              "emotion": "scared",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

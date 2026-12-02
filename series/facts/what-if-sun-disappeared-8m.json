@@ -1,0 +1,162 @@
+{
+  "id": "fact-what-if-sun-disappeared-8m",
+  "kind": "fact",
+  "title": "The 8-Minute Sun Disappearance",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover what would happen to Earth if the sun disappeared, from the lingering light to the final flight into deep space.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#space",
+    "#science"
+  ],
+  "tags": [
+    "sun disappearance",
+    "speed of light",
+    "earth orbit",
+    "space facts",
+    "astronomy"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Narrator",
+      "role": "Observer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "tan",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "sweater",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Narrator"
+  },
+  "looks": {
+    "A": {
+      "name": "Narrator",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#D9A27A",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#1E1E22",
+      "accent": "#3E6FB0",
+      "top": "sweater",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The 8-Minute Sun Disappearance",
+      "hook": "What happens if the *sun* suddenly vanishes?",
+      "segments": [
+        {
+          "scene": "park",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Light and gravity from the Sun take about eight minutes and twenty seconds to reach Earth.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "For those eight minutes, Earth would still orbit normally and have bright daylight.",
+              "emotion": "happy",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "Then, after eight minutes, the sky would suddenly go completely pitch black.",
+              "emotion": "surprised",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Photosynthesis would immediately stop across the entire planet.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Finally, Earth would fly off in a straight line into deep space.",
+              "emotion": "scared",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "Luckily, the Sun is staying right where it is.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Just like a delayed phone call, gravity needs time to travel.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "This cosmic lag keeps our planet anchored in place.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Without that delay, we would lose our grip instantly.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "So remember, the *sun* is closer than you think, but its gravity takes its time.",
+              "emotion": "neutral",
+              "focus": "A",
+              "sfx": "pop"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

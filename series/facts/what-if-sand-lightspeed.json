@@ -1,0 +1,181 @@
+{
+  "id": "fact-what-if-sand-lightspeed",
+  "kind": "fact",
+  "title": "What If Sand Hit Earth At Light Speed",
+  "interactive": false,
+  "branching": false,
+  "description": "What happens when a single milligram grain of sand strikes Earth at 99.9999% of light speed? Relativistic kinetic energy creates unbelievable destruction.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#science",
+    "#physics",
+    "#space"
+  ],
+  "tags": [
+    "speed of light",
+    "grain of sand",
+    "relativistic energy",
+    "physics facts",
+    "kinetic energy"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Dr. Alex",
+      "role": "Scientist observing the phenomenon",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "coat",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": [
+          "glasses"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Dr. Alex"
+  },
+  "looks": {
+    "A": {
+      "name": "Dr. Alex",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#1E1E22",
+      "accent": "#F2F2F2",
+      "top": "coat",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "What If Sand Hit Earth At Light Speed",
+      "hook": "A grain of *sand* at *light speed*!",
+      "segments": [
+        {
+          "scene": "lab",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "A single grain of sand can hit with terrifying power.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Picture a tiny grain of sand weighing just one milligram.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It travels through space, flying straight toward Earth.",
+              "emotion": "worried",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "It accelerates to ninety-nine point nine nine nine nine percent of the speed of light.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "At this velocity, its relativistic kinetic energy becomes enormous.",
+              "emotion": "scared",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "desert",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "The grain of sand finally strikes the surface.",
+              "emotion": "scared",
+              "fx": "shake",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, the kinetic energy released is comparable to a multi-megaton nuclear explosion.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It is like dropping a tiny pebble, but it hits with the force of a massive bomb.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The impact site vaporizes instantly in a flash.",
+              "emotion": "scared",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "A huge shockwave rushes through the atmosphere.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "thunder"
+            },
+            {
+              "speaker": "N",
+              "text": "All of that destruction comes from just one milligram.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

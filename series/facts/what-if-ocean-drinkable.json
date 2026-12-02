@@ -1,0 +1,246 @@
+{
+  "id": "fact-what-if-ocean-drinkable",
+  "kind": "fact",
+  "title": "What If Oceans Became Drinkable?",
+  "interactive": false,
+  "branching": false,
+  "description": "Oceans hold 97% of Earth's water. Here is what would happen if all salt water suddenly turned fresh.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#science",
+    "#ocean",
+    "#earth"
+  ],
+  "tags": [
+    "what if oceans turned fresh",
+    "ocean salt content",
+    "ocean oxygen levels",
+    "plankton oxygen production",
+    "drinkable ocean water facts"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Dr. Maya",
+      "role": "Marine Scientist",
+      "look": {
+        "age": "adult",
+        "gender": "female",
+        "build": "slim",
+        "skin": "brown",
+        "hair": "bun",
+        "hairColor": "black",
+        "top": "coat",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": [
+          "glasses"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Leo",
+      "role": "Lab Assistant",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "light",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Dr. Maya",
+    "B": "Leo"
+  },
+  "looks": {
+    "A": {
+      "name": "Dr. Maya",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#B97F55",
+      "hair": "#1F1A17",
+      "hairStyle": "bun",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#1E1E22",
+      "accent": "#F2F2F2",
+      "top": "coat",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": true,
+      "creepy": false
+    },
+    "B": {
+      "name": "Leo",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#EDC09A",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#8A9099",
+      "accent": "#3E6FB0",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "What If Oceans Became Drinkable?",
+      "hook": "What if all ocean water turned *drinkable*?",
+      "segments": [
+        {
+          "scene": "shore",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "What if every drop of ocean water suddenly became drinkable?",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It sounds like a blessing, but it would actually destroy the planet.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Right now, oceans hold about ninety-seven percent of Earth's water.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "That water contains roughly three point five percent salt.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "lab",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Marine fish and plankton are fully adapted to live in salt water.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "If the oceans turned fresh, all of them would die within days.",
+              "emotion": "scared",
+              "focus": "B",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "Plankton and ocean algae produce over half of Earth's oxygen.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "With their sudden death, oxygen production collapses.",
+              "emotion": "worried",
+              "focus": "B"
+            }
+          ]
+        },
+        {
+          "scene": "shore",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Next, decomposing marine life triggers massive toxic blooms in the water.",
+              "emotion": "scared",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "Because of these blooms, global oxygen levels drop even lower.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, turning ninety-seven percent of water fresh causes a global catastrophe.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The change that gives us endless water takes away our air.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

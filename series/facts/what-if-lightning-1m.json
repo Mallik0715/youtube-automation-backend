@@ -1,0 +1,163 @@
+{
+  "id": "fact-what-if-lightning-1m",
+  "kind": "fact",
+  "title": "Surviving a Lightning Strike",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover what happens when lightning heats the air hotter than the Sun.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#science",
+    "#lightning",
+    "#weather"
+  ],
+  "tags": [
+    "lightning strike",
+    "thunder shockwave",
+    "science facts",
+    "lightning heat",
+    "extreme weather"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Traveler",
+      "role": "Stood near lightning",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "tan",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "jacket",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Traveler"
+  },
+  "looks": {
+    "A": {
+      "name": "Traveler",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#D9A27A",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#8A9099",
+      "accent": "#3E6FB0",
+      "top": "jacket",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "Surviving a Lightning Strike",
+      "hook": "Standing *one meter* from a lightning strike is explosive.",
+      "segments": [
+        {
+          "scene": "road",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Standing one meter from a lightning strike is instantly explosive.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "thunder"
+            },
+            {
+              "speaker": "N",
+              "text": "A lightning bolt heats the surrounding air to around thirty thousand Kelvin.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "That is five times hotter than the surface of the Sun in just microseconds.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The superheated air expands explosively outward.",
+              "emotion": "scared",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It creates a massive shockwave of thunder.",
+              "emotion": "scared",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "The sound is loud enough to rupture eardrums.",
+              "emotion": "scared",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The powerful blast can literally throw a person back.",
+              "emotion": "surprised",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Like a balloon popping under intense heat, the atmosphere itself shatters.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "A close strike changes the air around you forever.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "That is why standing one meter from the Sun on Earth is a bad idea.",
+              "emotion": "surprised",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

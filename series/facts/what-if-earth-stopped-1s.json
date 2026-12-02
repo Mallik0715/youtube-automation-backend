@@ -1,0 +1,172 @@
+{
+  "id": "fact-what-if-earth-stopped-1s",
+  "kind": "fact",
+  "title": "What If Earth Stopped Spinning?",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover the terrifying physics of what would happen if the Earth stopped rotating for just one second.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#science",
+    "#earth",
+    "#physics"
+  ],
+  "tags": [
+    "earth stops spinning",
+    "what if earth stopped",
+    "earth rotation speed",
+    "supersonic winds",
+    "science facts"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Alex",
+      "role": "Pedestrian",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "tee",
+        "topColor": "red",
+        "bottom": "pants",
+        "bottomColor": "blue",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Alex"
+  },
+  "looks": {
+    "A": {
+      "name": "Alex",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#D63C3C",
+      "shirtDark": "#a72f2f",
+      "sleeve": "#D63C3C",
+      "pants": "#3E6FB0",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#8b2727",
+      "overalls": "#3E6FB0",
+      "accent": "#D63C3C",
+      "top": "tee",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "What If Earth Stopped Spinning?",
+      "hook": "What if Earth stopped spinning for *one second*?",
+      "segments": [
+        {
+          "scene": "street",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "What if Earth stopped spinning for just *one second*?",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "At the equator, Earth's surface spins east at over one thousand miles per hour.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "That is about sixteen hundred and seventy kilometers per hour.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "If the solid Earth stopped instantly, momentum would take over.",
+              "emotion": "worried",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The atmosphere, oceans, and all unbolted objects would keep moving.",
+              "emotion": "scared",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "shore",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Think of a car slamming its brakes while loose items fly forward.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Everything on the surface would be flung eastward at supersonic speed.",
+              "emotion": "surprised",
+              "focus": "A",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "Unluckily, this sudden shift causes massive tsunamis across the planet.",
+              "emotion": "scared",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "Enormous supersonic winds would blast across the land at the same time.",
+              "emotion": "worried",
+              "fx": "shake",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "A single second pause creates instant global destruction.",
+              "emotion": "scared",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

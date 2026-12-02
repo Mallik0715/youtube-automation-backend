@@ -224,6 +224,23 @@ const topics = [
   "Why Revenge Feels Sweet — But Leaves You Feeling Worse",
   "Why Music Gives You Goosebumps — The Science of Frisson",
   "Why the Songs From Your Teens Stay Your Favorites Forever",
+
+  /* ================= WHAT IF & EXTREME SCENARIOS (15) ================= */
+  "What If All Ocean Water Suddenly Became Drinkable?",
+  "What If Gravity Turned Off for Just 5 Seconds?",
+  "What If You Tried to Outrun a Falling Skyscraper?",
+  "What If Every Volcano on Earth Erupted at Once?",
+  "What If the Sun Disappeared for 8 Minutes?",
+  "What If You Stood 1 Meter From a Lightning Strike?",
+  "What If You Fell Into an Active Volcano?",
+  "What If All Insects Disappeared Tomorrow?",
+  "What If Earth Stopped Spinning for 1 Second?",
+  "What If You Never Slept Again?",
+  "What If a Grain of Sand Hit Earth at Light Speed?",
+  "What If Oxygen Doubled in Earth's Atmosphere?",
+  "What If You Survived a Falling Elevator by Jumping?",
+  "What If All Humans Vanished for 100 Years?",
+  "What If the Moon Moved Halfway Closer to Earth?",
 ];
 
 const fs = require("fs");
