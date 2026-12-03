@@ -241,6 +241,23 @@ const topics = [
   "What If You Survived a Falling Elevator by Jumping?",
   "What If All Humans Vanished for 100 Years?",
   "What If the Moon Moved Halfway Closer to Earth?",
+
+  /* ================= ABSURD HISTORY & WEIRD TRUE STORIES (15) ================= */
+  "Why Australia Went to War Against Emus — And Lost",
+  "How 74 Marching Soldiers Broke an Iron Bridge",
+  "The 1904 Olympic Marathon That Was Pure Chaos",
+  "The Man Who Sold the Eiffel Tower Twice",
+  "The Deadly 25-Foot Wave of Molasses in Boston",
+  "Why Two Italian Cities Fought a War Over a Wooden Bucket",
+  "The Town Where It Rained Meat From the Sky",
+  "The 1518 Dancing Plague That Lasted for Months",
+  "The Pilot Who Flew to Ireland by 'Mistake'",
+  "Why NASA Spent Millions—Or Did a Pencil Really Work?",
+  "The Man Who Survived Being Struck by Lightning 7 Times",
+  "How One Stray Pig Nearly Started a War Between the US and Britain",
+  "The Ship Found Floating With Hot Breakfast and Zero Crew",
+  "Why London's Curved Skyscraper Melted a Parked Car",
+  "The Soldier Who Kept Fighting World War II for 29 Years",
 ];
 
 const fs = require("fs");

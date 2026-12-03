@@ -2,10 +2,9 @@ name: Story Series Upload
 
 on:
   schedule:
-    # Three parts a day, timed for a worldwide audience (YouTube's daily API quota allows ~6 uploads)
-    - cron: '30 6 * * *'   # 06:30 UTC = 12:00 PM India, 7:30 AM UK, 2:30 AM New York
-    - cron: '30 14 * * *'  # 14:30 UTC = 8:00 PM India, 3:30 PM UK, 10:30 AM New York
-    - cron: '0 23 * * *'   # 23:00 UTC = 7:00 PM New York, 4:30 AM India (next day), 12:00 AM UK
+    # Two series parts a day (paired with 4 facts/day = 6 total within YouTube's daily API quota)
+    - cron: '0 6 * * *'    # 06:00 UTC = 11:30 AM IST
+    - cron: '0 17 * * *'   # 17:00 UTC = 10:30 PM IST
   workflow_dispatch:
   # Day-by-day stories: pushing a new part from the writer page uploads it straight away.
   # Push runs only post the creator's own (daily) parts - the queue keeps to its schedule.

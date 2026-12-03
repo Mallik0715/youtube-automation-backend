@@ -49,15 +49,15 @@ function recordFactInstagram(id, mediaId) {
 }
 
 // ---------------- writing ----------------
-const FORMULA = `Write a 45-60 second narrated YouTube Short that tells ONE true story. Beat formula:
-1. Hook: the absurd true fact in one line.
-2. Setting: year, place, who.
-3. Escalation: three or four beats, each a little bigger.
-4. The snap: the moment it all goes wrong (or right).
-5. Optional deadpan double line, only if it is TRUE: "Luckily, ... / Unluckily, ...".
-6. Explanation: the one idea behind it, through a simple everyday analogy.
+const FORMULA = `Write a 45-60 second high-retention viral YouTube Short (Zack D. Films / fast-paced explainer style). Beat formula:
+1. Hook (0-3s): pattern-interrupt opening line that creates instant curiosity or stakes ("You have 24 hours to...", "In 1983, a plane ran out of fuel at 41,000 feet...").
+2. Setting: crisp 1-sentence setup (year, place, stakes) — no fluff.
+3. Escalation: 3-4 rapid, punchy beats (6-12 words each) where every beat raises the stakes or flips expectations.
+4. The snap: the exact moment everything goes wrong (or right) — pair with "fx": "shake" and "sfx": "boom".
+5. Optional deadpan double line, only if TRUE: "Luckily, ... / Unluckily, ...".
+6. Explanation: the core idea explained through one vivid, everyday analogy.
 7. Consequence: what changed because of it.
-8. Callback twist: a last line that pays off the hook.
+8. Callback twist: a punchy final line that pays off the hook.
 Never describe what the viewer already sees. Short, punchy sentences. Family-friendly: deaths may be stated plainly, never graphic.
 USE ONLY THE FACTS GIVEN. Do not invent numbers, names, dates, quotes or details that are not in the facts. If a fact is not given, leave it out.`;
 
