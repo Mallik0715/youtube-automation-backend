@@ -31,9 +31,24 @@ const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
 const CAR_IN = /\b(in(to)? (the|his|her|their|leo's|a|my) car|car door|passenger (door|seat)|driver'?s seat|dived inside|jumped in(to)?|got in|climbed in|turned the key|the engine|backseat|back seat|dashboard|steering wheel)\b/i;
 const CAR_OUT = /\b(got out|jumped out|climbed out|stepped out|out of the car|ran from the car)\b/i;
 
+function effectiveScene(line, defaultScene) {
+  const base = line.scene || defaultScene;
+  const txt = line.text || "";
+  if (/\b(airplane|aeroplane|boeing|glider|cockpit|mid-air)\b/i.test(txt) && !["room", "bedroom", "office"].includes(base)) return "airplane";
+  if (/\b(volcano|volcanoes|lava|magma|eruption)\b/i.test(txt)) return "volcano";
+  if (/\b(ocean|sea water|drinkable|tsunami|tides)\b/i.test(txt) && ["park", "street", "road"].includes(base)) return "beach";
+  return base;
+}
+
+const CROWD_LOOKS = [
+  { skin: "#f5c9a0", hair: "#2b211a", shirt: "#3f6fb5", pants: "#2b3245" },
+  { skin: "#ecd0b6", hair: "#5a341a", shirt: "#b5653f", pants: "#3b3f52" },
+  { skin: "#c99067", hair: "#1f1a17", shirt: "#5d7a3a", pants: "#22252a" },
+];
+
 export function setsUsed(lines, scene) {
   const kinds = new Set();
-  for (const l of lines) kinds.add(setOf(l.scene || scene, !!l.inCar)[0]);
+  for (const l of lines) kinds.add(setOf(effectiveScene(l, scene), !!l.inCar)[0]);
   return [...kinds];
 }
 
@@ -228,6 +243,7 @@ function Stage({ lines, scene, frame, fps, looks, mouth, assets }) {
   const cache = useMemo(() => ({
     sets: new Map(),
     people: new Map(),
+    crowd: [],
     env: new Map(),
     stage: new THREE.Group(),
     pool: new Pool(),
@@ -267,7 +283,7 @@ function Stage({ lines, scene, frame, fps, looks, mouth, assets }) {
   const idx = currentLineIndex(lines, t);
   const line = lines[idx];
   const next = lines[idx + 1];
-  const sceneName = line.scene || scene;
+  const sceneName = effectiveScene(line, scene);
   const details = (line.details || []).map((d) => String(d).toLowerCase());
   const [kind, variant] = setOf(sceneName, !!line.inCar);
   const time = timeOf(line.night, details) === "night" || line.light === "dark" ? "night" : timeOf(line.night, details);
@@ -474,7 +490,8 @@ function Stage({ lines, scene, frame, fps, looks, mouth, assets }) {
   const seg = Math.max(0, Math.floor((t - line.start) / SEG));
   const segStart = line.start + seg * SEG;
   const segEnd = Math.min(lineEnd, segStart + SEG);
-  const p = Math.max(0, Math.min(1, (t - segStart) / Math.max(0.3, segEnd - segStart)));
+  const rawP = Math.max(0, Math.min(1, (t - segStart) / Math.max(0.3, segEnd - segStart)));
+  const p = rawP * rawP * rawP * (rawP * (rawP * 6 - 15) + 10);
   let kindShot = pickShot(lines, idx, seg, scene, runStart, freshPlace, parkedIn, riders);
   const prevKind = seg > 0 ? pickShot(lines, idx, seg - 1, scene, runStart, freshPlace, parkedIn, riders) : idx > 0 ? pickShot(lines, idx - 1, 0, scene, runStart, freshPlace, parkedIn, riders) : null;
   if (kindShot === prevKind && kindShot !== "establish") {
@@ -511,9 +528,31 @@ function Stage({ lines, scene, frame, fps, looks, mouth, assets }) {
   for (const { ac, who, lookObj, state } of actorStates) {
     ac.queue(cache.pool, who, lookObj, state, camera.position, sunDir, preset.blob);
   }
+  const crowdList = set.crowd || [];
+  for (const c of cache.crowd) c.root.removeFromParent();
+  const crowdActive = [];
+  crowdList.forEach((cm, ci) => {
+    while (cache.crowd.length <= ci) cache.crowd.push(new ActorCard(cache.stage));
+    const cc = cache.crowd[ci];
+    cache.stage.add(cc.root);
+    const walkX = cm.x + Math.sin(t * cm.speed + ci * 2.1) * 2.6 * cm.dir;
+    cc.root.position.set(walkX, cm.y, cm.z);
+    cc.root.rotation.set(0, cm.dir > 0 ? 0.35 : -0.35, 0);
+    cc.root.userData.inCar = false;
+    const cState = {
+      t, emotion: "neutral", talk: 0, voice: null, gesture: 0,
+      blink: (frame + ci * 23) % 110 < 4, walk: 0.75, walkPhase: frame * 0.3 + ci * 1.7,
+      facingSign: cm.dir,
+    };
+    cc.queue(cache.pool, `bg${ci}`, CROWD_LOOKS[ci % CROWD_LOOKS.length], cState, camera.position, sunDir, preset.blob);
+    crowdActive.push(cc);
+  });
   cache.pool.flush();
   for (const { ac } of actorStates) {
     ac.bind(camera.position, preset.actorShadow);
+  }
+  for (const cc of crowdActive) {
+    cc.bind(camera.position, preset.actorShadow);
   }
 
   // Update DOF focus + grade for this shot

@@ -342,11 +342,14 @@ function TitleCard({ line, t, frame, fps }) {
 // The hook headline: stays on screen so anyone scrolling past mid-video knows why to stay.
 // Wrap a word in *stars* to highlight it in yellow.
 function HookBanner({ text, frame, fps }) {
+  const t = frame / fps;
+  if (t > 3.7) return null;
+  const opacity = t > 3.0 ? Math.max(0, 1 - (t - 3.0) / 0.6) : 1;
   const pop = spring({ frame, fps, config: { damping: 11, stiffness: 180 } });
   const words = text.split(/\s+/).filter(Boolean);
   return (
     <div style={{
-      position: "absolute", top: 110, left: 50, right: 50, textAlign: "center",
+      position: "absolute", top: 110, left: 50, right: 50, textAlign: "center", opacity,
       transform: `scale(${0.6 + 0.4 * pop})`, transformOrigin: "50% 0%",
       fontFamily: FONT, fontWeight: 900, fontSize: 64, lineHeight: 1.12, textTransform: "uppercase",
       WebkitTextStroke: "10px #000", paintOrder: "stroke fill", textShadow: "0 6px 0 rgba(0,0,0,0.4)",

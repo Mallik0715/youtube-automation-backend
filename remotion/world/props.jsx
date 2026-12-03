@@ -368,3 +368,136 @@ export function skyFor(time) {
     },
   };
 }
+
+/** 3D cartoon passenger/propeller airplane with spinning props in root.userData.props */
+export function airplane({ color = "#f4f6f9", accent = "#d63c3c", scale = 1 } = {}) {
+  const root = new THREE.Group();
+  const bodyM = std(color, { roughness: 0.35, metalness: 0.25 });
+  const accentM = std(accent, { roughness: 0.4 });
+  const glassM = std("#1e354a", { roughness: 0.1, metalness: 0.6 });
+  const darkM = std("#22252b", { roughness: 0.5 });
+
+  // fuselage (capsule along X)
+  const fuse = mesh(new THREE.CapsuleGeometry(0.95, 7.2, 6, 16), bodyM, 0, 0, 0, root);
+  fuse.rotation.z = Math.PI / 2;
+  // nose cone + cockpit windshield
+  const nose = mesh(new THREE.ConeGeometry(0.92, 1.8, 16), bodyM, 4.4, 0, 0, root);
+  nose.rotation.z = -Math.PI / 2;
+  const cockpit = mesh(new THREE.BoxGeometry(1.1, 0.52, 1.05), glassM, 3.0, 0.55, 0, root);
+  cockpit.rotation.z = -0.25;
+  // stripe along fuselage
+  mesh(new THREE.BoxGeometry(7.0, 0.18, 1.94), accentM, -0.2, 0.05, 0, root);
+  // cabin windows
+  for (let wx = -2.4; wx <= 1.8; wx += 0.7) {
+    mesh(new THREE.BoxGeometry(0.32, 0.26, 1.95), glassM, wx, 0.24, 0, root);
+  }
+  // main wings (swept slightly)
+  for (const s of [-1, 1]) {
+    const wing = mesh(new THREE.BoxGeometry(2.1, 0.14, 5.2), bodyM, 0.1, -0.18, s * 3.1, root);
+    wing.rotation.y = s * 0.18;
+    mesh(new THREE.BoxGeometry(0.4, 0.16, 5.0), accentM, -0.65, -0.17, s * 3.1, root).rotation.y = s * 0.18;
+  }
+  // tail fin + horizontal stabilizers
+  const fin = mesh(new THREE.BoxGeometry(1.6, 2.0, 0.16), accentM, -3.4, 1.15, 0, root);
+  fin.rotation.z = 0.25;
+  mesh(new THREE.BoxGeometry(1.1, 0.12, 3.2), bodyM, -3.5, 0.28, 0, root);
+
+  // twin wing engines + spinning propellers
+  const props = [];
+  for (const s of [-1, 1]) {
+    mesh(new THREE.CylinderGeometry(0.32, 0.28, 1.2, 12), darkM, 0.9, -0.35, s * 2.2, root).rotation.z = Math.PI / 2;
+    const hub = new THREE.Group();
+    hub.position.set(1.55, -0.35, s * 2.2);
+    mesh(new THREE.BoxGeometry(0.06, 1.5, 0.14), std("#18191d"), 0, 0, 0, hub);
+    mesh(new THREE.BoxGeometry(0.06, 0.14, 1.5), std("#18191d"), 0, 0, 0, hub);
+    root.add(hub);
+    props.push(hub);
+  }
+  root.scale.setScalar(scale);
+  root.userData.props = props;
+  return root;
+}
+
+/** 3D volcano cone with emissive glowing lava crater & streams (blooms under BloomEffect) */
+export function volcano({ scale = 1 } = {}) {
+  const root = new THREE.Group();
+  const rockM = std("#3f3532", { roughness: 0.92, flatShading: true });
+  const rimM = std("#2b2320", { roughness: 0.95, flatShading: true });
+  const lavaM = new THREE.MeshStandardMaterial({
+    color: "#ff6b1a",
+    emissive: "#ff4500",
+    emissiveIntensity: 2.2,
+    roughness: 0.3,
+  });
+
+  mesh(new THREE.ConeGeometry(16, 14, 14, 1, true), rockM, 0, 7, 0, root);
+  const peak = mesh(new THREE.CylinderGeometry(3.8, 7.5, 5.5, 14), rimM, 0, 11.2, 0, root);
+  peak.castShadow = true;
+  // glowing lava pool inside crater
+  const pool = mesh(new THREE.CylinderGeometry(3.4, 3.4, 0.4, 14), lavaM, 0, 13.85, 0, root);
+  // glowing lava streams down the front slope
+  for (const [ang, len] of [[-0.2, 10.5], [0.25, 8.8], [-0.55, 7.5]]) {
+    const stream = new THREE.Mesh(new THREE.BoxGeometry(1.1, len, 0.45), lavaM);
+    stream.position.set(Math.sin(ang) * 6.5, 8.8, Math.cos(ang) * 6.5);
+    stream.rotation.y = ang;
+    stream.rotation.x = -0.62;
+    root.add(stream);
+  }
+  root.scale.setScalar(scale);
+  root.userData.lava = lavaM;
+  root.userData.pool = pool;
+  return root;
+}
+
+/** Palm tree for beach/island scenes */
+export function palmTree(seed = 1, h = 6.5) {
+  const root = new THREE.Group();
+  const trunkM = std("#7a5a3a", { roughness: 0.9 });
+  const leafM = std("#4a8f34", { roughness: 0.75, side: THREE.DoubleSide });
+  const lean = (hash(seed * 2.1) - 0.5) * 0.25;
+  const trunk = mesh(new THREE.CylinderGeometry(0.16, 0.28, h, 8), trunkM, lean * 1.5, h / 2, 0, root);
+  trunk.rotation.z = -lean * 0.4;
+  const top = new THREE.Group();
+  top.position.set(lean * 2.4, h, 0);
+  for (let i = 0; i < 6; i++) {
+    const a = (i / 6) * Math.PI * 2 + hash(seed + i);
+    const frond = new THREE.Mesh(new THREE.PlaneGeometry(0.95, 2.8), leafM);
+    frond.position.set(Math.cos(a) * 1.3, -0.2, Math.sin(a) * 1.3);
+    frond.rotation.order = "YXZ";
+    frond.rotation.y = -a + Math.PI / 2;
+    frond.rotation.x = 1.05;
+    frond.castShadow = true;
+    top.add(frond);
+  }
+  root.add(top);
+  return root;
+}
+
+/** Animated 3D ocean surface with wave ripples + shoreline foam */
+export function oceanWater(w = 600, d = 300) {
+  const geo = new THREE.PlaneGeometry(w, d, 48, 24);
+  geo.rotateX(-Math.PI / 2);
+  const baseY = new Float32Array(geo.attributes.position.count);
+  const pos = geo.attributes.position;
+  for (let i = 0; i < pos.count; i++) baseY[i] = pos.getY(i);
+  const mat = new THREE.MeshLambertMaterial({ color: "#1c87b5" });
+  const sea = new THREE.Mesh(geo, mat);
+  sea.receiveShadow = true;
+  const foam = new THREE.Mesh(new THREE.PlaneGeometry(w, 1.4), new THREE.MeshBasicMaterial({ color: "#e8f7ff", transparent: true, opacity: 0.75 }));
+  foam.rotation.x = -Math.PI / 2;
+  foam.position.set(0, 0.04, d / 2 - 0.5);
+  const group = new THREE.Group();
+  group.add(sea, foam);
+  return {
+    root: group,
+    update(t) {
+      for (let i = 0; i < pos.count; i++) {
+        const x = pos.getX(i), z = pos.getZ(i);
+        pos.setY(i, baseY[i] + Math.sin(x * 0.18 + t * 2.2) * 0.16 + Math.cos(z * 0.25 + t * 1.8) * 0.14);
+      }
+      pos.needsUpdate = true;
+      geo.computeVertexNormals();
+      foam.position.z = d / 2 - 0.5 + Math.sin(t * 2.0) * 0.45;
+    },
+  };
+}

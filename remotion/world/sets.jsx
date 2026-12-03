@@ -4,14 +4,17 @@
 // Convention: the action happens near the origin, the "audience" side is +z, ground is y = 0.
 import * as THREE from "three";
 import { cloneModel, pbr } from "./assets";
-import { hash, std, mesh, tree, bush, car, building, fencePosts, telephonePole, cropMaterial, signBoard, skyFor, paint } from "./props";
+import { hash, std, mesh, tree, bush, car, building, fencePosts, telephonePole, cropMaterial, signBoard, skyFor, paint, airplane, volcano, palmTree, oceanWater } from "./props";
 
 // scene name -> [builder, variant]
 const SET_OF = {
   road: ["road", "fields"], highway: ["road", "fields"], desert: ["park", "desert"],
-  street: ["street", "town"], village: ["street", "village"], gate: ["street", "village"], mall: ["street", "town"],
+  street: ["street", "town"], village: ["street", "village"], gate: ["street", "village"], mall: ["street", "town"], city: ["street", "town"],
   park: ["park", "park"], forest: ["park", "forest"], camp: ["park", "forest"], cliff: ["park", "forest"],
-  island: ["park", "beach"], shore: ["park", "beach"], snow: ["park", "snow"], deck: ["park", "beach"],
+  island: ["park", "beach"], shore: ["park", "beach"], beach: ["park", "beach"], ocean: ["park", "beach"], sea: ["park", "beach"],
+  snow: ["park", "snow"], deck: ["park", "beach"],
+  airplane: ["airplane", "sky"], plane: ["airplane", "sky"], sky: ["airplane", "sky"], flight: ["airplane", "sky"], airport: ["airplane", "sky"],
+  volcano: ["volcano", "eruption"], lava: ["volcano", "eruption"],
   bedroom: ["room", "bedroom"], room: ["room", "bedroom"], home: ["room", "living"], kitchen: ["room", "kitchen"],
   cabin: ["room", "cabin"], lighthouse: ["room", "cabin"], office: ["room", "office"], meeting: ["room", "office"],
   classroom: ["room", "office"], hospital: ["room", "hospital"], shop: ["room", "shop"], canteen: ["room", "kitchen"],
@@ -23,11 +26,13 @@ const SET_OF = {
 };
 export const setOf = (scene, inCar) => (inCar ? ["road", "fields"] : SET_OF[scene] || ["room", "bedroom"]);
 
-const OUTDOOR = new Set(["road", "street", "park"]);
+const OUTDOOR = new Set(["road", "street", "park", "airplane", "volcano"]);
 export const ASSETS = {
   road: { textures: ["asphalt_02", "leafy_grass"], hdris: ["citrus_orchard_road_puresky", "belfast_sunset_puresky", "blue_lagoon_night"], models: ["grass_medium_01"] },
   street: { textures: ["asphalt_02", "concrete_tiles", "red_brick_03", "painted_plaster_wall"], hdris: ["kloppenheim_02_puresky", "belfast_sunset_puresky", "blue_lagoon_night"], models: ["street_lamp_01", "painted_wooden_bench", "barrel_03"] },
   park: { textures: ["leafy_grass", "dirt"], hdris: ["citrus_orchard_road_puresky", "belfast_sunset_puresky", "blue_lagoon_night"], models: ["painted_wooden_bench", "street_lamp_01", "fern_02", "grass_medium_01"] },
+  airplane: { textures: [], hdris: ["citrus_orchard_road_puresky", "belfast_sunset_puresky", "blue_lagoon_night"], models: [] },
+  volcano: { textures: [], hdris: ["belfast_sunset_puresky", "citrus_orchard_road_puresky", "blue_lagoon_night"], models: [] },
   room: { textures: ["laminate_floor_02", "painted_plaster_wall", "wood_planks"], hdris: ["cayley_interior"], models: ["old_bed_frame", "drawer_cabinet", "desk_lamp_arm_01", "wooden_bookshelf_worn", "sofa_02", "modern_coffee_table_01", "metal_office_desk", "dining_chair_02", "potted_plant_02"] },
   basement: { textures: ["brushed_concrete", "concrete_tiles"], hdris: ["cayley_interior"], models: ["metal_office_desk", "wooden_crate_01", "barrel_03", "wooden_bookshelf_worn", "dining_chair_02"] },
 };
@@ -194,6 +199,19 @@ function buildStreet(A, time, variant, details) {
   const bench = cloneModel(A.models.painted_wooden_bench, { height: 0.9, x: -5.5, z: -6.2 }); bench.position.y = 0.15; root.add(bench);
   root.add(cloneModel(A.models.barrel_03, { height: 0.9, x: 7.5, z: -6.6, y: 0.15 }));
   for (const tx of [-9, 9]) { const t = tree(20 + tx, 6.5, { leaf: "#5a8f33" }); t.position.set(tx, 0.15, -5.0); root.add(t); }
+  // taller city skyline buildings behind the main street row
+  const skylineColors = ["#7c8798", "#8f7e72", "#69778a", "#9c8d7b", "#5d6b7a"];
+  for (let i = 0; i < 7; i++) {
+    const h = 14 + hash(i * 4.7) * 14;
+    const b = building({ w: 9, h, d: 9, wall: std(skylineColors[i % skylineColors.length]), seed: 80 + i, nightGlow: time === "night" });
+    b.position.set(-30 + i * 10.5, 0, -24 - (i % 2) * 5);
+    root.add(b);
+  }
+  const crowd = [
+    { x: -6.5, y: 0.15, z: -5.2, dir: 1, speed: 0.9 },
+    { x: 6.2, y: 0.15, z: -5.6, dir: -1, speed: 0.7 },
+    { x: -12.5, y: 0.15, z: -5.1, dir: 1, speed: 1.1 },
+  ];
   // parked cars along the far curb, one driving past
   const colors = ["#2f5d8a", "#8a2f2f", "#d9d4c7", "#3c3f45", "#2e6b4f"];
   for (let k = 0; k < 4; k++) { const c = car({ color: colors[k], kind: k % 2 ? "sedan" : "suv" }); c.root.position.set(-26 + k * 15 + hash(k) * 3, 0, -2.9); root.add(c.root); }
@@ -204,7 +222,7 @@ function buildStreet(A, time, variant, details) {
   const marks = marksAround(new THREE.Vector3(0.5, 0.15, -5.4), 1.4);
   return {
     root, sky, sun, outdoor: true, env: { day: "kloppenheim_02_puresky", golden: "belfast_sunset_puresky", night: "blue_lagoon_night" }[time],
-    fog: fogFor(time, 30, 260), marks, ride: passer,
+    fog: fogFor(time, 30, 260), marks, ride: passer, crowd,
     establish: { from: new THREE.Vector3(-14, 6, 9), to: new THREE.Vector3(1, 2.2, -6), drift: new THREE.Vector3(8, -2, -1.5) },
     parkAt: new THREE.Vector3(0.6, 0, -2.6),
     update(t) {
@@ -233,11 +251,25 @@ function buildPark(A, time, variant, details) {
     root.add(cloneModel(A.models.painted_wooden_bench, { height: 0.9, x: -3.6, z: -2.9 }));
     root.add(cloneModel(A.models.street_lamp_01, { height: 4.4, x: 4.6, z: -2.6 }));
   }
+  let water = null;
+  let crowd = [];
   if (variant === "beach") {
-    const sea = ground(1200, 600, new THREE.MeshStandardMaterial({ color: "#2b7fa8", roughness: 0.15, metalness: 0.3 }), 0.02);
-    sea.position.z = -310; root.add(sea);
+    water = oceanWater(800, 300);
+    water.root.position.set(0, 0.42, -156);
+    root.add(water.root);
+    for (let i = 0; i < 6; i++) {
+      const p = palmTree(10 + i, 5.5 + hash(i * 3.1) * 2.5);
+      p.position.set(-14 + i * 5.8, 0, -2.5 - hash(i * 1.7) * 2.5);
+      if (Math.abs(p.position.x) < 3.5) p.position.x += p.position.x < 0 ? -4 : 4;
+      root.add(p);
+    }
+    crowd = [
+      { x: -5.2, y: 0, z: -1.8, dir: 1, speed: 0.6 },
+      { x: 5.8, y: 0, z: -2.2, dir: -1, speed: 0.5 },
+      { x: -9.0, y: 0, z: -3.0, dir: 1, speed: 0.8 },
+    ];
   }
-  const nTrees = { park: 9, forest: 26, beach: 3, snow: 8, desert: 0 }[variant] ?? 8;
+  const nTrees = { park: 9, forest: 26, beach: 0, snow: 8, desert: 0 }[variant] ?? 8;
   for (let i = 0; i < nTrees; i++) {
     const a = hash(i * 2.3) * Math.PI * 1.2 + Math.PI * 0.9, r = (variant === "forest" ? 7 : 10) + hash(i * 4.1) * 35;
     const t = tree(30 + i, 7 + hash(i * 6.2) * 6, { leaf: variant === "snow" ? "#e6eef2" : variant === "forest" ? "#3d7027" : "#4f8f2f" });
@@ -255,8 +287,9 @@ function buildPark(A, time, variant, details) {
   return {
     root, sky, sun, outdoor: true, env: { day: "citrus_orchard_road_puresky", golden: "belfast_sunset_puresky", night: "blue_lagoon_night" }[time],
     fog: fogFor(time, 30, variant === "forest" ? 140 : 300), marks: marksAround(new THREE.Vector3(0, 0, 0), 1.45),
+    crowd,
     establish: { from: new THREE.Vector3(10, 8, 14), to: new THREE.Vector3(0, 1.2, -1), drift: new THREE.Vector3(-6, -2, -3) },
-    update() {},
+    update(t) { if (water) water.update(t); },
   };
 }
 
@@ -394,7 +427,72 @@ function buildBasement(A, time, variant, details) {
   };
 }
 
-const BUILDERS = { road: buildRoad, street: buildStreet, park: buildPark, room: buildRoom, basement: buildBasement };
+// ---------------- AIRPLANE (sky / flight) ----------------
+function buildAirplane(A, time) {
+  const root = new THREE.Group();
+  const sky = skyFor(time);
+  root.add(sky.root);
+  // cloud floor below
+  const cloudMat = std("#eef5fc", { roughness: 0.95 });
+  const clouds = [];
+  for (let i = 0; i < 18; i++) {
+    const c = new THREE.Mesh(new THREE.SphereGeometry(5 + hash(i * 3.1) * 6, 10, 8), cloudMat);
+    c.scale.set(2.2, 0.55, 1.6);
+    c.position.set(-60 + (i % 6) * 24 + hash(i) * 8, -10 - hash(i * 2.2) * 6, -25 + Math.floor(i / 6) * 22);
+    root.add(c);
+    clouds.push(c);
+  }
+  const plane = airplane({ color: "#f7f9fc", accent: "#d63c3c", scale: 1.1 });
+  plane.position.set(0, 1.8, -3.5);
+  plane.rotation.y = -0.35;
+  root.add(plane);
+  // observation deck / wing platform for characters if shown
+  const deck = ground(12, 6, std("#5b6370", { roughness: 0.8 }), 0);
+  deck.position.set(0, 0, 1.5);
+  deck.visible = false;
+  root.add(deck);
+  const sun = outdoorLights(time, root, sky.sunDir, new THREE.Vector3(0, 1.8, -3.5));
+  return {
+    root, sky, sun, outdoor: true, env: { day: "citrus_orchard_road_puresky", golden: "belfast_sunset_puresky", night: "blue_lagoon_night" }[time],
+    fog: fogFor(time, 45, 320), marks: marksAround(new THREE.Vector3(0, 0, 2.2), 1.3),
+    establish: { from: new THREE.Vector3(9, 4.5, 9), to: new THREE.Vector3(0, 1.8, -3.5), drift: new THREE.Vector3(-4, -0.8, -2) },
+    update(t) {
+      plane.position.y = 1.8 + Math.sin(t * 1.4) * 0.28;
+      plane.rotation.z = Math.sin(t * 0.9) * 0.06;
+      for (const p of plane.userData.props || []) p.rotation.x = t * 28;
+      for (const c of clouds) {
+        c.position.x -= 0.08;
+        if (c.position.x < -75) c.position.x = 75;
+      }
+    },
+  };
+}
+
+// ---------------- VOLCANO (eruption / lava) ----------------
+function buildVolcano(A, time) {
+  const root = new THREE.Group();
+  const sky = skyFor(time === "day" ? "golden" : time);
+  root.add(sky.root);
+  root.add(ground(400, 400, std("#3b302d", { roughness: 0.95 })));
+  const vol = volcano({ scale: 1.35 });
+  vol.position.set(0, 0, -26);
+  root.add(vol);
+  const glow = new THREE.PointLight("#ff5511", 28, 45, 1.6);
+  glow.position.set(0, 18, -24);
+  root.add(glow);
+  const sun = outdoorLights(time === "day" ? "golden" : time, root, sky.sunDir, new THREE.Vector3(0, 0, 0));
+  return {
+    root, sky, sun, outdoor: true, env: { day: "belfast_sunset_puresky", golden: "belfast_sunset_puresky", night: "blue_lagoon_night" }[time],
+    fog: fogFor(time === "day" ? "golden" : time, 28, 220), marks: marksAround(new THREE.Vector3(0, 0, 1.2), 1.4),
+    establish: { from: new THREE.Vector3(14, 11, 26), to: new THREE.Vector3(0, 9, -24), drift: new THREE.Vector3(-5, 0.5, -3) },
+    update(t) {
+      if (vol.userData.lava) vol.userData.lava.emissiveIntensity = 1.9 + 0.5 * Math.sin(t * 4.5);
+      glow.intensity = 24 + 8 * Math.sin(t * 4.5);
+    },
+  };
+}
+
+const BUILDERS = { road: buildRoad, street: buildStreet, park: buildPark, room: buildRoom, basement: buildBasement, airplane: buildAirplane, volcano: buildVolcano };
 
 /** Build a set: kind/variant from setOf(), assets from loadAll(ASSETS[kind]) */
 export function buildSet(kind, variant, time, details, assets) {
