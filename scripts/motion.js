@@ -99,7 +99,7 @@ Return JSON:
   const silent = path.join(workDir, "motion_silent.mp4");
 
   console.log(`🎬 Rendering ${comp.durationInFrames} frames (2.5D MotionShort)...`);
-  await renderMedia({ composition: comp, serveUrl, codec: "h264", crf: 18, muted: true, inputProps, outputLocation: silent });
+  await renderMedia({ composition: comp, serveUrl, codec: "h264", crf: 20, pixelFormat: "yuv420p", muted: true, inputProps, outputLocation: silent });
 
   const out = path.join(__dirname, "../storage", plan.outputName);
   const track = pickMusicTrack();
@@ -126,7 +126,7 @@ Return JSON:
       `${mix.join("")}amix=inputs=${mix.length}:duration=longest:normalize=0[aout]`,
     ].join(";"),
     "-map", "0:v", "-map", "[aout]",
-    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ac", "2", "-ar", "44100",
     "-t", totalSeconds.toFixed(2),
     "-movflags", "+faststart",
     out

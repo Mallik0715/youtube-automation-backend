@@ -43,9 +43,7 @@ jobs:
         run: pip install edge-tts==7.4.2
 
       - name: Install FFmpeg
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg
+        uses: FedericoCarboni/setup-ffmpeg@v3
 
       - name: Install Remotion browser
         run: npx remotion browser ensure
@@ -72,6 +70,6 @@ jobs:
           git add services/motion_progress.json
           git diff --staged --quiet && exit 0
           git commit -m "Update topic progress [skip ci]"
-          git pull --rebase
+          git pull --rebase --autostash
           git push
 

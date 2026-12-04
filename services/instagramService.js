@@ -83,7 +83,7 @@ async function uploadReelOnce(videoPath, caption, { publish = true } = {}) {
       maxBodyLength: Infinity, maxContentLength: Infinity, timeout: 300000,
     });
     // One send per container: a failed send leaves the container unusable, so a retry needs a new one
-    await send(`https://rupload.facebook.com/ig-api-upload/${VERSION}/${containerId}`);
+    await send(container.data.uri || `https://rupload.facebook.com/ig-api-upload/${VERSION}/${containerId}`);
 
     // Processing usually takes 20-90 seconds
     step = "waiting for Instagram to process the video";
