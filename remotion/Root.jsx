@@ -1,6 +1,7 @@
 import React from "react";
 import { Composition } from "remotion";
 import { Skit } from "./Skit";
+import { MotionShort } from "./MotionShort";
 
 export const FPS = 30;
 
@@ -92,6 +93,18 @@ export const Root = () => (
     height={1920}
     durationInFrames={FPS * 10}
     defaultProps={{ scene: "cafe", lines: demo, durationSeconds: t + 0.5, audio: null }}
+    calculateMetadata={({ props }) => ({
+      durationInFrames: Math.max(FPS, Math.ceil(props.durationSeconds * FPS)),
+    })}
+  />
+  <Composition
+    id="MotionShort"
+    component={MotionShort}
+    fps={FPS}
+    width={1080}
+    height={1920}
+    durationInFrames={FPS * 10}
+    defaultProps={{ lines: [], durationSeconds: 10, title: "SPEND $100M IN 24 HOURS" }}
     calculateMetadata={({ props }) => ({
       durationInFrames: Math.max(FPS, Math.ceil(props.durationSeconds * FPS)),
     })}

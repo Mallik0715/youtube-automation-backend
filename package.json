@@ -9,6 +9,7 @@
     "auth:cli": "node config/getRefreshToken.js",
     "dev": "nodemon server.js",
     "skit": "node skit.js",
+    "motion": "node scripts/motion.js",
     "studio": "remotion studio remotion/index.jsx --public-dir=assets",
     "series": "node skit.js --series",
     "check:series": "node scripts/checkSeries.js",
