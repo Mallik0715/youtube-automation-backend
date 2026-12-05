@@ -163,38 +163,44 @@ function Backdrop({ kind = "hills", frame, danger }) {
 
 // ---------------- 2. EXPRESSIVE CARTOON CHARACTER ----------------
 const OUTFITS = {
-  worker: { shirt: "#F97316", accent: "#FACC15", hat: "hardhat" },
-  sailor: { shirt: "#1E3A8A", accent: "#FFFFFF", hat: "sailor" },
-  soldier: { shirt: "#3F6212", accent: "#84CC16", hat: "helmet" },
-  scientist: { shirt: "#F8FAFC", accent: "#06B6D4", hat: "none" },
-  pilot: { shirt: "#1E293B", accent: "#FBBF24", hat: "cap" },
-  suit: { shirt: "#1E293B", accent: "#EF4444", hat: "none" },
-  king: { shirt: "#7E22CE", accent: "#FACC15", hat: "crown" },
-  explorer: { shirt: "#B45309", accent: "#FDE68A", hat: "cap" },
+  worker: { shirt: "#F97316", accent: "#FACC15", hat: "hardhat", hair: "#451A03" },
+  sailor: { shirt: "#1E3A8A", accent: "#FFFFFF", hat: "sailor", hair: "#1F2937" },
+  soldier: { shirt: "#3F6212", accent: "#84CC16", hat: "helmet", hair: "#451A03" },
+  scientist: { shirt: "#F8FAFC", accent: "#06B6D4", hat: "none", hair: "#7C2D12", glasses: true },
+  pilot: { shirt: "#1E293B", accent: "#FBBF24", hat: "cap", hair: "#1F2937" },
+  suit: { shirt: "#1E293B", accent: "#EF4444", hat: "none", hair: "#1F2937" },
+  king: { shirt: "#7E22CE", accent: "#FACC15", hat: "crown", hair: "#451A03" },
+  explorer: { shirt: "#0F766E", accent: "#F59E0B", hat: "cap", hair: "#78350F" },
+  hood: { shirt: "#0F172A", accent: "#475569", hat: "hood", hair: "#020617" },
 };
 
 function CartoonCharacter({ character = {}, mouthOpen = 0, frame, localFrame = 0 }) {
-  const outfit = OUTFITS[character.outfit] || OUTFITS.suit;
+  const isHooded = !!character.hooded;
+  const outfit = isHooded ? OUTFITS.hood : OUTFITS[character.outfit] || OUTFITS.suit;
   const emotion = character.emotion || "normal";
   const pose = character.pose || "stand";
-  const walking = localFrame < 16 || pose === "panic";
+  const isSpeaking = character.isSpeaking !== false;
+  const activeMouth = isSpeaking ? mouthOpen : 0;
+  const walking = localFrame < 14 || pose === "panic";
   const stride = walking ? Math.sin(frame * 0.45) * 14 : 0;
-  const bounce = pose === "jump" || pose === "panic"
+  const talkBob = isSpeaking ? -Math.min(7, activeMouth * 9) : 0;
+  const bounce = (pose === "jump" || pose === "panic"
     ? Math.abs(Math.sin(frame * 0.28)) * -28
     : walking
     ? Math.abs(Math.sin(frame * 0.45)) * -8
-    : Math.sin(frame * 0.12) * 4;
-  const tilt = pose === "panic" ? Math.sin(frame * 0.35) * 7 : pose === "point" ? 4 : 0;
-  const leftArmY = pose === "cheer" || pose === "panic" ? -50 + Math.sin(frame * 0.32) * 18 : 68 + Math.sin(frame * 0.12) * 6;
-  const rightArmY = pose === "point" ? 4 + Math.sin(frame * 0.22) * 8 : pose === "cheer" || pose === "panic" ? -50 - Math.sin(frame * 0.32) * 18 : 68 - Math.sin(frame * 0.12) * 6;
-  const rightArmX = pose === "point" ? 105 : 86;
+    : Math.sin(frame * 0.12) * 4) + talkBob;
+  const tilt = pose === "panic" ? Math.sin(frame * 0.35) * 7 : pose === "point" ? 5 : isSpeaking ? Math.sin(frame * 0.25) * 2.5 : 0;
+  const gesture = isSpeaking ? Math.sin(frame * 0.35) * (8 + activeMouth * 16) : 0;
+  const leftArmY = pose === "cheer" || pose === "panic" ? -50 + Math.sin(frame * 0.32) * 18 : 68 + Math.sin(frame * 0.12) * 5 - gesture * 0.4;
+  const rightArmY = pose === "point" ? 2 + gesture * 0.6 : pose === "cheer" || pose === "panic" ? -50 - Math.sin(frame * 0.32) * 18 : 68 - Math.sin(frame * 0.12) * 5 - gesture;
+  const rightArmX = pose === "point" ? 108 : isSpeaking ? 92 : 84;
   const blink = frame % 95 >= 91;
-  const mouthH = Math.max(4, Math.min(20, 4 + mouthOpen * 18));
+  const mouthH = Math.max(4, Math.min(20, 4 + activeMouth * 18));
 
   return (
     <g transform={`translate(0, ${bounce}) rotate(${tilt})`}>
       {/* Shadow */}
-      <ellipse cx="0" cy="182" rx="56" ry="12" fill="rgba(0,0,0,0.22)" />
+      <ellipse cx="0" cy="182" rx="56" ry="12" fill="rgba(0,0,0,0.26)" />
       {/* Legs with walking stride */}
       <line x1="-18" y1="115" x2={-22 - stride} y2={175 - Math.max(0, -stride * 0.4)} stroke={INK} strokeWidth="10" strokeLinecap="round" />
       <line x1="18" y1="115" x2={22 + stride} y2={175 - Math.max(0, stride * 0.4)} stroke={INK} strokeWidth="10" strokeLinecap="round" />
@@ -204,22 +210,30 @@ function CartoonCharacter({ character = {}, mouthOpen = 0, frame, localFrame = 0
 
       {/* Arms */}
       <path d={`M -44 35 Q -78 ${(35 + leftArmY) * 0.55} -86 ${leftArmY}`} stroke={INK} strokeWidth="10" strokeLinecap="round" fill="none" />
-      <circle cx="-86" cy={leftArmY} r="10" fill="#FDBA74" stroke={INK} strokeWidth="4" />
+      <circle cx="-86" cy={leftArmY} r="10" fill={isHooded ? "#1E293B" : "#FDBA74"} stroke={INK} strokeWidth="4" />
       <path d={`M 44 35 Q ${(44 + rightArmX) * 0.55} ${(35 + rightArmY) * 0.55} ${rightArmX} ${rightArmY}`} stroke={INK} strokeWidth="10" strokeLinecap="round" fill="none" />
-      <circle cx={rightArmX} cy={rightArmY} r="10" fill="#FDBA74" stroke={INK} strokeWidth="4" />
+      <circle cx={rightArmX} cy={rightArmY} r="10" fill={isHooded ? "#1E293B" : "#FDBA74"} stroke={INK} strokeWidth="4" />
 
       {/* Torso */}
       <rect x="-46" y="14" width="92" height="106" rx="26" fill={outfit.shirt} stroke={INK} strokeWidth="6" />
       <rect x="-12" y="18" width="24" height="96" rx="6" fill={outfit.accent} opacity="0.9" />
 
       {/* Head */}
-      <circle cx="0" cy="-36" r="52" fill="#FED7AA" stroke={INK} strokeWidth="6" />
-      {/* Rosy cheeks */}
-      <circle cx="-26" cy="-24" r="8" fill="#FB7185" opacity="0.5" />
-      <circle cx="26" cy="-24" r="8" fill="#FB7185" opacity="0.5" />
+      <circle cx="0" cy="-36" r="52" fill={isHooded ? "#020617" : "#FED7AA"} stroke={INK} strokeWidth="6" />
+      {!isHooded && (
+        <>
+          <circle cx="-26" cy="-24" r="8" fill="#FB7185" opacity="0.5" />
+          <circle cx="26" cy="-24" r="8" fill="#FB7185" opacity="0.5" />
+        </>
+      )}
 
-      {/* Eyes with natural blink */}
-      {blink ? (
+      {/* Eyes with natural blink + hooded glow */}
+      {isHooded ? (
+        <>
+          <circle cx="-17" cy="-40" r="7" fill="#EF4444" />
+          <circle cx="17" cy="-40" r="7" fill="#EF4444" />
+        </>
+      ) : blink ? (
         <>
           <line x1="-24" y1="-42" x2="-10" y2="-42" stroke={INK} strokeWidth="5" strokeLinecap="round" />
           <line x1="10" y1="-42" x2="24" y2="-42" stroke={INK} strokeWidth="5" strokeLinecap="round" />
@@ -245,19 +259,36 @@ function CartoonCharacter({ character = {}, mouthOpen = 0, frame, localFrame = 0
         </>
       )}
 
-      {/* Mouth synced to voice */}
-      {emotion === "shocked" ? (
-        <ellipse cx="0" cy="-14" rx="13" ry={Math.max(10, mouthH)} fill="#7F1D1D" stroke={INK} strokeWidth="4" />
-      ) : (
-        <rect x="-14" y="-18" width="28" height={mouthH} rx="8" fill="#7F1D1D" stroke={INK} strokeWidth="4" />
+      {/* Glasses for scientist / Mira */}
+      {!isHooded && (outfit.glasses || character.glasses) && (
+        <g stroke={INK} strokeWidth="4" fill="rgba(255,255,255,0.2)">
+          <circle cx="-17" cy="-42" r="14" />
+          <circle cx="17" cy="-42" r="14" />
+          <line x1="-3" y1="-42" x2="3" y2="-42" />
+        </g>
       )}
 
+      {/* Mouth synced to active speaker voice */}
+      {!isHooded && (emotion === "shocked" ? (
+        <ellipse cx="0" cy="-14" rx="13" ry={Math.max(isSpeaking ? 10 : 8, mouthH)} fill="#7F1D1D" stroke={INK} strokeWidth="4" />
+      ) : (
+        <rect x="-14" y="-18" width="28" height={mouthH} rx="8" fill="#7F1D1D" stroke={INK} strokeWidth="4" />
+      ))}
+
       {/* Sweat drop when worried/shocked */}
-      {(emotion === "shocked" || emotion === "worried") && (
+      {!isHooded && (emotion === "shocked" || emotion === "worried") && (
         <path d="M 48 -68 Q 58 -52 48 -42 Q 38 -52 48 -68 Z" fill="#38BDF8" stroke={INK} strokeWidth="3" />
       )}
 
-      {/* Hats */}
+      {/* Hair (for hatless characters) */}
+      {outfit.hat === "none" && !isHooded && (
+        <path d="M -50 -52 Q -30 -100 0 -86 Q 32 -102 50 -52 Q 20 -72 0 -68 Q -22 -72 -50 -52 Z" fill={outfit.hair} stroke={INK} strokeWidth="4" />
+      )}
+
+      {/* Hats & Hood */}
+      {outfit.hat === "hood" && (
+        <path d="M -58 -20 Q -58 -108 0 -108 Q 58 -108 58 -20 Q 42 -66 0 -66 Q -42 -66 -58 -20 Z" fill="#0F172A" stroke={INK} strokeWidth="5" />
+      )}
       {outfit.hat === "hardhat" && (
         <g>
           <path d="M -52 -66 Q 0 -116 52 -66 Z" fill="#FACC15" stroke={INK} strokeWidth="5" />
@@ -528,11 +559,17 @@ function KineticCaptions({ line, localTime }) {
 }
 
 // ---------------- 6. MAIN COMPOSITION ----------------
-export const MotionShort = ({ lines = [], title = "ABSURD TRUE STORY", mouth = [] }) => {
+export const MotionShort = ({ lines = [], title = "ABSURD TRUE STORY", mouth = [], ctaText = null }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
-  const activeIdx = Math.max(0, lines.findIndex((l) => t >= l.start && t <= l.end));
+  let activeIdx = lines.findIndex((l) => t >= l.start && t <= l.end);
+  if (activeIdx === -1) {
+    for (let i = lines.length - 1; i >= 0; i--) {
+      if (t >= (lines[i].start ?? 0)) { activeIdx = i; break; }
+    }
+    if (activeIdx === -1) activeIdx = 0;
+  }
   const active = lines[activeIdx] || lines[lines.length - 1] || { text: "", start: 0, end: 2 };
   const localTime = Math.max(0, t - (active.start ?? 0));
   const localFrame = Math.round(localTime * fps);
@@ -542,38 +579,83 @@ export const MotionShort = ({ lines = [], title = "ABSURD TRUE STORY", mouth = [
   const isFinal = activeIdx === lines.length - 1 && lines.length > 2;
   const shakeX = active.shake && localFrame < 12 ? Math.sin(localFrame * 2.4) * (12 - localFrame) : 0;
   const shakeY = active.shake && localFrame < 12 ? Math.cos(localFrame * 2.9) * (9 - localFrame * 0.7) : 0;
-  const camOrigin = activeIdx % 2 === 1 ? "62% 56%" : "36% 58%";
-  const camScale = interpolate(localFrame, [0, 85], [1, 1.08], { extrapolateRight: "clamp" });
 
-  // Dynamic entrance + pose choreography for character and prop
   const enterSpring = spring({ frame: localFrame, fps, config: { damping: 14, stiffness: 120 } });
+  const hasCast = Array.isArray(active.cast) && active.cast.length > 0;
+  const speakerMember = hasCast ? active.cast.find((c) => c.isSpeaking) : null;
+  const camOrigin = hasCast
+    ? speakerMember ? `${Math.round((speakerMember.x / 1080) * 100)}% 60%` : "50% 58%"
+    : activeIdx % 2 === 1 ? "62% 56%" : "36% 58%";
+  const camScale = interpolate(localFrame, [0, 85], [1, hasCast && speakerMember ? 1.09 : 1.07], { extrapolateRight: "clamp" });
+
+  // Single-narrator stage coordinates
   const pose = active.character?.pose || "stand";
   const baseCharX = pose === "point" ? 335 : pose === "panic" ? 260 + Math.sin(frame * 0.16) * 42 : 280;
   const charX = interpolate(enterSpring, [0, 1], [120, baseCharX]);
   const propX = interpolate(enterSpring, [0, 1], [920, 700]);
   const propScale = 0.85 + 0.15 * enterSpring;
+  const isNight = active.backdrop === "night_room" || active.backdrop === "night_street" || active.theme === "danger";
 
   return (
     <AbsoluteFill style={{ fontFamily: FONT, overflow: "hidden", backgroundColor: "#0F172A" }}>
       <AbsoluteFill style={{ transform: `translate(${shakeX}px, ${shakeY}px) scale(${camScale})`, transformOrigin: camOrigin }}>
         <Backdrop kind={active.backdrop || "hills"} frame={frame} danger={active.theme === "danger"} />
 
-        {/* Stage: Prop + Cartoon Character grounded on horizon (y=1280) */}
+        {/* Stage: either Multi-Character Series Cast or Single-Character Narrated Explainer */}
         <svg width="1080" height="1920" style={{ position: "absolute", inset: 0 }}>
-          <g transform={`translate(${propX}, 1080) scale(${propScale})`}>
-            <StoryProp prop={active.prop || "newspaper"} frame={frame} />
-          </g>
-          <g transform={`translate(${charX}, 1110) scale(1.45)`}>
-            <CartoonCharacter character={active.character} mouthOpen={mouthOpen} frame={frame} localFrame={localFrame} />
-          </g>
+          {hasCast ? (
+            <>
+              {active.prop && (
+                <g transform={`translate(540, 690) scale(${0.62 * (0.85 + 0.15 * enterSpring)})`}>
+                  <StoryProp prop={active.prop} frame={frame} />
+                </g>
+              )}
+              {active.cast.map((member, idx) => {
+                const stepForward = member.isSpeaking ? 1.42 : 1.24;
+                const dir = member.flipX ? -1 : 1;
+                const sway = member.isSpeaking ? 0 : Math.sin(frame * 0.06 + idx * 2) * 4;
+                return (
+                  <g
+                    key={member.id || idx}
+                    transform={`translate(${member.x + sway}, 1110) scale(${dir * stepForward}, ${stepForward})`}
+                    opacity={member.isSpeaking || !speakerMember ? 1 : 0.9}
+                  >
+                    <CartoonCharacter character={member} mouthOpen={mouthOpen} frame={frame} localFrame={localFrame} />
+                  </g>
+                );
+              })}
+            </>
+          ) : (
+            <>
+              <g transform={`translate(${propX}, 1080) scale(${propScale})`}>
+                <StoryProp prop={active.prop || "newspaper"} frame={frame} />
+              </g>
+              <g transform={`translate(${charX}, 1110) scale(1.45)`}>
+                <CartoonCharacter character={active.character} mouthOpen={mouthOpen} frame={frame} localFrame={localFrame} />
+              </g>
+            </>
+          )}
+
+          {/* Impact starburst on shock/shake beats */}
+          {active.shake && localFrame < 9 && (
+            <g transform={`translate(540, 720) scale(${1 + localFrame * 0.08})`} opacity={1 - localFrame / 9}>
+              <polygon points="0,-90 22,-25 90,-40 35,8 78,70 0,32 -78,70 -35,8 -90,-40 -22,-25" fill="#FACC15" stroke={INK} strokeWidth="5" />
+            </g>
+          )}
         </svg>
+
+        {/* Moody vignette for horror / night / danger scenes */}
+        {isNight && (
+          <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 48%, transparent 45%, rgba(2,6,23,0.58) 100%)", pointerEvents: "none" }} />
+        )}
 
         {/* Top Hook Title or Year/Stat Badge */}
         {isHook && (
           <div style={{
             position: "absolute", top: 110, left: 60, right: 60, textAlign: "center",
-            fontSize: 58, fontWeight: 900, color: "#FFFFFF", lineHeight: 1.1,
-            WebkitTextStroke: "4px #111827", textShadow: "0 8px 0 #111827",
+            fontSize: 56, fontWeight: 900, color: "#FFFFFF", lineHeight: 1.12,
+            WebkitTextStroke: "8px #111827", paintOrder: "stroke fill",
+            textShadow: "0 8px 0 #111827",
           }}>
             {title}
           </div>
@@ -599,7 +681,7 @@ export const MotionShort = ({ lines = [], title = "ABSURD TRUE STORY", mouth = [
             borderRadius: 24, padding: "22px 28px", textAlign: "center",
             fontSize: 34, fontWeight: 900, boxShadow: "0 10px 0 #111827",
           }}>
-            FOLLOW FOR A WEIRD TRUE STORY EVERY DAY
+            {active.ctaText || ctaText || "FOLLOW FOR A WEIRD TRUE STORY EVERY DAY"}
           </div>
         )}
       </AbsoluteFill>
