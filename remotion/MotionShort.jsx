@@ -1,413 +1,524 @@
-// Studio 2.5D Motion-Graphics Short (zero Three.js / WebGL):
-// 3-layer parallax, virtual 2.5D camera push/shake, bespoke animated SVG illustrations (no emojis),
-// live voice-synced audio waveform, glassmorphic stat callouts, and kinetic word-by-word captions.
+// 2.5D Illustrated Story Explainer Short (zero Three.js / WebGL):
+// Bright layered environments, expressive outlined cartoon characters synced to voice,
+// story-matched props, callout pointer labels, << REW rewind cuts, and crisp outlined captions.
 import React from "react";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
-import { loadFont } from "@remotion/google-fonts/Montserrat";
 
-const { fontFamily: MONTSERRAT } = loadFont("normal", { weights: ["700", "900"], subsets: ["latin"] });
-const FONT = `${MONTSERRAT}, "Arial Black", sans-serif`;
+const FONT = `"Arial Black", "Segoe UI", system-ui, sans-serif`;
+const INK = "#111827";
 
-const PALETTES = {
-  gold: { bg1: "#070B19", bg2: "#191E38", glow: "#F59E0B", accent: "#FBBF24", soft: "#FDE68A" },
-  danger: { bg1: "#14060A", bg2: "#290A14", glow: "#EF4444", accent: "#F87171", soft: "#FCA5A5" },
-  cyan: { bg1: "#050F1C", bg2: "#0B243D", glow: "#06B6D4", accent: "#38BDF8", soft: "#BAE6FD" },
-  emerald: { bg1: "#04140E", bg2: "#092B1F", glow: "#10B981", accent: "#34D399", soft: "#A7F3D0" },
-};
+// ---------------- 1. LAYERED 2.5D BACKDROPS ----------------
+function Backdrop({ kind = "hills", frame, danger }) {
+  const drift = (frame * 0.6) % 1200;
+  const waveShift = Math.sin(frame * 0.08) * 18;
+  const isNight = kind === "night_room" || kind === "night_street";
+  const sky = isNight
+    ? "linear-gradient(180deg, #020617 0%, #0F172A 60%, #1E293B 100%)"
+    : danger
+    ? "linear-gradient(180deg, #475569 0%, #94A3B8 55%, #CBD5E1 100%)"
+    : kind === "space"
+    ? "linear-gradient(180deg, #090D1F 0%, #1E1B4B 65%, #312E81 100%)"
+    : kind === "desert"
+    ? "linear-gradient(180deg, #38BDF8 0%, #BAE6FD 48%, #FDE68A 100%)"
+    : "linear-gradient(180deg, #60A5FA 0%, #BAE6FD 55%, #E0F2FE 100%)";
 
-function StatPill({ text, accent, frame, fps }) {
-  if (!text) return null;
-  const pop = spring({ frame: Math.max(0, frame - 4), fps, config: { damping: 12, stiffness: 170 } });
   return (
-    <div style={{
-      marginBottom: 28, padding: "12px 32px", borderRadius: 999,
-      background: "rgba(255,255,255,0.07)", border: `2px solid ${accent}66`,
-      boxShadow: `0 0 30px ${accent}33`, color: "#FFFFFF",
-      fontSize: 30, fontWeight: 900, letterSpacing: 3, textTransform: "uppercase",
-      transform: `scale(${pop})`, opacity: pop,
-    }}>
-      {text}
-    </div>
-  );
-}
+    <AbsoluteFill style={{ background: sky }}>
+      {/* Sun, Moon, or Stars */}
+      {kind === "space" ? (
+        <svg width="1080" height="1920" style={{ position: "absolute", inset: 0 }}>
+          {Array.from({ length: 36 }).map((_, i) => {
+            const x = ((i * 197) % 1020) + 30;
+            const y = ((i * 263) % 1100) + 40;
+            const tw = 0.4 + 0.6 * Math.abs(Math.sin(frame * 0.06 + i));
+            return <circle key={i} cx={x} cy={y} r={(i % 3) + 2} fill="#FFF" opacity={tw} />;
+          })}
+          <ellipse cx="540" cy="1820" rx="900" ry="380" fill="#1D4ED8" stroke={INK} strokeWidth="6" />
+          <ellipse cx="540" cy="1850" rx="860" ry="340" fill="#22C55E" opacity="0.55" />
+        </svg>
+      ) : (
+        <svg width="1080" height="1920" style={{ position: "absolute", inset: 0 }}>
+          <circle cx="880" cy="240" r="85" fill={danger ? "#CBD5E1" : "#FDE047"} stroke={INK} strokeWidth="5" />
+          {/* Drifting cartoon clouds */}
+          {[0, 1, 2].map((i) => {
+            const cx = ((i * 420 + drift) % 1360) - 180;
+            const cy = 220 + i * 110;
+            return (
+              <g key={i} transform={`translate(${cx}, ${cy})`} opacity={danger ? 0.55 : 0.92}>
+                <ellipse cx="0" cy="20" rx="85" ry="34" fill="#FFF" stroke={INK} strokeWidth="4" />
+                <circle cx="-32" cy="4" r="34" fill="#FFF" />
+                <circle cx="18" cy="-4" r="42" fill="#FFF" />
+                <circle cx="54" cy="14" r="28" fill="#FFF" />
+              </g>
+            );
+          })}
+        </svg>
+      )}
 
-function CounterVisual({ line, progress, frame, fps, palette }) {
-  const pop = spring({ frame, fps, config: { damping: 12, stiffness: 130 } });
-  const target = line.number ?? 100;
-  const prefix = line.prefix ?? "$";
-  const suffix = line.suffix ?? "M";
-  const val = Math.round(interpolate(Math.min(1, progress * 1.35), [0, 1], [0, target]));
-  const pulse = 1 + Math.sin(frame * 0.16) * 0.025;
-  return (
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", transform: `scale(${pop * pulse})` }}>
-      <StatPill text={line.stat || "24-HOUR CHALLENGE"} accent={palette.accent} frame={frame} fps={fps} />
-      <div style={{
-        fontSize: 148, fontWeight: 900, color: "#FFFFFF", lineHeight: 1,
-        textShadow: `0 0 70px ${palette.glow}88, 0 12px 0 rgba(0,0,0,0.5)`, letterSpacing: -4,
-      }}>
-        {prefix}{val}{suffix}
-      </div>
-      <svg width="620" height="44" style={{ marginTop: 30 }}>
-        <rect x="0" y="14" width="620" height="16" rx="8" fill="rgba(255,255,255,0.12)" />
-        <rect x="0" y="14" width={620 * Math.min(1, progress * 1.35)} height="16" rx="8" fill={palette.accent} />
-      </svg>
-    </div>
-  );
-}
+      {/* Midground + Ground Layers */}
+      {kind === "ocean" && (
+        <svg width="1080" height="1920" style={{ position: "absolute", inset: 0 }}>
+          <rect x="0" y="960" width="1080" height="960" fill="#0284C7" stroke={INK} strokeWidth="6" />
+          <path d={`M -40 ${1060 + waveShift * 0.4} Q 270 ${1020 - waveShift} 540 ${1060 + waveShift * 0.4} T 1120 ${1060 + waveShift * 0.4} V 1920 H -40 Z`} fill="#0EA5E9" stroke={INK} strokeWidth="5" />
+          <path d={`M -40 ${1260 - waveShift * 0.5} Q 270 ${1220 + waveShift} 540 ${1260 - waveShift * 0.5} T 1120 ${1260 - waveShift * 0.5} V 1920 H -40 Z`} fill="#38BDF8" stroke={INK} strokeWidth="5" />
+          <rect x="0" y="1380" width="1080" height="540" fill="#1E3A8A" opacity="0.28" />
+        </svg>
+      )}
 
-function SlashCardsVisual({ line, frame, fps, palette }) {
-  const items = line.items || ["MANSIONS", "SUPERCARS", "CHARITY"];
-  const icons = [
-    <svg key="0" width="54" height="54" viewBox="0 0 54 54"><path d="M6 26 L27 8 L48 26 V46 H33 V32 H21 V46 H6 Z" fill="#FDE68A" /></svg>,
-    <svg key="1" width="54" height="54" viewBox="0 0 54 54"><path d="M6 32 L12 20 H38 L47 28 L49 36 H5 Z" fill="#7DD3FC" /><circle cx="16" cy="38" r="6" fill="#0F172A" stroke="#FFF" strokeWidth="3" /><circle cx="38" cy="38" r="6" fill="#0F172A" stroke="#FFF" strokeWidth="3" /></svg>,
-    <svg key="2" width="54" height="54" viewBox="0 0 54 54"><rect x="10" y="22" width="34" height="24" rx="4" fill="#F9A8D4" /><rect x="8" y="16" width="38" height="8" rx="3" fill="#F472B6" /><rect x="24" y="16" width="6" height="30" fill="#FFF" /></svg>,
-  ];
-  return (
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", width: 800 }}>
-      <StatPill text={line.stat || "STRICT RULES"} accent={palette.accent} frame={frame} fps={fps} />
-      <div style={{ display: "flex", flexDirection: "column", gap: 24, width: "100%" }}>
-        {items.slice(0, 3).map((label, i) => {
-          const enter = spring({ frame: Math.max(0, frame - i * 6), fps, config: { damping: 13, stiffness: 150 } });
-          const slash = interpolate(Math.max(0, frame - (i * 6 + 10)), [0, 9], [0, 1], { extrapolateRight: "clamp" });
-          return (
-            <div key={i} style={{
-              display: "flex", alignItems: "center", justifyContent: "space-between",
-              padding: "24px 38px", borderRadius: 26,
-              background: "rgba(255,255,255,0.06)", border: "2px solid rgba(248,113,113,0.4)",
-              boxShadow: "0 20px 50px rgba(0,0,0,0.45)",
-              transform: `translateY(${(1 - enter) * 50}px) scale(${0.92 + 0.08 * enter})`, opacity: enter,
-            }}>
-              <div style={{ display: "flex", alignItems: "center", gap: 26 }}>
-                {icons[i % icons.length]}
-                <span style={{ fontSize: 40, fontWeight: 900, color: "#F9FAFB", letterSpacing: 1 }}>{label}</span>
-              </div>
-              <svg width="56" height="56" viewBox="0 0 56 56" style={{ opacity: slash, transform: `scale(${0.5 + 0.5 * slash})` }}>
-                <line x1="10" y1="10" x2="46" y2="46" stroke="#EF4444" strokeWidth="10" strokeLinecap="round" />
-                <line x1="46" y1="10" x2="10" y2="46" stroke="#EF4444" strokeWidth="10" strokeLinecap="round" />
-              </svg>
-            </div>
-          );
-        })}
-      </div>
-    </div>
-  );
-}
+      {kind === "desert" && (
+        <svg width="1080" height="1920" style={{ position: "absolute", inset: 0 }}>
+          <path d="M 0 980 Q 260 880 560 960 T 1080 930 V 1920 H 0 Z" fill="#F59E0B" stroke={INK} strokeWidth="5" />
+          <path d="M 0 1120 Q 340 1050 680 1130 T 1080 1090 V 1920 H 0 Z" fill="#FBBF24" stroke={INK} strokeWidth="5" />
+          <rect x="0" y="1280" width="1080" height="640" fill="#D97706" stroke={INK} strokeWidth="6" />
+          <rect x="0" y="1380" width="1080" height="540" fill="#78350F" opacity="0.25" />
+        </svg>
+      )}
 
-function ClockVisual({ line, progress, frame, fps, palette }) {
-  const pop = spring({ frame, fps, config: { damping: 12, stiffness: 140 } });
-  const angle = interpolate(progress, [0, 1], [0, 360]);
-  return (
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", transform: `scale(${pop})` }}>
-      <StatPill text={line.stat || "TIME RUNNING OUT"} accent={palette.accent} frame={frame} fps={fps} />
-      <svg width="400" height="400" viewBox="0 0 400 400">
-        <circle cx="200" cy="200" r="175" fill="rgba(239,68,68,0.08)" stroke="rgba(255,255,255,0.14)" strokeWidth="14" />
-        <circle
-          cx="200" cy="200" r="175" fill="none" stroke={palette.accent} strokeWidth="14" strokeLinecap="round"
-          strokeDasharray={2 * Math.PI * 175} strokeDashoffset={2 * Math.PI * 175 * (1 - progress)}
-          transform="rotate(-90 200 200)"
-        />
-        <line x1="200" y1="200" x2="200" y2="75" stroke="#FFFFFF" strokeWidth="12" strokeLinecap="round" transform={`rotate(${angle} 200 200)`} />
-        <line x1="200" y1="200" x2="275" y2="200" stroke={palette.accent} strokeWidth="8" strokeLinecap="round" transform={`rotate(${angle * 0.25} 200 200)`} />
-        <circle cx="200" cy="200" r="16" fill="#FFFFFF" />
-      </svg>
-    </div>
-  );
-}
-
-function EarthVisual({ line, frame, fps, palette }) {
-  const pop = spring({ frame, fps, config: { damping: 12, stiffness: 130 } });
-  const drift = (frame * 1.8) % 160;
-  return (
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", transform: `scale(${pop})` }}>
-      <StatPill text={line.stat || "1,670 KM/H SPIN"} accent={palette.accent} frame={frame} fps={fps} />
-      <svg width="440" height="440" viewBox="0 0 440 440">
-        <defs>
-          <radialGradient id="earthGrad" cx="35%" cy="32%" r="72%">
-            <stop offset="0%" stopColor="#38BDF8" />
-            <stop offset="62%" stopColor="#0284C7" />
-            <stop offset="100%" stopColor="#082F49" />
-          </radialGradient>
-          <clipPath id="globeClip"><circle cx="220" cy="220" r="158" /></clipPath>
-        </defs>
-        <circle cx="220" cy="220" r="178" fill="none" stroke={`${palette.accent}44`} strokeWidth="6" strokeDasharray="14 10" />
-        <circle cx="220" cy="220" r="158" fill="url(#earthGrad)" stroke="#7DD3FC" strokeWidth="5" />
-        <g clipPath="url(#globeClip)" transform={`translate(${drift - 80}, 0)`}>
-          <path d="M120,150 Q175,115 225,145 Q245,195 190,220 Q135,205 120,150 Z" fill="#34D399" opacity="0.88" />
-          <path d="M260,210 Q320,190 345,250 Q300,305 245,275 Z" fill="#34D399" opacity="0.88" />
-          <path d="M40,240 Q90,220 115,270 Q80,310 35,280 Z" fill="#34D399" opacity="0.75" />
-        </g>
-        {/* Velocity arrow */}
-        <path d="M 330 110 L 405 70" stroke="#FBBF24" strokeWidth="8" strokeLinecap="round" />
-        <polygon points="415,64 388,65 400,86" fill="#FBBF24" />
-      </svg>
-    </div>
-  );
-}
-
-function FloatVisual({ line, progress, frame, fps, palette }) {
-  const pop = spring({ frame, fps, config: { damping: 14, stiffness: 120 } });
-  const lift = interpolate(progress, [0, 1], [0, -145]);
-  return (
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", transform: `scale(${pop})` }}>
-      <StatPill text={line.stat || "0.00 G · WEIGHTLESS"} accent={palette.accent} frame={frame} fps={fps} />
-      <svg width="780" height="400" viewBox="0 0 780 400">
-        <line x1="40" y1="360" x2="740" y2="360" stroke={`${palette.accent}66`} strokeWidth="6" strokeLinecap="round" />
-        {/* Floating Vector Car */}
-        <g transform={`translate(130, ${275 + lift * 0.95}) rotate(${-14 * progress})`}>
-          <path d="M0,34 L16,10 H82 L106,24 L112,38 H0 Z" fill="#38BDF8" stroke="#0F172A" strokeWidth="4" />
-          <circle cx="24" cy="40" r="11" fill="#0F172A" stroke="#E2E8F0" strokeWidth="4" />
-          <circle cx="88" cy="40" r="11" fill="#0F172A" stroke="#E2E8F0" strokeWidth="4" />
-        </g>
-        {/* Floating Person */}
-        <g transform={`translate(390, ${255 + lift * 1.15 - Math.sin(frame * 0.14) * 10}) rotate(${12 * progress})`}>
-          <circle cx="0" cy="-28" r="24" fill="#FDE68A" stroke="#0F172A" strokeWidth="4" />
-          <rect x="-18" y="-2" width="36" height="52" rx="16" fill="#F97316" stroke="#0F172A" strokeWidth="4" />
-        </g>
-        {/* Floating House */}
-        <g transform={`translate(565, ${265 + lift * 0.8}) rotate(${-9 * progress})`}>
-          <polygon points="0,30 50,-10 100,30" fill="#F87171" stroke="#0F172A" strokeWidth="4" />
-          <rect x="12" y="30" width="76" height="48" rx="4" fill="#E2E8F0" stroke="#0F172A" strokeWidth="4" />
-        </g>
-      </svg>
-    </div>
-  );
-}
-
-function SlamVisual({ line, progress, frame, fps, palette }) {
-  const pop = spring({ frame, fps, config: { damping: 10, stiffness: 180 } });
-  const secs = Math.max(0, 5 - progress * 5).toFixed(1);
-  return (
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", transform: `scale(${pop})` }}>
-      <StatPill text={line.stat || "GRAVITY RETURNS"} accent={palette.accent} frame={frame} fps={fps} />
-      <div style={{ fontSize: 156, fontWeight: 900, color: palette.accent, textShadow: `0 0 70px ${palette.glow}88`, lineHeight: 1 }}>
-        {secs}s
-      </div>
-      <svg width="440" height="120" viewBox="0 0 440 120" style={{ marginTop: 18 }}>
-        {[120, 220, 320].map((x, i) => (
-          <g key={i} transform={`translate(${x}, ${20 + ((frame * 5 + i * 18) % 40)})`}>
-            <line x1="0" y1="0" x2="0" y2="42" stroke={palette.accent} strokeWidth="8" strokeLinecap="round" />
-            <polyline points="-14,28 0,44 14,28" fill="none" stroke={palette.accent} strokeWidth="8" strokeLinecap="round" />
-          </g>
-        ))}
-      </svg>
-    </div>
-  );
-}
-
-function CrowdVisual({ line, frame, fps, palette }) {
-  const pop = spring({ frame, fps, config: { damping: 14, stiffness: 130 } });
-  return (
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", transform: `scale(${pop})` }}>
-      <StatPill text={line.stat || "10,000 HIRED EXTRAS"} accent={palette.accent} frame={frame} fps={fps} />
-      <svg width="780" height="360" viewBox="0 0 780 360">
-        {[[40, 120, 90, 220], [140, 60, 110, 280], [260, 100, 95, 240], [370, 30, 120, 310], [505, 85, 100, 255], [620, 50, 115, 290]].map(([x, y, w, h], idx) => (
-          <rect key={idx} x={x} y={y} width={w} height={h} rx="10" fill={`${palette.accent}18`} stroke={`${palette.accent}55`} strokeWidth="3" />
-        ))}
-        {Array.from({ length: 9 }, (_, i) => {
-          const x = 90 + i * 74;
-          const bob = Math.sin(frame * 0.25 + i * 0.9) * 8;
-          return (
-            <g key={i} transform={`translate(${x}, ${285 + bob})`}>
-              <circle cx="0" cy="-38" r="18" fill={palette.accent} />
-              <rect x="-15" y="-16" width="30" height="44" rx="14" fill={palette.glow} />
+      {kind === "city" && (
+        <svg width="1080" height="1920" style={{ position: "absolute", inset: 0 }}>
+          {[
+            { x: 40, w: 160, h: 460, c: "#94A3B8" },
+            { x: 220, w: 190, h: 580, c: "#64748B" },
+            { x: 430, w: 150, h: 420, c: "#CBD5E1" },
+            { x: 600, w: 210, h: 620, c: "#475569" },
+            { x: 830, w: 190, h: 490, c: "#94A3B8" },
+          ].map((b, idx) => (
+            <g key={idx}>
+              <rect x={b.x} y={1280 - b.h} width={b.w} height={b.h} fill={b.c} stroke={INK} strokeWidth="5" rx="6" />
+              {[0, 1, 2, 3].map((r) => (
+                <rect key={r} x={b.x + 28} y={1320 - b.h + r * 70} width={b.w - 56} height={32} fill="#FEF08A" stroke={INK} strokeWidth="3" rx="4" />
+              ))}
             </g>
-          );
-        })}
-      </svg>
-    </div>
+          ))}
+          <rect x="0" y="1280" width="1080" height="640" fill="#475569" stroke={INK} strokeWidth="6" />
+          <rect x="0" y="1280" width="1080" height="44" fill="#94A3B8" stroke={INK} strokeWidth="5" />
+        </svg>
+      )}
+
+      {(kind === "hills" || !["ocean", "desert", "city", "space", "interior", "night_room", "night_street"].includes(kind)) && (
+        <svg width="1080" height="1920" style={{ position: "absolute", inset: 0 }}>
+          <path d="M 0 1020 Q 280 860 560 990 T 1080 940 V 1920 H 0 Z" fill="#4ADE80" stroke={INK} strokeWidth="5" />
+          <path d="M 0 1140 Q 320 1020 720 1120 T 1080 1080 V 1920 H 0 Z" fill="#22C55E" stroke={INK} strokeWidth="5" />
+          {/* Pine trees */}
+          {[90, 210, 840, 960].map((tx, i) => (
+            <g key={i} transform={`translate(${tx}, ${1050 + (i % 2) * 35})`}>
+              <rect x="-8" y="45" width="16" height="40" fill="#78350F" stroke={INK} strokeWidth="3" />
+              <polygon points="0,-30 -36,48 36,48" fill="#15803D" stroke={INK} strokeWidth="4" />
+            </g>
+          ))}
+          {/* Cutaway ground + strata (Gravity Dam style) */}
+          <rect x="0" y="1280" width="1080" height="640" fill="#78716C" stroke={INK} strokeWidth="6" />
+          <rect x="0" y="1280" width="1080" height="36" fill="#A8A29E" stroke={INK} strokeWidth="5" />
+          <path d="M 60 1380 L 340 1440 L 620 1390 L 980 1460" stroke="#57534E" strokeWidth="5" fill="none" />
+          <path d="M 120 1540 L 450 1500 L 790 1580 L 1040 1530" stroke="#44403C" strokeWidth="5" fill="none" />
+        </svg>
+      )}
+
+      {kind === "interior" && (
+        <svg width="1080" height="1920" style={{ position: "absolute", inset: 0 }}>
+          <rect x="0" y="0" width="1080" height="1280" fill="#E2E8F0" />
+          <rect x="120" y="260" width="840" height="520" rx="18" fill="#F8FAFC" stroke={INK} strokeWidth="6" />
+          <rect x="640" y="320" width="240" height="200" rx="10" fill="#BAE6FD" stroke={INK} strokeWidth="5" />
+          <line x1="760" y1="320" x2="760" y2="520" stroke={INK} strokeWidth="4" />
+          <line x1="640" y1="420" x2="880" y2="420" stroke={INK} strokeWidth="4" />
+          <rect x="0" y="1280" width="1080" height="640" fill="#B45309" stroke={INK} strokeWidth="6" />
+          <rect x="0" y="1280" width="1080" height="40" fill="#D97706" stroke={INK} strokeWidth="5" />
+        </svg>
+      )}
+
+      {kind === "night_room" && (
+        <svg width="1080" height="1920" style={{ position: "absolute", inset: 0 }}>
+          <rect x="0" y="0" width="1080" height="1280" fill="#0F172A" />
+          <rect x="90" y="240" width="900" height="580" rx="18" fill="#1E293B" stroke="#020617" strokeWidth="6" />
+          {/* Moonlit window */}
+          <rect x="620" y="300" width="280" height="260" rx="10" fill="#020617" stroke="#475569" strokeWidth="6" />
+          <circle cx="820" cy="365" r="34" fill="#E2E8F0" opacity="0.8" />
+          <line x1="760" y1="300" x2="760" y2="560" stroke="#475569" strokeWidth="6" />
+          <line x1="620" y1="430" x2="900" y2="430" stroke="#475569" strokeWidth="6" />
+          <rect x="0" y="1280" width="1080" height="640" fill="#1E293B" stroke="#020617" strokeWidth="6" />
+          <rect x="0" y="1280" width="1080" height="40" fill="#334155" stroke="#020617" strokeWidth="5" />
+        </svg>
+      )}
+
+      {kind === "night_street" && (
+        <svg width="1080" height="1920" style={{ position: "absolute", inset: 0 }}>
+          <circle cx="860" cy="240" r="76" fill="#E2E8F0" stroke="#020617" strokeWidth="5" />
+          {[
+            { x: 40, w: 180, h: 520 },
+            { x: 240, w: 200, h: 610 },
+            { x: 640, w: 190, h: 560 },
+            { x: 850, w: 190, h: 480 },
+          ].map((b, i) => (
+            <rect key={i} x={b.x} y={1280 - b.h} width={b.w} height={b.h} fill="#0F172A" stroke="#020617" strokeWidth="5" rx="6" />
+          ))}
+          <rect x="0" y="1280" width="1080" height="640" fill="#1E293B" stroke="#020617" strokeWidth="6" />
+          <polygon points="520,580 390,1280 650,1280" fill="#FEF08A" opacity="0.18" />
+          <rect x="514" y="560" width="12" height="720" fill="#475569" stroke="#020617" strokeWidth="4" />
+          <circle cx="520" cy="560" r="24" fill="#FEF08A" stroke="#020617" strokeWidth="4" />
+        </svg>
+      )}
+    </AbsoluteFill>
   );
 }
 
-function JetVisual({ line, progress, frame, fps, palette }) {
-  const pop = spring({ frame, fps, config: { damping: 14, stiffness: 120 } });
-  const x = interpolate(progress, [0, 1], [-100, 620]);
-  const y = interpolate(progress, [0, 0.5, 1], [210, 105, 140]);
-  return (
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", transform: `scale(${pop})` }}>
-      <StatPill text={line.stat || "PRIVATE JET · $5M TIP"} accent={palette.accent} frame={frame} fps={fps} />
-      <svg width="820" height="340" viewBox="0 0 820 340">
-        <path d="M 40 240 Q 410 70 780 155" fill="none" stroke={`${palette.accent}55`} strokeWidth="6" strokeDasharray="16 14" />
-        <g transform={`translate(${x}, ${y}) rotate(-10)`}>
-          <path d="M0,25 L95,25 L130,5 L145,5 L125,25 L165,25 L180,15 L190,15 L182,30 L190,45 L180,45 L165,35 L125,35 L145,58 L130,58 L95,35 L0,35 Z" fill="#F8FAFC" />
-          <circle cx="35" cy="30" r="5" fill={palette.accent} />
-        </g>
-      </svg>
-    </div>
-  );
-}
-
-function WaveVisual({ line, frame, fps, palette }) {
-  const pop = spring({ frame, fps, config: { damping: 13, stiffness: 130 } });
-  const shift = (frame * 5) % 240;
-  return (
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", transform: `scale(${pop})` }}>
-      <StatPill text={line.stat || "MEGA-TIDE IMPACT"} accent={palette.accent} frame={frame} fps={fps} />
-      <svg width="820" height="360" viewBox="0 0 820 360">
-        <defs><clipPath id="waveBox"><rect x="30" y="30" width="760" height="300" rx="32" /></clipPath></defs>
-        <rect x="30" y="30" width="760" height="300" rx="32" fill="rgba(6,182,212,0.12)" stroke={`${palette.accent}66`} strokeWidth="4" />
-        <g clipPath="url(#waveBox)">
-          <path d={`M ${-240 + shift} 180 Q ${-120 + shift} 120 ${shift} 180 T ${240 + shift} 180 T ${480 + shift} 180 T ${720 + shift} 180 T ${960 + shift} 180 V 350 H -240 Z`} fill="#0284C7" opacity="0.7" />
-          <path d={`M ${-240 - shift * 0.7} 220 Q ${-120 - shift * 0.7} 165 ${-shift * 0.7} 220 T ${240 - shift * 0.7} 220 T ${480 - shift * 0.7} 220 T ${720 - shift * 0.7} 220 T ${960 - shift * 0.7} 220 V 350 H -240 Z`} fill="#38BDF8" opacity="0.85" />
-        </g>
-      </svg>
-    </div>
-  );
-}
-
-function FinaleVisual({ line, frame, fps, palette }) {
-  const pop = spring({ frame, fps, config: { damping: 11, stiffness: 150 } });
-  return (
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", transform: `scale(${pop})` }}>
-      <StatPill text={line.stat || "FINAL RESULT"} accent={palette.accent} frame={frame} fps={fps} />
-      <div style={{ fontSize: 120, fontWeight: 900, color: palette.accent, textShadow: `0 0 70px ${palette.glow}88`, textAlign: "center", lineHeight: 1.05 }}>
-        {line.headline || "CHALLENGE WON"}
-      </div>
-    </div>
-  );
-}
-
-function RadarVisual({ line, frame, fps, palette }) {
-  const pop = spring({ frame, fps, config: { damping: 12, stiffness: 130 } });
-  const sweep = (frame * 5) % 360;
-  const blip = 0.5 + 0.5 * Math.sin(frame * 0.25);
-  return (
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", transform: `scale(${pop})` }}>
-      <StatPill text={line.stat || "SIGNAL DETECTED"} accent={palette.accent} frame={frame} fps={fps} />
-      <svg width="420" height="420" viewBox="0 0 420 420">
-        {[65, 115, 165].map((r, i) => (
-          <circle key={i} cx="210" cy="210" r={r} fill="none" stroke={`${palette.accent}44`} strokeWidth="3" />
-        ))}
-        <line x1="210" y1="35" x2="210" y2="385" stroke={`${palette.accent}33`} strokeWidth="2" />
-        <line x1="35" y1="210" x2="385" y2="210" stroke={`${palette.accent}33`} strokeWidth="2" />
-        <g transform={`rotate(${sweep} 210 210)`}>
-          <path d="M210,210 L210,45 A165,165 0 0,1 326,93 Z" fill={`${palette.accent}38`} />
-          <line x1="210" y1="210" x2="210" y2="45" stroke={palette.accent} strokeWidth="5" strokeLinecap="round" />
-        </g>
-        <circle cx="290" cy="140" r={10 + blip * 8} fill={palette.accent} opacity={0.35 + 0.65 * blip} />
-        <circle cx="290" cy="140" r="7" fill="#FFFFFF" />
-      </svg>
-    </div>
-  );
-}
-
-function VaultVisual({ line, progress, frame, fps, palette }) {
-  const pop = spring({ frame, fps, config: { damping: 12, stiffness: 140 } });
-  const spin = interpolate(progress, [0, 1], [0, 180]);
-  return (
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", transform: `scale(${pop})` }}>
-      <StatPill text={line.stat || "LOCKED OUT"} accent={palette.accent} frame={frame} fps={fps} />
-      <svg width="380" height="380" viewBox="0 0 380 380">
-        <rect x="45" y="45" width="290" height="290" rx="44" fill="rgba(255,255,255,0.06)" stroke={palette.accent} strokeWidth="8" />
-        <circle cx="190" cy="190" r="88" fill="rgba(0,0,0,0.45)" stroke="#E2E8F0" strokeWidth="8" />
-        <g transform={`rotate(${spin} 190 190)`}>
-          <line x1="190" y1="115" x2="190" y2="265" stroke={palette.accent} strokeWidth="10" strokeLinecap="round" />
-          <line x1="115" y1="190" x2="265" y2="190" stroke={palette.accent} strokeWidth="10" strokeLinecap="round" />
-        </g>
-        <circle cx="190" cy="190" r="24" fill="#FFFFFF" />
-      </svg>
-    </div>
-  );
-}
-
-function BrainVisual({ line, frame, fps, palette }) {
-  const pop = spring({ frame, fps, config: { damping: 12, stiffness: 130 } });
-  const nodes = [[140, 160], [210, 120], [280, 165], [175, 225], [250, 230], [210, 180]];
-  return (
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", transform: `scale(${pop})` }}>
-      <StatPill text={line.stat || "NEURAL RESPONSE"} accent={palette.accent} frame={frame} fps={fps} />
-      <svg width="420" height="380" viewBox="0 0 420 380">
-        <path d="M130,265 C75,265 65,175 105,135 C115,85 175,70 210,95 C245,70 305,85 315,135 C355,175 345,265 290,265 Z"
-          fill={`${palette.glow}22`} stroke={palette.accent} strokeWidth="7" strokeLinejoin="round" />
-        {[[0, 1], [1, 2], [0, 3], [3, 5], [5, 4], [2, 4], [1, 5]].map(([a, b], idx) => (
-          <line key={idx} x1={nodes[a][0]} y1={nodes[a][1]} x2={nodes[b][0]} y2={nodes[b][1]} stroke={`${palette.accent}66`} strokeWidth="4" />
-        ))}
-        {nodes.map(([x, y], idx) => {
-          const glow = 0.4 + 0.6 * Math.abs(Math.sin(frame * 0.22 + idx * 1.1));
-          return <circle key={idx} cx={x} cy={y} r={8 + glow * 6} fill={palette.accent} opacity={glow} />;
-        })}
-      </svg>
-    </div>
-  );
-}
-
-function ShockwaveVisual({ line, frame, fps, palette }) {
-  const pop = spring({ frame, fps, config: { damping: 10, stiffness: 160 } });
-  return (
-    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", transform: `scale(${pop})` }}>
-      <StatPill text={line.stat || "CRITICAL IMPACT"} accent={palette.accent} frame={frame} fps={fps} />
-      <svg width="420" height="420" viewBox="0 0 420 420">
-        {[0, 1, 2].map((i) => {
-          const r = 45 + ((frame * 4 + i * 50) % 155);
-          const op = Math.max(0, 1 - r / 200);
-          return <circle key={i} cx="210" cy="210" r={r} fill="none" stroke={palette.accent} strokeWidth="7" opacity={op} />;
-        })}
-        <circle cx="210" cy="210" r="46" fill={palette.accent} />
-        <text x="210" y="226" textAnchor="middle" fontSize="48" fontWeight="900" fill="#070B19">!</text>
-      </svg>
-    </div>
-  );
-}
-
-const VISUALS = {
-  counter: CounterVisual,
-  slash: SlashCardsVisual,
-  clock: ClockVisual,
-  earth: EarthVisual,
-  float: FloatVisual,
-  slam: SlamVisual,
-  crowd: CrowdVisual,
-  jet: JetVisual,
-  wave: WaveVisual,
-  finale: FinaleVisual,
-  radar: RadarVisual,
-  vault: VaultVisual,
-  brain: BrainVisual,
-  shockwave: ShockwaveVisual,
+// ---------------- 2. EXPRESSIVE CARTOON CHARACTER ----------------
+const OUTFITS = {
+  worker: { shirt: "#F97316", accent: "#FACC15", hat: "hardhat" },
+  sailor: { shirt: "#1E3A8A", accent: "#FFFFFF", hat: "sailor" },
+  soldier: { shirt: "#3F6212", accent: "#84CC16", hat: "helmet" },
+  scientist: { shirt: "#F8FAFC", accent: "#06B6D4", hat: "none" },
+  pilot: { shirt: "#1E293B", accent: "#FBBF24", hat: "cap" },
+  suit: { shirt: "#1E293B", accent: "#EF4444", hat: "none" },
+  king: { shirt: "#7E22CE", accent: "#FACC15", hat: "crown" },
+  explorer: { shirt: "#B45309", accent: "#FDE68A", hat: "cap" },
 };
 
-function VoiceWaveform({ level, accent }) {
-  const bars = 16;
+function CartoonCharacter({ character = {}, mouthOpen = 0, frame, localFrame = 0 }) {
+  const outfit = OUTFITS[character.outfit] || OUTFITS.suit;
+  const emotion = character.emotion || "normal";
+  const pose = character.pose || "stand";
+  const walking = localFrame < 16 || pose === "panic";
+  const stride = walking ? Math.sin(frame * 0.45) * 14 : 0;
+  const bounce = pose === "jump" || pose === "panic"
+    ? Math.abs(Math.sin(frame * 0.28)) * -28
+    : walking
+    ? Math.abs(Math.sin(frame * 0.45)) * -8
+    : Math.sin(frame * 0.12) * 4;
+  const tilt = pose === "panic" ? Math.sin(frame * 0.35) * 7 : pose === "point" ? 4 : 0;
+  const leftArmY = pose === "cheer" || pose === "panic" ? -50 + Math.sin(frame * 0.32) * 18 : 68 + Math.sin(frame * 0.12) * 6;
+  const rightArmY = pose === "point" ? 4 + Math.sin(frame * 0.22) * 8 : pose === "cheer" || pose === "panic" ? -50 - Math.sin(frame * 0.32) * 18 : 68 - Math.sin(frame * 0.12) * 6;
+  const rightArmX = pose === "point" ? 105 : 86;
+  const blink = frame % 95 >= 91;
+  const mouthH = Math.max(4, Math.min(20, 4 + mouthOpen * 18));
+
+  return (
+    <g transform={`translate(0, ${bounce}) rotate(${tilt})`}>
+      {/* Shadow */}
+      <ellipse cx="0" cy="182" rx="56" ry="12" fill="rgba(0,0,0,0.22)" />
+      {/* Legs with walking stride */}
+      <line x1="-18" y1="115" x2={-22 - stride} y2={175 - Math.max(0, -stride * 0.4)} stroke={INK} strokeWidth="10" strokeLinecap="round" />
+      <line x1="18" y1="115" x2={22 + stride} y2={175 - Math.max(0, stride * 0.4)} stroke={INK} strokeWidth="10" strokeLinecap="round" />
+      {/* Boots */}
+      <ellipse cx={-26 - stride} cy={176 - Math.max(0, -stride * 0.4)} rx="16" ry="8" fill="#1F2937" stroke={INK} strokeWidth="4" />
+      <ellipse cx={26 + stride} cy={176 - Math.max(0, stride * 0.4)} rx="16" ry="8" fill="#1F2937" stroke={INK} strokeWidth="4" />
+
+      {/* Arms */}
+      <path d={`M -44 35 Q -78 ${(35 + leftArmY) * 0.55} -86 ${leftArmY}`} stroke={INK} strokeWidth="10" strokeLinecap="round" fill="none" />
+      <circle cx="-86" cy={leftArmY} r="10" fill="#FDBA74" stroke={INK} strokeWidth="4" />
+      <path d={`M 44 35 Q ${(44 + rightArmX) * 0.55} ${(35 + rightArmY) * 0.55} ${rightArmX} ${rightArmY}`} stroke={INK} strokeWidth="10" strokeLinecap="round" fill="none" />
+      <circle cx={rightArmX} cy={rightArmY} r="10" fill="#FDBA74" stroke={INK} strokeWidth="4" />
+
+      {/* Torso */}
+      <rect x="-46" y="14" width="92" height="106" rx="26" fill={outfit.shirt} stroke={INK} strokeWidth="6" />
+      <rect x="-12" y="18" width="24" height="96" rx="6" fill={outfit.accent} opacity="0.9" />
+
+      {/* Head */}
+      <circle cx="0" cy="-36" r="52" fill="#FED7AA" stroke={INK} strokeWidth="6" />
+      {/* Rosy cheeks */}
+      <circle cx="-26" cy="-24" r="8" fill="#FB7185" opacity="0.5" />
+      <circle cx="26" cy="-24" r="8" fill="#FB7185" opacity="0.5" />
+
+      {/* Eyes with natural blink */}
+      {blink ? (
+        <>
+          <line x1="-24" y1="-42" x2="-10" y2="-42" stroke={INK} strokeWidth="5" strokeLinecap="round" />
+          <line x1="10" y1="-42" x2="24" y2="-42" stroke={INK} strokeWidth="5" strokeLinecap="round" />
+        </>
+      ) : emotion === "shocked" || emotion === "panic" ? (
+        <>
+          <circle cx="-17" cy="-42" r="10" fill="#FFF" stroke={INK} strokeWidth="4" />
+          <circle cx="17" cy="-42" r="10" fill="#FFF" stroke={INK} strokeWidth="4" />
+          <circle cx="-17" cy="-42" r="4" fill={INK} />
+          <circle cx="17" cy="-42" r="4" fill={INK} />
+        </>
+      ) : emotion === "angry" ? (
+        <>
+          <line x1="-28" y1="-56" x2="-8" y2="-48" stroke={INK} strokeWidth="5" strokeLinecap="round" />
+          <line x1="28" y1="-56" x2="8" y2="-48" stroke={INK} strokeWidth="5" strokeLinecap="round" />
+          <circle cx="-17" cy="-40" r="5" fill={INK} />
+          <circle cx="17" cy="-40" r="5" fill={INK} />
+        </>
+      ) : (
+        <>
+          <circle cx="-17" cy="-42" r="6" fill={INK} />
+          <circle cx="17" cy="-42" r="6" fill={INK} />
+        </>
+      )}
+
+      {/* Mouth synced to voice */}
+      {emotion === "shocked" ? (
+        <ellipse cx="0" cy="-14" rx="13" ry={Math.max(10, mouthH)} fill="#7F1D1D" stroke={INK} strokeWidth="4" />
+      ) : (
+        <rect x="-14" y="-18" width="28" height={mouthH} rx="8" fill="#7F1D1D" stroke={INK} strokeWidth="4" />
+      )}
+
+      {/* Sweat drop when worried/shocked */}
+      {(emotion === "shocked" || emotion === "worried") && (
+        <path d="M 48 -68 Q 58 -52 48 -42 Q 38 -52 48 -68 Z" fill="#38BDF8" stroke={INK} strokeWidth="3" />
+      )}
+
+      {/* Hats */}
+      {outfit.hat === "hardhat" && (
+        <g>
+          <path d="M -52 -66 Q 0 -116 52 -66 Z" fill="#FACC15" stroke={INK} strokeWidth="5" />
+          <rect x="-60" y="-68" width="120" height="14" rx="7" fill="#EAB308" stroke={INK} strokeWidth="5" />
+        </g>
+      )}
+      {outfit.hat === "sailor" && (
+        <g>
+          <rect x="-40" y="-98" width="80" height="24" rx="8" fill="#FFFFFF" stroke={INK} strokeWidth="5" />
+          <rect x="-48" y="-76" width="96" height="14" rx="6" fill="#1E3A8A" stroke={INK} strokeWidth="5" />
+        </g>
+      )}
+      {outfit.hat === "helmet" && (
+        <path d="M -54 -62 Q 0 -118 54 -62 Z" fill="#4D7C0F" stroke={INK} strokeWidth="5" />
+      )}
+      {outfit.hat === "cap" && (
+        <g>
+          <path d="M -48 -66 Q 0 -110 48 -66 Z" fill="#1E293B" stroke={INK} strokeWidth="5" />
+          <rect x="-10" y="-70" width="70" height="12" rx="6" fill="#334155" stroke={INK} strokeWidth="4" />
+        </g>
+      )}
+      {outfit.hat === "crown" && (
+        <polygon points="-38,-72 -38,-108 -14,-88 0,-114 14,-88 38,-108 38,-72" fill="#FACC15" stroke={INK} strokeWidth="5" />
+      )}
+    </g>
+  );
+}
+
+// ---------------- 3. STORY-MATCHED ILLUSTRATED PROPS ----------------
+function StoryProp({ prop = "newspaper", frame }) {
+  const bob = Math.sin(frame * 0.1) * 8;
+  const pulse = 1 + Math.sin(frame * 0.14) * 0.03;
+
+  switch (prop) {
+    case "warship":
+    case "ship":
+      return (
+        <g transform={`translate(0, ${bob})`}>
+          <polygon points="-220,30 220,30 175,110 -185,110" fill="#475569" stroke={INK} strokeWidth="6" />
+          <rect x="-120" y="-50" width="160" height="80" rx="8" fill="#64748B" stroke={INK} strokeWidth="6" />
+          <rect x="-70" y="-110" width="60" height="60" rx="6" fill="#334155" stroke={INK} strokeWidth="5" />
+          {/* Cannon */}
+          <rect x="40" y="-22" width="120" height="18" rx="6" fill="#1E293B" stroke={INK} strokeWidth="5" />
+          <circle cx="-18" cy="-76" r="10" fill="#EF4444" stroke={INK} strokeWidth="4" />
+        </g>
+      );
+    case "submarine":
+      return (
+        <g transform={`translate(0, ${bob})`}>
+          <ellipse cx="0" cy="40" rx="220" ry="62" fill="#334155" stroke={INK} strokeWidth="6" />
+          <rect x="-40" y="-60" width="85" height="60" rx="10" fill="#475569" stroke={INK} strokeWidth="6" />
+          <path d="M 10 -60 V -95 H 35" stroke={INK} strokeWidth="8" fill="none" strokeLinecap="round" />
+          <circle cx="-100" cy="40" r="14" fill="#38BDF8" stroke={INK} strokeWidth="4" />
+          <circle cx="-40" cy="40" r="14" fill="#38BDF8" stroke={INK} strokeWidth="4" />
+          <circle cx="20" cy="40" r="14" fill="#38BDF8" stroke={INK} strokeWidth="4" />
+        </g>
+      );
+    case "soda_can":
+      return (
+        <g transform={`scale(${pulse})`}>
+          <rect x="-75" y="-120" width="150" height="240" rx="24" fill="#DC2626" stroke={INK} strokeWidth="7" />
+          <rect x="-75" y="-28" width="150" height="56" fill="#1D4ED8" stroke={INK} strokeWidth="5" />
+          <circle cx="0" cy="0" r="42" fill="#FFFFFF" stroke={INK} strokeWidth="5" />
+          <path d="M -38 -6 Q 0 -22 38 -6" stroke="#DC2626" strokeWidth="10" fill="none" />
+          <path d="M -38 8 Q 0 24 38 8" stroke="#1D4ED8" strokeWidth="10" fill="none" />
+          <rect x="-60" y="-134" width="120" height="18" rx="8" fill="#CBD5E1" stroke={INK} strokeWidth="5" />
+        </g>
+      );
+    case "money":
+    case "vault":
+      return (
+        <g transform={`scale(${pulse})`}>
+          {[0, 1, 2].map((i) => (
+            <g key={i} transform={`translate(${(i - 1) * 52}, ${Math.abs(i - 1) * 18})`}>
+              <rect x="-70" y="-42" width="140" height="84" rx="10" fill="#22C55E" stroke={INK} strokeWidth="6" />
+              <circle cx="0" cy="0" r="24" fill="#86EFAC" stroke={INK} strokeWidth="4" />
+              <text x="0" y="10" textAnchor="middle" fill={INK} fontSize="34" fontWeight="900">$</text>
+            </g>
+          ))}
+        </g>
+      );
+    case "plane":
+    case "rocket":
+      return (
+        <g transform={`translate(${Math.sin(frame * 0.08) * 18}, ${bob}) rotate(-8)`}>
+          <ellipse cx="0" cy="0" rx="180" ry="38" fill="#F8FAFC" stroke={INK} strokeWidth="6" />
+          <polygon points="-20,-10 50,-110 85,-10" fill="#3B82F6" stroke={INK} strokeWidth="6" />
+          <polygon points="-160,0 -200,-68 -130,-10" fill="#EF4444" stroke={INK} strokeWidth="6" />
+          <ellipse cx="115" cy="-8" rx="34" ry="14" fill="#38BDF8" stroke={INK} strokeWidth="4" />
+        </g>
+      );
+    case "bird":
+    case "emu":
+      return (
+        <g transform={`translate(${Math.sin(frame * 0.16) * 20}, ${Math.abs(Math.sin(frame * 0.24)) * -18})`}>
+          <ellipse cx="0" cy="20" rx="68" ry="52" fill="#78350F" stroke={INK} strokeWidth="6" />
+          <path d="M 35 -10 Q 52 -95 45 -135" stroke="#92400E" strokeWidth="22" strokeLinecap="round" fill="none" />
+          <circle cx="48" cy="-140" r="24" fill="#78350F" stroke={INK} strokeWidth="5" />
+          <polygon points="68,-144 102,-136 68,-128" fill="#F59E0B" stroke={INK} strokeWidth="4" />
+          <circle cx="56" cy="-146" r="5" fill="#FFF" />
+          <line x1="-18" y1="70" x2="-24" y2="145" stroke="#F59E0B" strokeWidth="9" strokeLinecap="round" />
+          <line x1="20" y1="70" x2="26" y2="145" stroke="#F59E0B" strokeWidth="9" strokeLinecap="round" />
+        </g>
+      );
+    case "explosion":
+    case "fire":
+      return (
+        <g transform={`scale(${1 + Math.sin(frame * 0.35) * 0.08})`}>
+          <polygon points="0,-150 42,-58 142,-92 78,-8 158,56 54,68 62,158 -12,86 -98,144 -72,46 -160,12 -74,-44 -116,-132 -28,-74" fill="#F97316" stroke={INK} strokeWidth="6" />
+          <polygon points="0,-88 26,-32 84,-52 44,-4 92,34 30,42 36,96 -8,52 -58,86 -42,26 -94,6 -44,-28 -68,-78 -16,-44" fill="#FACC15" stroke={INK} strokeWidth="5" />
+        </g>
+      );
+    case "tower":
+    case "building":
+      return (
+        <g>
+          <rect x="-80" y="-140" width="160" height="280" rx="10" fill="#CBD5E1" stroke={INK} strokeWidth="6" />
+          <polygon points="-96,-140 0,-210 96,-140" fill="#EF4444" stroke={INK} strokeWidth="6" />
+          {[0, 1, 2, 3].map((r) => (
+            <rect key={r} x="-46" y={-105 + r * 56} width="92" height="30" rx="5" fill="#38BDF8" stroke={INK} strokeWidth="4" />
+          ))}
+        </g>
+      );
+    case "clock":
+    case "dial":
+      return (
+        <g transform={`scale(${pulse})`}>
+          <circle cx="0" cy="0" r="120" fill="#FFFFFF" stroke={INK} strokeWidth="8" />
+          <circle cx="0" cy="0" r="98" fill="#F8FAFC" stroke="#CBD5E1" strokeWidth="4" />
+          <line x1="0" y1="0" x2="0" y2="-70" stroke="#EF4444" strokeWidth="8" strokeLinecap="round" transform={`rotate(${frame * 6})`} />
+          <line x1="0" y1="0" x2="54" y2="0" stroke={INK} strokeWidth="8" strokeLinecap="round" />
+          <circle cx="0" cy="0" r="12" fill={INK} />
+        </g>
+      );
+    case "trophy":
+    case "crown":
+      return (
+        <g transform={`scale(${pulse})`}>
+          <path d="M -85 -110 H 85 L 62 15 Q 0 55 -62 15 Z" fill="#FACC15" stroke={INK} strokeWidth="6" />
+          <rect x="-18" y="34" width="36" height="58" fill="#EAB308" stroke={INK} strokeWidth="5" />
+          <rect x="-64" y="92" width="128" height="30" rx="8" fill="#78350F" stroke={INK} strokeWidth="6" />
+        </g>
+      );
+    case "phone":
+      return (
+        <g transform={`rotate(${Math.sin(frame * 0.7) * 5}) scale(${pulse})`}>
+          <rect x="-85" y="-155" width="170" height="310" rx="26" fill="#1E293B" stroke={INK} strokeWidth="7" />
+          <rect x="-68" y="-130" width="136" height="240" rx="14" fill="#0F172A" stroke="#475569" strokeWidth="4" />
+          <circle cx="0" cy="-60" r="32" fill="#EF4444" stroke="#FFF" strokeWidth="4" />
+          <rect x="-46" y="0" width="92" height="18" rx="6" fill="#F8FAFC" />
+          <rect x="-34" y="34" width="68" height="14" rx="5" fill="#94A3B8" />
+          <circle cx="0" cy="134" r="10" fill="#64748B" />
+        </g>
+      );
+    case "window":
+    case "door":
+      return (
+        <g transform={`scale(${pulse})`}>
+          <rect x="-110" y="-150" width="220" height="300" rx="10" fill="#0F172A" stroke={INK} strokeWidth="7" />
+          <rect x="-90" y="-130" width="84" height="122" fill="#1E293B" stroke="#475569" strokeWidth="4" />
+          <rect x="6" y="-130" width="84" height="122" fill="#1E293B" stroke="#475569" strokeWidth="4" />
+          <rect x="-90" y="8" width="84" height="122" fill="#1E293B" stroke="#475569" strokeWidth="4" />
+          <rect x="6" y="8" width="84" height="122" fill="#1E293B" stroke="#475569" strokeWidth="4" />
+          {/* Eerie handprint / eyes */}
+          <circle cx="-48" cy="-68" r="10" fill="#EF4444" />
+          <circle cx="-22" cy="-68" r="10" fill="#EF4444" />
+        </g>
+      );
+    case "ghost":
+      return (
+        <g transform={`translate(0, ${bob * 1.4})`}>
+          <path d="M -80 120 V -40 Q -80 -130 0 -130 Q 80 -130 80 -40 V 120 L 45 95 L 0 125 L -45 95 Z" fill="#E2E8F0" stroke={INK} strokeWidth="6" />
+          <circle cx="-26" cy="-50" r="13" fill={INK} />
+          <circle cx="26" cy="-50" r="13" fill={INK} />
+          <ellipse cx="0" cy="-10" rx="16" ry="22" fill={INK} />
+        </g>
+      );
+    default: // newspaper / contract / map
+      return (
+        <g transform={`rotate(${Math.sin(frame * 0.08) * 3})`}>
+          <rect x="-130" y="-150" width="260" height="300" rx="14" fill="#FEFCE8" stroke={INK} strokeWidth="6" />
+          <rect x="-100" y="-120" width="200" height="44" rx="6" fill="#EF4444" stroke={INK} strokeWidth="4" />
+          <rect x="-100" y="-56" width="200" height="18" rx="4" fill="#94A3B8" />
+          <rect x="-100" y="-22" width="170" height="18" rx="4" fill="#94A3B8" />
+          <rect x="-100" y="12" width="190" height="18" rx="4" fill="#94A3B8" />
+          <rect x="-100" y="54" width="200" height="68" rx="8" fill="#BAE6FD" stroke={INK} strokeWidth="4" />
+        </g>
+      );
+  }
+}
+
+// ---------------- 4. GRAVITY DAM CALLOUT LABEL & << REW ----------------
+function CalloutLabel({ text, frame, fps }) {
+  if (!text) return null;
+  const pop = spring({ frame: Math.max(0, frame - 6), fps, config: { damping: 12, stiffness: 180 } });
   return (
     <div style={{
-      position: "absolute", bottom: 525, left: 0, right: 0, height: 64,
-      display: "flex", alignItems: "center", justifyContent: "center", gap: 10,
+      position: "absolute", top: 360, right: 70,
+      transform: `scale(${pop})`, opacity: pop,
+      display: "flex", flexDirection: "column", alignItems: "flex-start",
     }}>
-      {Array.from({ length: bars }, (_, i) => {
-        const dist = 1 - Math.abs(i - (bars - 1) / 2) / (bars / 2);
-        const h = 10 + Math.max(0.06, level) * 52 * (0.45 + 0.55 * dist);
-        return (
-          <div key={i} style={{
-            width: 8, height: h, borderRadius: 4,
-            background: accent, opacity: 0.45 + level * 0.55,
-          }} />
-        );
-      })}
+      <div style={{
+        background: "#FFFFFF", color: INK, border: `5px solid ${INK}`,
+        borderRadius: 18, padding: "14px 26px", fontSize: 34, fontWeight: 900,
+        letterSpacing: 1, textTransform: "uppercase",
+        boxShadow: "0 10px 0 rgba(17,24,39,0.22)",
+      }}>
+        {text}
+      </div>
+      <svg width="90" height="85" style={{ marginLeft: 30, marginTop: -2 }}>
+        <path d="M 35 0 Q 20 45 6 76" stroke="#FFFFFF" strokeWidth="8" fill="none" strokeLinecap="round" />
+        <path d="M 35 0 Q 20 45 6 76" stroke={INK} strokeWidth="4" fill="none" strokeLinecap="round" />
+      </svg>
     </div>
   );
 }
 
-function KineticCaptions({ line, t, frame, fps, accent }) {
-  if (!line) return null;
-  const words = line.text.split(/\s+/).filter(Boolean);
-  const dur = Math.max(0.4, line.end - line.start);
-  const p = Math.min(0.999, Math.max(0, (t - line.start) / dur));
-  const activeIdx = Math.floor(p * words.length);
-  const chunkStart = Math.floor(activeIdx / 3) * 3;
-  const chunk = words.slice(chunkStart, chunkStart + 3);
-  const pop = spring({ frame: frame % 9, fps, config: { damping: 14, stiffness: 220 } });
+function RewindOverlay({ frame }) {
+  if (frame > 10) return null;
+  return (
+    <AbsoluteFill style={{
+      background: "repeating-linear-gradient(0deg, rgba(255,255,255,0.16) 0px, rgba(255,255,255,0.16) 4px, rgba(15,23,42,0.22) 4px, rgba(15,23,42,0.22) 10px)",
+      pointerEvents: "none",
+    }}>
+      <div style={{
+        position: "absolute", top: 90, left: 60,
+        background: "#111827", color: "#FFFFFF", border: "4px solid #FFF",
+        borderRadius: 12, padding: "10px 22px", fontSize: 34, fontWeight: 900,
+      }}>
+        {"<< REW"}
+      </div>
+    </AbsoluteFill>
+  );
+}
+
+// ---------------- 5. CRISP OUTLINED CAPTIONS ----------------
+function KineticCaptions({ line, localTime }) {
+  const words = (line.text || "").split(/\s+/).filter(Boolean);
+  if (!words.length) return null;
+  const dur = Math.max(0.4, (line.end ?? 2) - (line.start ?? 0));
+  const activeIdx = Math.min(words.length - 1, Math.floor((localTime / dur) * words.length));
+  const chunkStart = Math.floor(activeIdx / 4) * 4;
+  const chunk = words.slice(chunkStart, chunkStart + 4);
 
   return (
     <div style={{
-      position: "absolute", left: 60, right: 60, bottom: 300, textAlign: "center",
-      fontFamily: FONT, fontWeight: 900, fontSize: 78, lineHeight: 1.15, textTransform: "uppercase",
-      WebkitTextStroke: "14px #05070D", paintOrder: "stroke fill",
-      textShadow: "0 10px 24px rgba(0,0,0,0.65)",
-      transform: `scale(${0.94 + 0.06 * pop})`,
+      position: "absolute", left: 54, right: 54, bottom: 160,
+      display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "12px 24px",
     }}>
       {chunk.map((w, i) => {
-        const isHot = chunkStart + i === activeIdx;
+        const isActive = chunkStart + i === activeIdx;
         return (
-          <span key={i} style={{ color: isHot ? accent : "#FFFFFF", margin: "0 10px", display: "inline-block" }}>
+          <span key={chunkStart + i} style={{
+            fontSize: 64, fontWeight: 900, lineHeight: 1.15,
+            color: isActive ? "#FACC15" : "#FFFFFF",
+            WebkitTextStroke: "9px #111827",
+            paintOrder: "stroke fill",
+            textShadow: "0 6px 0 #111827, 0 12px 24px rgba(0,0,0,0.45)",
+            transform: isActive ? "scale(1.08)" : "scale(1)",
+            display: "inline-block",
+          }}>
             {w}
           </span>
         );
@@ -416,84 +527,85 @@ function KineticCaptions({ line, t, frame, fps, accent }) {
   );
 }
 
-export function MotionShort({ lines = [], durationSeconds = 30, title = "WHAT IF...", mouth = null }) {
+// ---------------- 6. MAIN COMPOSITION ----------------
+export const MotionShort = ({ lines = [], title = "ABSURD TRUE STORY", mouth = [] }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
+  const activeIdx = Math.max(0, lines.findIndex((l) => t >= l.start && t <= l.end));
+  const active = lines[activeIdx] || lines[lines.length - 1] || { text: "", start: 0, end: 2 };
+  const localTime = Math.max(0, t - (active.start ?? 0));
+  const localFrame = Math.round(localTime * fps);
+  const mouthOpen = mouth[frame] ?? 0;
 
-  let idx = 0;
-  for (let i = 0; i < lines.length; i++) {
-    if (t >= lines[i].start) idx = i;
-  }
-  const line = lines[idx] || lines[0];
-  const palette = PALETTES[line?.theme] || PALETTES.gold;
-  const Visual = VISUALS[line?.visual] || CounterVisual;
-  const lineStartFrame = Math.round((line?.start || 0) * fps);
-  const localFrame = Math.max(0, frame - lineStartFrame);
-  const lineDur = Math.max(0.5, (line?.end || 3) - (line?.start || 0));
-  const lineProgress = Math.min(1, Math.max(0, (t - (line?.start || 0)) / lineDur));
-  const totalProgress = Math.min(1, t / Math.max(1, durationSeconds));
+  const isHook = activeIdx === 0;
+  const isFinal = activeIdx === lines.length - 1 && lines.length > 2;
+  const shakeX = active.shake && localFrame < 12 ? Math.sin(localFrame * 2.4) * (12 - localFrame) : 0;
+  const shakeY = active.shake && localFrame < 12 ? Math.cos(localFrame * 2.9) * (9 - localFrame * 0.7) : 0;
+  const camOrigin = activeIdx % 2 === 1 ? "62% 56%" : "36% 58%";
+  const camScale = interpolate(localFrame, [0, 85], [1, 1.08], { extrapolateRight: "clamp" });
 
-  // Virtual 2.5D camera push + beat-entry slide + impact shake
-  const enter = spring({ frame: localFrame, fps, config: { damping: 15, stiffness: 160 } });
-  const enterY = (1 - enter) * 36;
-  const camZoom = (1 + lineProgress * 0.055) * (0.96 + 0.04 * enter);
-  const shakeK = line?.shake && localFrame < 10 ? (1 - localFrame / 10) : 0;
-  const shakeX = shakeK ? Math.sin(localFrame * 3.1) * 18 * shakeK : 0;
-  const shakeY = shakeK ? Math.cos(localFrame * 2.7) * 14 * shakeK : 0;
-  const flash = line?.shake && localFrame < 4 ? (1 - localFrame / 4) * 0.25 : 0;
-
-  const level = mouth ? (mouth[frame] || 0) : (0.35 + 0.35 * Math.abs(Math.sin(frame * 0.4)));
-  const orbX = 540 + Math.sin(frame * 0.03) * 180;
-  const orbY = 780 + Math.cos(frame * 0.025) * 140;
+  // Dynamic entrance + pose choreography for character and prop
+  const enterSpring = spring({ frame: localFrame, fps, config: { damping: 14, stiffness: 120 } });
+  const pose = active.character?.pose || "stand";
+  const baseCharX = pose === "point" ? 335 : pose === "panic" ? 260 + Math.sin(frame * 0.16) * 42 : 280;
+  const charX = interpolate(enterSpring, [0, 1], [120, baseCharX]);
+  const propX = interpolate(enterSpring, [0, 1], [920, 700]);
+  const propScale = 0.85 + 0.15 * enterSpring;
 
   return (
-    <AbsoluteFill style={{
-      background: `linear-gradient(170deg, ${palette.bg1} 0%, ${palette.bg2} 100%)`,
-      fontFamily: FONT, overflow: "hidden",
-    }}>
-      {/* Layer 1: Parallax grid + particles */}
-      <div style={{
-        position: "absolute", inset: -60, opacity: 0.08,
-        backgroundImage: "linear-gradient(rgba(255,255,255,0.25) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.25) 1px, transparent 1px)",
-        backgroundSize: "72px 72px",
-        transform: `translateY(${(frame * 1.3) % 72}px) scale(${1 + totalProgress * 0.05})`,
-      }} />
-      <div style={{
-        position: "absolute", left: orbX - 400, top: orbY - 400, width: 800, height: 800,
-        borderRadius: "50%", background: `radial-gradient(circle, ${palette.glow}38 0%, transparent 70%)`,
-        filter: "blur(32px)",
-      }} />
-      {/* Layer 2: Virtual 2.5D Camera stage */}
-      <div style={{
-        position: "absolute", inset: 0,
-        transform: `translate(${shakeX}px, ${shakeY + enterY}px) scale(${camZoom})`,
-        opacity: Math.min(1, enter * 1.4),
-      }}>
-        <div style={{
-          position: "absolute", left: 60, right: 60, top: 300, bottom: 600,
-          display: "flex", alignItems: "center", justifyContent: "center",
-        }}>
-          <Visual line={line || {}} progress={lineProgress} frame={localFrame} fps={fps} palette={palette} />
-        </div>
-      </div>
-      {/* Layer 3: Foreground UI (progress bar, hook title, waveform, captions, vignette) */}
-      <div style={{ position: "absolute", inset: 0, pointerEvents: "none", boxShadow: "inset 0 0 180px rgba(0,0,0,0.55)" }} />
-      {flash > 0 && <AbsoluteFill style={{ backgroundColor: `rgba(255,255,255,${flash})` }} />}
-      <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 10, background: "rgba(255,255,255,0.1)" }}>
-        <div style={{ width: `${totalProgress * 100}%`, height: "100%", background: palette.accent }} />
-      </div>
-      {t < 3.6 && (
-        <div style={{
-          position: "absolute", top: 100, left: 60, right: 60, textAlign: "center",
-          fontSize: 44, fontWeight: 900, color: "#FFFFFF", letterSpacing: 2,
-          opacity: t > 3.0 ? Math.max(0, 1 - (t - 3.0) / 0.6) : 1,
-        }}>
-          {title}
-        </div>
-      )}
-      <VoiceWaveform level={level} accent={palette.accent} />
-      <KineticCaptions line={line} t={t} frame={frame} fps={fps} accent={palette.accent} />
+    <AbsoluteFill style={{ fontFamily: FONT, overflow: "hidden", backgroundColor: "#0F172A" }}>
+      <AbsoluteFill style={{ transform: `translate(${shakeX}px, ${shakeY}px) scale(${camScale})`, transformOrigin: camOrigin }}>
+        <Backdrop kind={active.backdrop || "hills"} frame={frame} danger={active.theme === "danger"} />
+
+        {/* Stage: Prop + Cartoon Character grounded on horizon (y=1280) */}
+        <svg width="1080" height="1920" style={{ position: "absolute", inset: 0 }}>
+          <g transform={`translate(${propX}, 1080) scale(${propScale})`}>
+            <StoryProp prop={active.prop || "newspaper"} frame={frame} />
+          </g>
+          <g transform={`translate(${charX}, 1110) scale(1.45)`}>
+            <CartoonCharacter character={active.character} mouthOpen={mouthOpen} frame={frame} localFrame={localFrame} />
+          </g>
+        </svg>
+
+        {/* Top Hook Title or Year/Stat Badge */}
+        {isHook && (
+          <div style={{
+            position: "absolute", top: 110, left: 60, right: 60, textAlign: "center",
+            fontSize: 58, fontWeight: 900, color: "#FFFFFF", lineHeight: 1.1,
+            WebkitTextStroke: "4px #111827", textShadow: "0 8px 0 #111827",
+          }}>
+            {title}
+          </div>
+        )}
+
+        {!isHook && !isFinal && active.badge && (
+          <div style={{
+            position: "absolute", top: 120, left: "50%", transform: "translateX(-50%)",
+            background: "#111827", color: "#FACC15", border: "4px solid #FFFFFF",
+            borderRadius: 999, padding: "12px 30px", fontSize: 32, fontWeight: 900,
+            letterSpacing: 1.5, textTransform: "uppercase", boxShadow: "0 8px 20px rgba(0,0,0,0.35)",
+          }}>
+            {active.badge}
+          </div>
+        )}
+
+        {!isFinal && <CalloutLabel text={active.callout} frame={localFrame} fps={fps} />}
+
+        {isFinal && (
+          <div style={{
+            position: "absolute", top: 120, left: 70, right: 70,
+            background: "#FACC15", color: INK, border: `5px solid ${INK}`,
+            borderRadius: 24, padding: "22px 28px", textAlign: "center",
+            fontSize: 34, fontWeight: 900, boxShadow: "0 10px 0 #111827",
+          }}>
+            FOLLOW FOR A WEIRD TRUE STORY EVERY DAY
+          </div>
+        )}
+      </AbsoluteFill>
+
+      {active.rewind && <RewindOverlay frame={localFrame} />}
+      <KineticCaptions line={active} localTime={localTime} />
     </AbsoluteFill>
   );
-}
+};

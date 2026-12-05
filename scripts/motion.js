@@ -16,50 +16,61 @@ const { getNextTopic, peekNextTopic } = require("../services/motionTopics");
 const VOICE = { voice: process.env.TTS_VOICE_N || "en-US-AndrewMultilingualNeural", rate: "+16%", pitch: "+0Hz" };
 
 const DEMO = {
-  title: "A HAND GRABBED HIM BACK",
+  title: "WHEN PEPSI OWNED A NAVY",
   outputName: "motion_open_loop_demo.mp4",
   seo: {
-    title: "A Diver Reached Into a Sunken Ship... #shorts",
-    description: "Sixty hours underwater in pitch-black darkness—how Harrison Okene survived the impossible.\n\n#shorts #survival #truestory #ocean",
-    tags: ["harrison okene", "sunken ship survival", "true story", "shorts", "ocean mystery"],
+    title: "How Pepsi Briefly Owned the 6th Largest Navy #shorts",
+    description: "In 1989, the Soviet Union paid Pepsi in actual warships. Here's how a soda company built a navy.\n\n#shorts #history #truestory #absurdhistory",
+    tags: ["pepsi navy", "absurd history", "true story", "shorts", "weird history"],
   },
   lines: [
-    { speaker: "N", voice: VOICE, theme: "danger", visual: "radar", stat: "100 FT UNDERWATER", sfx: "boom", shake: true, text: "A rescue diver reached into a pitch-black sunken ship—and a freezing hand grabbed him back." },
-    { speaker: "N", voice: VOICE, theme: "cyan", visual: "clock", stat: "60 HOURS TRAPPED", sfx: "whoosh", text: "Sixty hours earlier, Harrison's tugboat flipped and sank to the ocean floor." },
-    { speaker: "N", voice: VOICE, theme: "danger", visual: "slash", stat: "ZERO ESCAPE", items: ["NO LIGHT", "NO FOOD", "SHARKS OUTSIDE"], sfx: "stinger", text: "He survived in a tiny four-foot air pocket—with freezing water rising to his chest." },
-    { speaker: "N", voice: VOICE, theme: "cyan", visual: "wave", stat: "OXYGEN RUNNING OUT", sfx: "whoosh", text: "Every breath turned the air toxic, and sharks circled just outside the door." },
-    { speaker: "N", voice: VOICE, theme: "danger", visual: "shockwave", stat: "ONE LAST CHANCE", sfx: "boom", shake: true, text: "When he heard divers outside, he swam into the dark and touched a helmet." },
-    { speaker: "N", voice: VOICE, theme: "emerald", visual: "finale", stat: "THE MIRACLE", headline: "SURVIVED 60 HOURS", sfx: "pop", text: "The diver thought he found a body—until that hand grabbed him back." },
+    { speaker: "N", voice: VOICE, backdrop: "ocean", prop: "warship", callout: "17 SUBMARINES", character: { outfit: "suit", emotion: "shocked", pose: "panic" }, sfx: "boom", shake: true, text: "In 1989, Pepsi owned seventeen submarines, a cruiser, and a destroyer—making a soda company the sixth largest navy on Earth." },
+    { speaker: "N", voice: VOICE, backdrop: "interior", prop: "soda_can", badge: "YEAR 1959", rewind: true, character: { outfit: "suit", emotion: "normal", pose: "stand" }, sfx: "whoosh", text: "Wait—how does a soft drink brand end up with warships? It started when the Soviet Union fell in love with Pepsi." },
+    { speaker: "N", voice: VOICE, backdrop: "interior", prop: "money", callout: "WORTHLESS CASH", theme: "danger", character: { outfit: "suit", emotion: "worried", pose: "stand" }, sfx: "stinger", text: "There was just one problem: Soviet money wasn't accepted anywhere outside the country." },
+    { speaker: "N", voice: VOICE, backdrop: "city", prop: "newspaper", badge: "VODKA TRADE", character: { outfit: "worker", emotion: "normal", pose: "point" }, sfx: "pop", text: "At first, they paid Pepsi in vodka—like trading your lunchbox snacks for homework answers." },
+    { speaker: "N", voice: VOICE, backdrop: "ocean", prop: "submarine", badge: "YEAR 1989", callout: "SOVIET FLEET", character: { outfit: "sailor", emotion: "shocked", pose: "jump" }, sfx: "boom", shake: true, text: "By 1989, Pepsi wanted billions more in syrup, so the Soviets handed over twenty real military vessels instead." },
+    { speaker: "N", voice: VOICE, backdrop: "ocean", prop: "trophy", callout: "SCRAP METAL", character: { outfit: "suit", emotion: "happy", pose: "cheer" }, sfx: "pop", text: "Pepsi sold the fleet for scrap metal—smartest deal ever or total madness? Comment below and follow for tomorrow's true story!" },
   ],
 };
 
 async function generatePlan(topic) {
   const { askGeminiJSON } = require("../services/geminiClient");
-  const system = `You write 50-58 second viral 2.5D animated YouTube Shorts / Instagram Reels for a channel specializing strictly in:
-- Absurd True Stories (bizarre real history, unbelievable true events, real-life twists — NEVER invent facts, numbers, or fake quotes).
+  const system = `You write 50-58 second viral 2.5D Illustrated Story Explainers for YouTube Shorts / Instagram Reels specializing strictly in:
+- Absurd True Stories (bizarre real history, unbelievable true events — NEVER invent facts, numbers, or fake quotes).
 
-Use the 2-SECOND OPEN-LOOP + RETENTION + CTA formula (10-12 lines, ~140-160 words total):
-1. Line 1 (0-2.5s): Start at the UNANSWERED CLIMAX / ABSURD RESULT so the viewer HAS to watch until the end (shake:true, sfx:"boom"). No "Hey guys" or slow intros.
-2. Line 2: Fast rewind ("Here's how it happened...", "In 1989...") setting the real year, place, and stakes.
-3. Lines 3-8: Escalating beats (8-14 words each, conversational spoken style, zero AI/corporate phrasing) — what went wrong, why it got worse, and ONE vivid everyday analogy.
-4. Line 9-10: The payoff that answers Line 1.
-5. Final Line (CTA): One quick binary comment question + specific reason to follow (never generic "follow for more" — e.g., "Smartest deal ever or total madness? Comment below and follow for tomorrow's absurd true story.").
+Use the 2-SECOND OPEN-LOOP + RETENTION + CTA formula (10-12 beats, ~125-145 words total — MUST stay under 58 seconds):
+1. Beat 1 (0-2.5s): Start at the UNANSWERED CLIMAX / ABSURD RESULT (shake:true, sfx:"boom"). No "Hey guys" or slow intros.
+2. Beat 2: Fast rewind ("Wait—how did...", "In 1989...") with rewind:true setting the real year, place, and stakes.
+3. Beats 3-11: Mix narrator ("N") beats with natural character lines ("A", "B", "C") or eerie/radio/robot offscreen lines ("V" with voiceOf:"C"|"robot"|"radio" and fx:"echo"|"robot"|"radio"). Vary line length naturally—short 3-word reactions OR 2-sentence beats, conversational spoken style, zero AI/corporate phrasing, plus ONE vivid everyday analogy. Use rewind:true whenever a plan fails and resets.
+4. Payoff: Resolves Beat 1.
+5. Final Beat (CTA): One quick binary comment question + specific reason to follow (never generic "follow for more").
 
-Return JSON:
+CRITICAL VISUAL MATCHING: Every beat's visuals MUST match what is being spoken in that exact beat!
+Return ONLY valid JSON:
 {
   "title": "SHORT CAPS HOOK TITLE (max 5 words)",
   "seoTitle": "Catchy YouTube Shorts title under 60 chars #shorts",
-  "description": "2-sentence description + hashtags",
+  "description": "2-sentence IG/YT caption + #shorts #history #truestory",
   "tags": ["tag1", "tag2", "tag3", "tag4", "tag5"],
   "lines": [
     {
-      "theme": "gold|danger|cyan|emerald",
-      "visual": "counter|slash|clock|earth|float|slam|crowd|jet|wave|radar|vault|brain|shockwave|finale",
-      "stat": "2-4 WORD STAT PILL",
-      "headline": "optional 2-3 word finale headline",
+      "speaker": "N|A|B|C|V",
+      "voiceOf": "only when speaker is V: C|robot|radio",
+      "fx": "only when speaker is V: echo|robot|radio",
+      "backdrop": "ocean|desert|city|hills|space|interior|night_room|night_street",
+      "prop": "warship|ship|submarine|soda_can|money|vault|plane|rocket|bird|emu|explosion|fire|tower|building|clock|dial|trophy|crown|newspaper|phone|window|door|ghost",
+      "callout": "2-3 WORD POINTER LABEL (optional, use on 4-6 key beats)",
+      "badge": "YEAR 1989 or 20,000 EMUS (optional top pill)",
+      "rewind": false,
+      "theme": "normal|danger",
+      "character": {
+        "outfit": "worker|sailor|soldier|scientist|pilot|suit|king|explorer",
+        "emotion": "normal|happy|shocked|worried|angry",
+        "pose": "stand|point|jump|cheer|panic"
+      },
       "sfx": "boom|whoosh|pop|stinger",
       "shake": false,
-      "text": "Punchy 8-14 word spoken line."
+      "text": "Natural spoken line or dialogue (vary length from 3 words to 2 sentences)."
     }
   ]
 }`;
@@ -73,7 +84,10 @@ Return JSON:
       description: data.description || `${topic}\n\n#shorts #facts`,
       tags: Array.isArray(data.tags) ? data.tags : ["shorts", "facts"],
     },
-    lines: (data.lines || []).map((l) => ({ speaker: "N", voice: VOICE, ...l })),
+    lines: (data.lines || []).map((l) => {
+      const spk = l.speaker || "N";
+      return spk === "N" ? { speaker: "N", voice: VOICE, ...l } : { speaker: spk, ...l };
+    }),
   };
 }
 
