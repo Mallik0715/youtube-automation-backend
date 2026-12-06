@@ -180,8 +180,8 @@ function autoPose(line, i) {
   if (line.pose) return line.pose;
   // An object pops up for this line: point at it (unless the moment is a big shock)
   if (line.prop && line.fx !== "shake") return "point";
-  // Narration: characters react quietly rather than gesturing as if talking
-  if (line.speaker === "N" && (line.emotion || "neutral") === "neutral") return i % 3 === 2 ? "hips" : "neutral";
+  // Narration: characters actively act out the story rather than standing stiffly
+  if (line.speaker === "N" && (line.emotion || "neutral") === "neutral") return ["point", "shrug", "hips"][i % 3];
   switch (line.emotion) {
     case "smug": return i % 2 ? "crossed" : "hips";
     case "surprised": return line.fx === "shake" ? "shock" : i % 2 ? "shrug" : "shock";
@@ -225,7 +225,7 @@ function shakeOffset(line, t, strength = 22) {
   return { x: Math.sin(k * 90) * amp, y: Math.cos(k * 70) * amp * 0.7 };
 }
 
-function Captions({ lines, t, frame, fps, words: perCaption = WORDS_PER_CAPTION }) {
+function Captions({ lines, t, frame, fps, words: perCaption = WORDS_PER_CAPTION, bottom = false }) {
   const line = lines.find(l => l.speaker !== "CARD" && !l.choice && t >= l.start && t <= l.end + 0.15);
   if (!line) return null;
 
@@ -275,12 +275,12 @@ function Captions({ lines, t, frame, fps, words: perCaption = WORDS_PER_CAPTION 
 
   return (
     <div style={{
-      position: "absolute", top: 430, left: 70, right: 70, textAlign: "center",
+      position: "absolute", top: bottom ? 1360 : 430, left: 70, right: 70, textAlign: "center",
       transform: `${tremble} scale(${0.75 + 0.25 * pop})`,
       fontFamily: FONT,
-      fontWeight: 900, fontSize: 108, lineHeight: 1.1, textTransform: "uppercase",
+      fontWeight: 900, fontSize: bottom ? 86 : 108, lineHeight: 1.1, textTransform: "uppercase",
       fontStyle: offscreen || line.via || line.thought ? "italic" : "normal",
-      WebkitTextStroke: "14px #000", paintOrder: "stroke fill",
+      WebkitTextStroke: bottom ? "11px #000" : "14px #000", paintOrder: "stroke fill",
       textShadow: offscreen ? `0 0 30px ${ghostColor}` : "0 8px 0 rgba(0,0,0,0.35)",
     }}>
       {label && (
@@ -794,7 +794,25 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
         }
         return <Prop name={line.prop} at={line.propAt ?? line.start} until={until} t={t} frame={frame} fps={fps} x={x} y={y} size={size} held={!!holdInfo} />;
       })()}
-      <Captions lines={lines} t={t} frame={frame} fps={fps} words={world3d ? 2 : WORDS_PER_CAPTION} />
+      <Captions lines={lines} t={t} frame={frame} fps={fps} words={world3d ? 2 : WORDS_PER_CAPTION} bottom={!!world3d} />
+      {world3d && line.speaker !== "CARD" && (() => {
+        const em = line.emotion;
+        const mark = em === "surprised" || em === "scared" || line.fx === "shake" ? "!" : (em === "worried" || em === "confused" || em === "dizzy" || /\?/.test(line.text || "")) ? "?" : null;
+        if (!mark) return null;
+        const pop = spring({ frame: Math.max(0, Math.round((t - line.start) * fps)), fps, config: { damping: 10, stiffness: 210 } });
+        const bg = mark === "!" ? "#F6C945" : "#FFFFFF";
+        return (
+          <div style={{
+            position: "absolute", top: 470, left: "50%",
+            transform: `translate(-50%, 0) scale(${pop})`,
+            width: 86, height: 86, borderRadius: "50%", backgroundColor: bg, border: "6px solid #241726",
+            boxShadow: "0 8px 0 rgba(36,23,38,0.28)", display: "flex", alignItems: "center", justifyContent: "center",
+            fontFamily: FONT, fontSize: 56, fontWeight: 900, color: "#241726",
+          }}>
+            {mark}
+          </div>
+        );
+      })()}
       {line.speaker === "CARD" && t <= line.end + 0.3 && <TitleCard line={line} t={t} frame={frame} fps={fps} />}
       {hook && line.speaker !== "CARD" && !(choiceLine && t >= choiceLine.start) && !(endCard && t >= endCard.start) && <HookBanner text={hook} frame={frame} fps={fps} />}
       {choiceLine && t >= choiceLine.start && <ChoiceCard line={choiceLine} t={t} frame={frame} fps={fps} />}

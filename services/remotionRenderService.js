@@ -157,15 +157,11 @@ async function renderSkit(timedDialogue, voicePath, voiceDuration, options = {})
 
   const args = ["-y", "-i", silentVideo, "-i", voicePath];
   let musicFilter;
-  const track = music ? pickMoodTrack(music) : pickMusicTrack();
-  if (track) {
+  const track = music === false || music === "none" ? null : typeof music === "string" ? (pickMoodTrack(music) || pickMusicTrack()) : pickMusicTrack();
+  if (track && music !== false && music !== "none") {
     console.log("🎵 Music:", path.basename(track));
     args.push("-stream_loop", "-1", "-i", track);
-    musicFilter = "[2:a]volume=0.12[music]";
-  } else if (music === "suspense") {
-    console.log("🎵 No tracks in assets/music/suspense - using generated suspense drone");
-    args.push("-f", "lavfi", "-i", GENERATED_SUSPENSE);
-    musicFilter = "[2:a]lowpass=f=900,volume=0.10[music]";
+    musicFilter = "[2:a]volume=0.10[music]";
   } else {
     args.push("-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo");
     musicFilter = "[2:a]anull[music]";

@@ -121,10 +121,9 @@ async function runSeries() {
   const timed = { scene: part.dialogue.scene, lines };
   fs.writeFileSync(path.join(workDir, "dialogue.json"), JSON.stringify({ series: part.seriesId, part: part.number, ...timed }, null, 2));
 
-  const { renderMotionSeries } = require("./services/motionRenderService");
   const outputName = `series_${part.seriesId}_part${part.number}.mp4`;
-  const video = await renderMotionSeries(timed, voicePath, duration, {
-    outputName, hook: part.hook, endCard: part.endCard, music: part.music,
+  const video = await renderSkit(timed, voicePath, duration, {
+    outputName, hook: part.hook, endCard: part.endCard, music: part.music, looks: part.looks,
   });
 
   if (IG_ONLY) {

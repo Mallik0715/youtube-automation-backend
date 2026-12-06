@@ -11,8 +11,9 @@ const SET_OF = {
   road: ["road", "fields"], highway: ["road", "fields"], desert: ["park", "desert"],
   street: ["street", "town"], village: ["street", "village"], gate: ["street", "village"], mall: ["street", "town"], city: ["street", "town"],
   park: ["park", "park"], forest: ["park", "forest"], camp: ["park", "forest"], cliff: ["park", "forest"],
-  island: ["park", "beach"], shore: ["park", "beach"], beach: ["park", "beach"], ocean: ["park", "beach"], sea: ["park", "beach"],
-  snow: ["park", "snow"], deck: ["park", "beach"],
+  island: ["park", "beach"], shore: ["park", "beach"], beach: ["park", "beach"], ocean: ["park", "ship"], sea: ["park", "ship"],
+  ship: ["park", "ship"], navy: ["park", "ship"], boat: ["park", "ship"], warship: ["park", "ship"], vessel: ["park", "ship"],
+  snow: ["park", "snow"], deck: ["park", "ship"],
   airplane: ["airplane", "sky"], plane: ["airplane", "sky"], sky: ["airplane", "sky"], flight: ["airplane", "sky"], airport: ["airplane", "sky"],
   volcano: ["volcano", "eruption"], lava: ["volcano", "eruption"],
   bedroom: ["room", "bedroom"], room: ["room", "bedroom"], home: ["room", "living"], kitchen: ["room", "kitchen"],
@@ -244,7 +245,7 @@ function buildPark(A, time, variant, details) {
   const groundM = variant === "snow" ? std("#f4f7fb", { roughness: 0.9 })
     : variant === "beach" || variant === "desert" ? pbr(A.textures.dirt, { w: 400, h: 400, tile: 4, color: variant === "desert" ? "#f0cf94" : "#f3dfb0" })
       : pbr(A.textures.leafy_grass, { w: 400, h: 400, tile: 3, color: "#a8cc78" });
-  root.add(ground(400, 400, groundM));
+  if (variant !== "ship") root.add(ground(400, 400, groundM));
   if (variant === "park") {
     const path = ground(3.2, 400, pbr(A.textures.dirt, { w: 3.2, h: 400, tile: 3, color: "#d9c29a" }), 0.006);
     path.rotation.z = Math.PI / 2; path.position.z = -0.6; root.add(path);
@@ -253,6 +254,35 @@ function buildPark(A, time, variant, details) {
   }
   let water = null;
   let crowd = [];
+  if (variant === "ship") {
+    water = oceanWater(800, 800);
+    water.root.position.set(0, -0.55, 0);
+    root.add(water.root);
+    // 3D wooden ship deck floating on the sea (warm oak planks, bulwark rails, mast, ropes, barrels)
+    const deckWood = std("#d29653", { roughness: 0.78 });
+    const darkWood = std("#8c582b", { roughness: 0.85 });
+    mesh(new THREE.BoxGeometry(11.6, 0.7, 7.6), darkWood, 0, -0.36, 0, root);
+    for (let i = -8; i <= 8; i++) {
+      mesh(new THREE.BoxGeometry(11.4, 0.06, 0.39), i % 2 ? std("#c48645", { roughness: 0.8 }) : deckWood, 0, 0.0, i * 0.42, root);
+    }
+    // Bulwark rails & posts
+    mesh(new THREE.BoxGeometry(11.6, 0.85, 0.22), darkWood, 0, 0.42, -3.7, root);
+    for (const px of [-5, -2.5, 0, 2.5, 5]) mesh(new THREE.BoxGeometry(0.18, 1.05, 0.26), darkWood, px, 0.52, -3.7, root);
+    mesh(new THREE.BoxGeometry(11.8, 0.14, 0.34), deckWood, 0, 1.05, -3.7, root);
+    // Main mast + spar + canvas sail + rigging lines
+    mesh(new THREE.CylinderGeometry(0.26, 0.34, 8.5, 12), darkWood, 0.3, 4.25, -2.2, root);
+    mesh(new THREE.CylinderGeometry(0.1, 0.12, 6.2, 10), darkWood, 0.3, 5.8, -2.0, root).rotation.z = Math.PI / 2;
+    mesh(new THREE.BoxGeometry(5.2, 3.2, 0.06), std("#f5efe2", { roughness: 0.9 }), 0.3, 4.2, -1.9, root);
+    const ropeMat = std("#5c4430", { roughness: 0.9 });
+    for (const rx of [-3.4, -2.0, 2.6, 4.0]) {
+      const rope = mesh(new THREE.CylinderGeometry(0.025, 0.025, 6.5, 6), ropeMat, (rx + 0.3) * 0.5, 3.2, -2.9, root);
+      rope.rotation.z = Math.atan2(rx - 0.3, 6.0);
+    }
+    if (A.models.barrel_03) {
+      root.add(cloneModel(A.models.barrel_03, { height: 0.85, x: -3.2, z: -2.5 }));
+      root.add(cloneModel(A.models.barrel_03, { height: 0.85, x: 2.9, z: -2.4 }));
+    }
+  }
   if (variant === "beach") {
     water = oceanWater(800, 300);
     water.root.position.set(0, 0.42, -156);
@@ -269,7 +299,7 @@ function buildPark(A, time, variant, details) {
       { x: -9.0, y: 0, z: -3.0, dir: 1, speed: 0.8 },
     ];
   }
-  const nTrees = { park: 9, forest: 26, beach: 0, snow: 8, desert: 0 }[variant] ?? 8;
+  const nTrees = { park: 9, forest: 26, beach: 0, ship: 0, snow: 8, desert: 0 }[variant] ?? 8;
   for (let i = 0; i < nTrees; i++) {
     const a = hash(i * 2.3) * Math.PI * 1.2 + Math.PI * 0.9, r = (variant === "forest" ? 7 : 10) + hash(i * 4.1) * 35;
     const t = tree(30 + i, 7 + hash(i * 6.2) * 6, { leaf: variant === "snow" ? "#e6eef2" : variant === "forest" ? "#3d7027" : "#4f8f2f" });
@@ -277,7 +307,7 @@ function buildPark(A, time, variant, details) {
     if (t.position.z > -3 && Math.abs(t.position.x) < 8) continue;
     root.add(t);
   }
-  if (variant !== "desert" && variant !== "snow") {
+  if (variant !== "desert" && variant !== "snow" && variant !== "ship") {
     for (let i = 0; i < 10; i++) { const b = bush(60 + i, 0.6 + hash(i) * 0.6, "#4f7f2c"); b.position.set(-14 + i * 3.1, 0, -6 - hash(i * 3) * 6); root.add(b); }
     root.add(grassField(A.models.grass_medium_01, [-20, 20, -14, 10], 420, (p) => Math.abs(p.z + 0.6) < 1.8 && variant === "park", 5));
     if (A.models.fern_02) for (let i = 0; i < 6; i++) root.add(cloneModel(A.models.fern_02, { height: 0.7, x: -9 + i * 3.4, z: -4.5 - hash(i) * 2 }));

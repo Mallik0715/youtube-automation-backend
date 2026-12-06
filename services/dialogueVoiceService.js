@@ -14,8 +14,8 @@ const VOICES = {
   D: { voice: "en-GB-RyanNeural", rate: "+8%", pitch: "-12Hz" },                                          // Bruno
   E: { voice: "en-US-AvaMultilingualNeural", rate: "+10%", pitch: "+0Hz" },                               // Zara
   F: { voice: "en-GB-ThomasNeural", rate: "+6%", pitch: "-4Hz" },                                         // Victor
-  // Storyteller for narrated series (narrated series recast Max with series.voices so he doesn't sound like this): warm, calm, a touch deeper than Max
-  N: { voice: process.env.TTS_VOICE_N || "en-US-AndrewMultilingualNeural", rate: "+6%", pitch: "-3Hz" },
+  // Storyteller for narrated series & true stories: crisp British documentary narrator
+  N: { voice: process.env.TTS_VOICE_N || "en-GB-RyanNeural", rate: "+10%", pitch: "+0Hz" },
   child: { voice: "en-US-AnaNeural", rate: "-25%", pitch: "-4Hz" },                                       // creepy child whisper
   radio: { voice: "en-US-RogerNeural", rate: "+0%", pitch: "-2Hz" },                                      // old radio broadcast
   robot: { voice: "en-US-EmmaMultilingualNeural", rate: "+5%", pitch: "-6Hz" },                           // app / AI voice
@@ -23,10 +23,9 @@ const VOICES = {
 
 // Backup engine: Kokoro (open-source, runs on this machine - scripts/kokoro_tts.py). Only used when
 // edge-tts is unreachable, and then for the WHOLE part, so a video never mixes two engines.
-// One voice for every line: am_michael, a deep, calm storyteller. Sped up to match the edge-tts
-// narrator's pace (~2.9 words/s). Ghost / radio / app lines still get their sound effects.
-const KOKORO_VOICE = process.env.KOKORO_VOICE || "am_michael";
-const KOKORO_SPEED = 1.15;
+// Default backup narrator: bm_george (crisp British male storyteller).
+const KOKORO_VOICE = process.env.KOKORO_VOICE || "bm_george";
+const KOKORO_SPEED = 1.18;
 // On a PC, Kokoro lives in .kokoro-venv/ (it needs Python 3.12); on GitHub it's installed in the runner's Python
 const LOCAL_KOKORO = [".kokoro-venv/Scripts/python.exe", ".kokoro-venv/bin/python"]
   .map(p => path.join(__dirname, "..", p)).find(p => fs.existsSync(p));

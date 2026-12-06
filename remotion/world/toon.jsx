@@ -204,6 +204,8 @@ const EMOTION_MAP = {
   neutral: "neutral",
   happy: "smile_closed",
   worried: "nervous",
+  confused: "confused",
+  dizzy: "confused",
   surprised: "shock",
   smug: "smile",
   angry: "stern",
@@ -218,6 +220,7 @@ const FACE = {
   grin: { eye: ["happy", "happy"], brow: [-3, -3], mouth: "grin" },
   laugh: { eye: ["squeeze", "squeeze"], brow: [-4, -4], mouth: "laugh" },
   nervous: { eye: ["small", "small"], brow: [-3, 2], mouth: "wave" },
+  confused: { eye: ["spiral", "spiral"], brow: [-4, 3], mouth: "wave" },
   shock: { eye: ["shock", "shock"], brow: [-7, -6], mouth: "O" },
   relief: { eye: ["happy", "happy"], brow: [-2, 1], mouth: "smileWide" },
   pained: { eye: ["squeeze", "lid"], brow: [-3, 2], mouth: "teeth" },
@@ -239,6 +242,16 @@ const eye = (p, kind, x, ey, u, side, look, skin, creepy = false) => {
     case "happy": p.arc(x, ey + 3 * u, 8 * u, 6 * u, 200, 340, lw, ink); break;
     case "dash": p.stroke([[x - 8.5 * u, ey], [x + 8.5 * u, ey]], lw, ink); break;
     case "squeeze": p.stroke([[x + 6 * u * side, ey - 5 * u], [x - 6 * u * side, ey], [x + 6 * u * side, ey + 5 * u]], lw, ink); break;
+    case "spiral": {
+      const pts = [];
+      for (let i = 0; i <= 26; i++) {
+        const a = (i / 26) * Math.PI * 3.6;
+        const r = (i / 26) * 9.5 * u;
+        pts.push([x + Math.cos(a) * r, ey + Math.sin(a) * r]);
+      }
+      p.stroke(pts, 2.5 * u, ink);
+      break;
+    }
     case "shock": case "shockHalf":
       p.ell(x, ey, 11 * u, 11 * u, WHITE, 2.6 * u); p.dot(lx - side * 1.5 * u, ey + 1.5 * u, 3 * u, ink);
       if (kind === "shockHalf") { p.ell(x, ey, 11 * u, 11 * u, skin, 0, 180, 360); p.stroke([[x - 11 * u, ey], [x + 11 * u, ey]], 2.6 * u); }
@@ -310,7 +323,7 @@ const faceFront = (p, cx, cy, W, expr, facing, look, lid, brim, skin, moustache,
       taper(p, [mx + s * 1.5 * u, cy + 12.5 * u], [mx + s * 15 * u, cy + 15 * u], 4.5 * u, 1.6 * u, moustache);
     }
   }
-  if (expr === "nervous") p.ell(cx + 40 * u * (facing || 1), cy - 22 * u, 3 * u, 5 * u, "#9fd4ff", 2 * u);
+  if (expr === "nervous" || expr === "confused") p.ell(cx + 40 * u * (facing || 1), cy - 22 * u, 3 * u, 5 * u, "#9fd4ff", 2 * u);
 };
 
 const hatOn = (p, o, hp, H, cx, hc, light, seed, facing) => {
