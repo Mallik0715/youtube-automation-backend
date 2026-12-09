@@ -1,0 +1,253 @@
+{
+  "id": "fact-titanic-compartments",
+  "kind": "fact",
+  "title": "Why the Unsinkable Titanic Sank",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover the engineering flaw that sank the Titanic in April 1912 after hitting an iceberg.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#titanic",
+    "#history",
+    "#shipwreck"
+  ],
+  "tags": [
+    "why titanic sank",
+    "titanic story",
+    "rms titanic",
+    "unsinkable ship",
+    "titanic iceberg"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Captain",
+      "role": "Ship captain",
+      "look": {
+        "age": "elder",
+        "gender": "male",
+        "build": "average",
+        "skin": "pale",
+        "hair": "short",
+        "hairColor": "white",
+        "top": "uniform",
+        "topColor": "navy",
+        "bottom": "pants",
+        "bottomColor": "navy",
+        "extras": [
+          "beard"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Engineer",
+      "role": "Ship engineer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "sidepart",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "black",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Captain",
+    "B": "Engineer"
+  },
+  "looks": {
+    "A": {
+      "name": "Captain",
+      "custom": true,
+      "size": 0.96,
+      "headScale": 1,
+      "stoop": 4,
+      "build": "average",
+      "skin": "#F8DCC8",
+      "hair": "#ECECEC",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#2B3A67",
+      "shirtDark": "#222d50",
+      "sleeve": "#2B3A67",
+      "pants": "#2B3A67",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#1c2643",
+      "overalls": "#2B3A67",
+      "accent": "#2B3A67",
+      "top": "uniform",
+      "bottom": "pants",
+      "tie": true,
+      "glasses": false,
+      "beard": true,
+      "mustache": true,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": true,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Engineer",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "sidepart",
+      "hairPath": null,
+      "shirt": "#1E1E22",
+      "shirtDark": "#17171b",
+      "sleeve": "#1E1E22",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#141416",
+      "overalls": "#1E1E22",
+      "accent": "#1E1E22",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "Why the Unsinkable Titanic Sank",
+      "hook": "The Titanic was called practically *unsinkable*",
+      "segments": [
+        {
+          "scene": "deck",
+          "night": true,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "The Titanic was called practically *unsinkable*.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In April 1912, the RMS Titanic set sail from Southampton to New York.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Its hull was divided into sixteen watertight compartments.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "It could stay afloat with the first four compartments flooded.",
+              "emotion": "happy",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "But late on April 14, it scraped an iceberg along its right side.",
+              "emotion": "scared",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The damage opened the first five or six compartments to the sea.",
+              "emotion": "worried",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "That opened too many compartments for the ship to survive.",
+              "emotion": "scared",
+              "fx": "shake",
+              "focus": "A",
+              "sfx": "boom"
+            }
+          ]
+        },
+        {
+          "scene": "kitchen",
+          "night": false,
+          "cast": [
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "The walls between compartments did not go all the way up.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "It worked like an ice cube tray.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Water poured into one cup, spilling over the top into the next as the bow sank.",
+              "emotion": "worried",
+              "focus": "B"
+            }
+          ]
+        },
+        {
+          "scene": "deck",
+          "night": true,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "The ship sank about two hours and forty minutes after hitting the iceberg, early on April 15.",
+              "emotion": "scared",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It carried lifeboats for only about half of the people on board.",
+              "emotion": "crying",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "More than 1,500 people died on the practically unsinkable voyage.",
+              "emotion": "crying",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

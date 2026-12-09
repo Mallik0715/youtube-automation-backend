@@ -1,0 +1,240 @@
+{
+  "id": "fact-citicorp-crisis",
+  "kind": "fact",
+  "title": "The Skyscraper That Almost Toppled",
+  "interactive": false,
+  "branching": false,
+  "description": "In 1978, structural engineer William LeMessurier discovered a fatal flaw in New York's 59-storey Citicorp Center that could have brought it down.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#architecture",
+    "#engineering",
+    "#history"
+  ],
+  "tags": [
+    "citicorp center secret flaw",
+    "william lemessurier story",
+    "nyc skyscraper collapse defect",
+    "engineering mistake history",
+    "citicorp center 1978 hurricane ella"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "William LeMessurier",
+      "role": "Structural Engineer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "grey",
+        "top": "suit",
+        "topColor": "grey",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": [
+          "glasses"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Building Owner",
+      "role": "Citicorp Representative",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "broad",
+        "skin": "light",
+        "hair": "sidepart",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "navy",
+        "bottom": "pants",
+        "bottomColor": "navy",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "William LeMessurier",
+    "B": "Building Owner"
+  },
+  "looks": {
+    "A": {
+      "name": "William LeMessurier",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#B9BCC4",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#8A9099",
+      "shirtDark": "#6c7077",
+      "sleeve": "#8A9099",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#5a5e63",
+      "overalls": "#8A9099",
+      "accent": "#8A9099",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Building Owner",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "broad",
+      "skin": "#EDC09A",
+      "hair": "#5A341A",
+      "hairStyle": "sidepart",
+      "hairPath": null,
+      "shirt": "#2B3A67",
+      "shirtDark": "#222d50",
+      "sleeve": "#2B3A67",
+      "pants": "#2B3A67",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#1c2643",
+      "overalls": "#2B3A67",
+      "accent": "#2B3A67",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Skyscraper That Almost Toppled",
+      "hook": "New York's Citicorp Center was *one storm away* from collapsing.",
+      "segments": [
+        {
+          "scene": "office",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Finished in 1977, New York's 59-storey Citicorp Center was *one storm away* from collapsing.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Because a church owned the corner, four giant columns were placed at the middle of each side.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Imagine a table standing on legs under the middle of each side instead of corners.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "To save money, steel joints were bolted instead of welded.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In 1978, a student's question made structural engineer William LeMessurier check his maths.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Diagonal winds hitting the corners put far more strain on the joints than planned.",
+              "emotion": "scared",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "A strong enough storm could have toppled the tower.",
+              "emotion": "scared",
+              "fx": "shake",
+              "focus": "A",
+              "sfx": "boom"
+            }
+          ]
+        },
+        {
+          "scene": "meeting",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "He told the owners himself.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "workshop",
+          "night": true,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Welders worked secretly every night adding thick steel plates over joints, while offices stayed open by day.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Hurricane Ella came toward New York that September, but turned out to sea.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The repair was finished, staying secret for nearly 20 years until a magazine revealed it in 1995.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

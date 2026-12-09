@@ -1,0 +1,234 @@
+{
+  "id": "fact-hoover-dam-concrete",
+  "kind": "fact",
+  "title": "The 125-Year Cooling Dam",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how engineers solved a massive heat problem when building the Hoover Dam in the 1930s.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#hooverdam",
+    "#engineering",
+    "#history"
+  ],
+  "tags": [
+    "hoover dam",
+    "engineering history",
+    "colorado river",
+    "concrete cooling",
+    "1930s history"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Chief Engineer",
+      "role": "Dam Engineer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "brown",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": [
+          "glasses"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Construction Worker",
+      "role": "Dam Builder",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "broad",
+        "skin": "tan",
+        "hair": "buzz",
+        "hairColor": "black",
+        "top": "shirt",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "blue",
+        "extras": [
+          "cap"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Chief Engineer",
+    "B": "Construction Worker"
+  },
+  "looks": {
+    "A": {
+      "name": "Chief Engineer",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#5A341A",
+      "shirtDark": "#462914",
+      "sleeve": "#5A341A",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#3b2211",
+      "overalls": "#8A9099",
+      "accent": "#5A341A",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Construction Worker",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "broad",
+      "skin": "#D9A27A",
+      "hair": "#1F1A17",
+      "hairStyle": "buzz",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#3E6FB0",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#3E6FB0",
+      "accent": "#3E6FB0",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": "#2b4e7b",
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The 125-Year Cooling Dam",
+      "hook": "This dam would have taken *125 years* to cool",
+      "segments": [
+        {
+          "scene": "office",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In the 1930s, engineers worked out their dam could take *125 years* to cool.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The Hoover Dam was being built on the Colorado River.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Concrete gives off heat as it sets.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Engineers calculated what would happen if poured as one solid block.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It would have taken about 125 years to cool down.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "And as it cooled, the giant dam would have cracked.",
+              "emotion": "scared",
+              "fx": "shake",
+              "focus": "A",
+              "sfx": "boom"
+            }
+          ]
+        },
+        {
+          "scene": "workshop",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "So engineers came up with a clever new plan.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "They poured the concrete in separate blocks instead.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Then they ran cold water through pipes inside the concrete to cool it.",
+              "emotion": "happy",
+              "focus": "B",
+              "sfx": "whoosh"
+            },
+            {
+              "speaker": "N",
+              "text": "This kept the structure from cracking.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Because of this, the dam was finished ahead of schedule in 1936.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

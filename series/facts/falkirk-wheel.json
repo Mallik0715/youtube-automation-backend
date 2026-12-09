@@ -1,0 +1,230 @@
+{
+  "id": "fact-falkirk-wheel",
+  "kind": "fact",
+  "title": "The Boat Lift Powered Like a Kettle",
+  "interactive": false,
+  "branching": false,
+  "description": "Discover how Scotland's Falkirk Wheel lifts massive boats 24 metres using only enough energy to boil a few kettles.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#engineering",
+    "#scotland",
+    "#falkirkwheel"
+  ],
+  "tags": [
+    "falkirk wheel",
+    "rotating boat lift",
+    "scotland engineering",
+    "how boat lift works",
+    "physics explainer"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Ian",
+      "role": "Tourist",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "jacket",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": []
+      }
+    },
+    {
+      "code": "B",
+      "name": "Fiona",
+      "role": "Boat Captain",
+      "look": {
+        "age": "adult",
+        "gender": "female",
+        "build": "average",
+        "skin": "fair",
+        "hair": "ponytail",
+        "hairColor": "blonde",
+        "top": "sweater",
+        "topColor": "yellow",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Ian",
+    "B": "Fiona"
+  },
+  "looks": {
+    "A": {
+      "name": "Ian",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#8A9099",
+      "accent": "#3E6FB0",
+      "top": "jacket",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Fiona",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#E2BC5C",
+      "hairStyle": "ponytail",
+      "hairPath": null,
+      "shirt": "#F2B83E",
+      "shirtDark": "#bd9030",
+      "sleeve": "#F2B83E",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d7828",
+      "overalls": "#1E1E22",
+      "accent": "#F2B83E",
+      "top": "sweater",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Boat Lift Powered Like a Kettle",
+      "hook": "Lifting boats 24m using *kettle power*?",
+      "segments": [
+        {
+          "scene": "deck",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In 2002, Scotland opened the Falkirk Wheel to solve a major problem.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It is the world's only rotating boat lift.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It connects two canals that sit about twenty-four metres apart in height.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "A long flight of locks had been filled in decades before.",
+              "emotion": "worried",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Boats float into a water-filled gondola.",
+              "emotion": "neutral",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "park",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "And the giant wheel turns to carry them up or down!",
+              "emotion": "surprised",
+              "fx": "shake",
+              "focus": "A",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "Here is the trick: a floating boat pushes out exactly its own weight of water.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "This means both gondolas always weigh the exact same, with or without boats.",
+              "emotion": "happy",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "So the wheel stays balanced, just like a perfectly balanced seesaw.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Because the wheel stays balanced, turning it takes very little energy.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It carries boats while using only about as much energy as boiling a few kettles!",
+              "emotion": "surprised",
+              "focus": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

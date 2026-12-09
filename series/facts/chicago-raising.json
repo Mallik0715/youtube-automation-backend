@@ -1,0 +1,246 @@
+{
+  "id": "fact-chicago-raising",
+  "kind": "fact",
+  "title": "The City That Jacked Itself Up",
+  "interactive": false,
+  "branching": false,
+  "description": "In the 1850s, Chicago raised its entire downtown area by several feet to fix its swampy streets and build sewers.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#chicago",
+    "#engineering"
+  ],
+  "tags": [
+    "chicago history",
+    "raising of chicago",
+    "george pullman",
+    "1850s history",
+    "crazy engineering"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "George Pullman",
+      "role": "Contractor",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "black",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": [
+          "moustache"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Worker",
+      "role": "Jackscrew worker",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "broad",
+        "skin": "tan",
+        "hair": "buzz",
+        "hairColor": "black",
+        "top": "shirt",
+        "topColor": "brown",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "George Pullman",
+    "B": "Worker"
+  },
+  "looks": {
+    "A": {
+      "name": "George Pullman",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#1E1E22",
+      "shirtDark": "#17171b",
+      "sleeve": "#1E1E22",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#141416",
+      "overalls": "#1E1E22",
+      "accent": "#1E1E22",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": true,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Worker",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "broad",
+      "skin": "#D9A27A",
+      "hair": "#1F1A17",
+      "hairStyle": "buzz",
+      "hairPath": null,
+      "shirt": "#5A341A",
+      "shirtDark": "#462914",
+      "sleeve": "#5A341A",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#3b2211",
+      "overalls": "#8A9099",
+      "accent": "#5A341A",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The City That Jacked Itself Up",
+      "hook": "Chicago once *jacked up* its own buildings",
+      "segments": [
+        {
+          "scene": "street",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Chicago once *jacked up* its own buildings, with people still inside.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In the 1850s, Chicago was built on flat, swampy ground barely above Lake Michigan.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The streets turned into deep mud.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "There was no slope for sewers underneath.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "So the city decided to raise its streets by several feet.",
+              "emotion": "happy",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Instead of tearing buildings down, owners chose to lift them.",
+              "emotion": "surprised",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "basement",
+          "night": false,
+          "cast": [
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "They placed jackscrews underneath the buildings.",
+              "emotion": "worried",
+              "fx": "shake",
+              "focus": "B",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "Think of lifting an entire house with car jacks, one tiny turn at a time.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Teams of hundreds of workers turned jackscrews all at once on a signal.",
+              "emotion": "happy",
+              "focus": "B",
+              "sfx": "whoosh"
+            }
+          ]
+        },
+        {
+          "scene": "street",
+          "night": false,
+          "cast": [
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "They raised big brick hotels while people kept using them.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "A young George Pullman made his name doing this work.",
+              "emotion": "smug",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He later became famous for railway sleeping cars, after jacking up Chicago.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "id": "fact-taipei-101-damper",
+  "kind": "fact",
+  "title": "The 660-Ton Ball Inside Taipei 101",
+  "interactive": false,
+  "branching": false,
+  "description": "Learn how Taipei 101 uses a massive 660-tonne tuned mass damper to survive typhoons and earthquakes.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#taipei101",
+    "#engineering",
+    "#taiwan"
+  ],
+  "tags": [
+    "taipei 101 ball",
+    "tuned mass damper",
+    "typhoon soudelor",
+    "damper babies",
+    "taiwan skyscraper"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Chen",
+      "role": "Visitor",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "short",
+        "hairColor": "black",
+        "top": "jacket",
+        "topColor": "blue",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": []
+      }
+    },
+    {
+      "code": "B",
+      "name": "Lin",
+      "role": "Guide",
+      "look": {
+        "age": "adult",
+        "gender": "female",
+        "build": "average",
+        "skin": "fair",
+        "hair": "ponytail",
+        "hairColor": "black",
+        "top": "shirt",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": [
+          "glasses"
+        ]
+      }
+    }
+  ],
+  "names": {
+    "A": "Chen",
+    "B": "Lin"
+  },
+  "looks": {
+    "A": {
+      "name": "Chen",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#1F1A17",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#1E1E22",
+      "accent": "#3E6FB0",
+      "top": "jacket",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Lin",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#F4CFAE",
+      "hair": "#1F1A17",
+      "hairStyle": "ponytail",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#8A9099",
+      "accent": "#F2F2F2",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The 660-Ton Ball Inside Taipei 101",
+      "hook": "Inside this skyscraper hangs a *giant* steel ball",
+      "segments": [
+        {
+          "scene": "street",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Inside this skyscraper hangs a *giant* 660-tonne ball.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In 2004, Taipei 101 opened in Taiwan at 508 metres tall.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It was the tallest building in the world until 2010.",
+              "emotion": "happy",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "But Taiwan gets typhoons and earthquakes.",
+              "emotion": "worried",
+              "focus": "A",
+              "sfx": "whoosh"
+            }
+          ]
+        },
+        {
+          "scene": "museum",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "So between the 87th and 92nd floors hangs a massive steel ball.",
+              "emotion": "surprised",
+              "fx": "shake",
+              "focus": "B",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "This is the tuned mass damper.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "When wind or an earthquake pushes the tower one way, the ball swings the other way.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "This movement calms the sway.",
+              "emotion": "relieved",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "It works like holding a full cup steady on a bus by moving against the bump.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "In 2015, during Typhoon Soudelor, the ball swung about one metre.",
+              "emotion": "scared",
+              "focus": "A",
+              "sfx": "stinger"
+            },
+            {
+              "speaker": "N",
+              "text": "That was its biggest movement recorded at the time.",
+              "emotion": "surprised",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Today, visitors can see it, and it even has cartoon mascots called the Damper Babies.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

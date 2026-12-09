@@ -50,11 +50,6 @@
   "facts": "A lightning bolt heats the surrounding air to around 30,000 Kelvin (five times hotter than the surface of the Sun) in microseconds. The superheated air expands explosively, creating a shockwave of thunder loud enough to rupture eardrums and throw a person back."
  },
  {
-  "id": "what-if-fall-in-volcano",
-  "title": "What if you fell into an active volcano",
-  "facts": "Lava is molten rock with a density around 2.5 to 3 times greater than water and high viscosity. A human body is mostly water and much less dense, so you would not sink like in a movie—you would stay on the surface and rapidly burn from radiant heat even before touching it."
- },
- {
   "id": "what-if-insects-vanished",
   "title": "What if all insects disappeared tomorrow",
   "facts": "Insects pollinate roughly 80% of flowering plants and many major food crops. Without insects, birds, frogs, and freshwater fish lose their main food source, and dead plants and animal waste stop decomposing efficiently."
@@ -140,6 +135,81 @@
   "facts": "22 May 2010. Programmer Laszlo Hanyecz in Florida offered 10,000 bitcoin on an online forum for two pizzas. Someone accepted and had two pizzas from Papa John's delivered to him. It is thought to be the first time bitcoin bought a real thing. At the time the bitcoin was worth about 41 dollars. Years later those 10,000 bitcoin were worth hundreds of millions of dollars. 22 May is now celebrated as Bitcoin Pizza Day."
  },
  {
+  "id": "citicorp-crisis",
+  "title": "The skyscraper that could have blown over",
+  "facts": "New York, Citicorp Center, finished in 1977, 59 storeys. A church owned the corner of the plot, so the tower stands on four giant columns placed at the middle of each side instead of the corners. In 1978 a student's question made the structural engineer, William LeMessurier, check his maths again. He found that the steel joints had been bolted instead of welded to save money, and that winds hitting the corners diagonally put far more strain on them than planned. A strong enough storm could have toppled the tower. He told the owners himself. Welders worked secretly every night, adding thick steel plates over the joints, while offices stayed open during the day. Hurricane Ella came toward New York that September but turned out to sea. The repair was finished, and the story stayed secret for nearly 20 years until a magazine revealed it in 1995. Analogy: a table standing on legs under the middle of each side instead of the corners."
+ },
+ {
+  "id": "abu-simbel",
+  "title": "The temple they cut up and moved uphill",
+  "facts": "Egypt, the 1960s. The new Aswan High Dam would create a huge lake that would drown the Abu Simbel temples, carved into a cliff for Pharaoh Ramesses II more than 3,000 years ago, with four giant seated statues at the entrance. Countries around the world helped through UNESCO. From 1964 to 1968 engineers sawed the temples into more than 1,000 huge blocks, many weighing about 20 tonnes, numbered every one, lifted them with cranes and rebuilt them about 65 metres higher and about 200 metres back from the river, inside an artificial hill. Twice a year sunlight still reaches deep inside the temple to light up the statues, as it was designed to. Analogy: taking a giant jigsaw puzzle apart and putting it back together on a shelf above the flood."
+ },
+ {
+  "id": "chicago-raising",
+  "title": "The city that jacked itself up",
+  "facts": "Chicago, the 1850s and 1860s. The city was built on flat, swampy ground barely above Lake Michigan, so the streets turned to deep mud and there was no slope for sewers. The city decided to raise its streets by several feet and build sewers underneath. Instead of tearing buildings down, owners lifted them. Teams of hundreds of workers turned jackscrews placed under a building, all a little at a time on a signal, raising even big brick hotels while people kept using them. A young George Pullman, who later became famous for railway sleeping cars, made his name doing this work. Analogy: lifting a whole house with car jacks, one tiny turn at a time."
+ },
+ {
+  "id": "taipei-101-damper",
+  "title": "The giant ball that holds up a skyscraper",
+  "facts": "Taipei 101 in Taiwan, opened in 2004, 508 metres tall, was the tallest building in the world until 2010. Taiwan gets typhoons and earthquakes. Near the top, between the 87th and 92nd floors, hangs a steel ball weighing about 660 tonnes, the tuned mass damper. When wind or an earthquake pushes the tower one way, the huge ball swings the other way and calms the sway. In 2015, during Typhoon Soudelor, the ball swung about one metre, its biggest movement recorded at the time. Visitors can see it, and it even has cartoon mascots called the Damper Babies. Analogy: holding a full cup steady on a bus by moving against the bump."
+ },
+ {
+  "id": "millennium-bridge",
+  "title": "The bridge that wobbled when people walked",
+  "facts": "10 June 2000, London's new Millennium Bridge over the Thames opened. Thousands crossed and it began to sway sideways. As it swayed, walkers changed their steps to keep balance, all in time with the sway, which pushed it even more. It closed after two days and was nicknamed the Wobbly Bridge. Engineers fitted dampers, like shock absorbers, and it reopened in 2002 and has not wobbled since."
+ },
+ {
+  "id": "hoover-dam-concrete",
+  "title": "The dam that would take 125 years to cool",
+  "facts": "Hoover Dam, built in the 1930s on the Colorado River. Concrete gives off heat as it sets. Engineers calculated that if it had been poured as one solid block, it would have taken about 125 years to cool, and would have cracked. So they poured it in separate blocks and ran cold water through pipes inside the concrete to cool it. The dam was finished ahead of schedule in 1936."
+ },
+ {
+  "id": "brooklyn-caissons",
+  "title": "The bridge that left its engineer paralysed",
+  "facts": "New York, building the Brooklyn Bridge, finished in 1883. To build the tower foundations, workers went down into caissons: enormous upside-down wooden boxes sunk to the bottom of the East River and filled with compressed air to keep the water out. They dug away the riverbed by candle and gas light while the boxes sank deeper. Coming back up to normal air too fast made many workers seriously ill with what was called caisson disease, now known as the bends. The chief engineer, Washington Roebling, got it himself and was left too ill to visit the site. He watched the work through a telescope from his window, and his wife, Emily Warren Roebling, carried his instructions to the engineers. When the bridge opened, Emily was the first person to cross it. Analogy: opening a fizzy drink too fast."
+ },
+ {
+  "id": "titanic-compartments",
+  "title": "Why the unsinkable ship sank",
+  "facts": "April 1912, the RMS Titanic on its first voyage from Southampton to New York. Its hull was divided into 16 watertight compartments, and it could stay afloat with the first four flooded, so people called it practically unsinkable. Late on 14 April it scraped an iceberg along its right side. The damage opened the first five or six compartments to the sea. The walls between compartments did not go all the way up, so as the bow sank lower, water spilled over the top of each wall into the next one. The ship sank about two hours and forty minutes after hitting the iceberg, in the early hours of 15 April. It carried lifeboats for only about half of the people on board, and more than 1,500 people died. Analogy: an ice cube tray, where water poured into one cup spills over into the next."
+ },
+ {
+  "id": "panama-canal",
+  "title": "The canal that cut a continent",
+  "facts": "The Panama Canal links the Atlantic and Pacific Oceans. France began digging in 1881 and gave up after tropical diseases and landslides killed thousands of workers. The USA took over and finished it in 1914, after controlling mosquitoes that spread yellow fever and malaria. Ships are lifted up over the land by giant water locks, like steps of water, to a lake 26 metres above the sea, then lowered on the other side. It saves ships about 13,000 kilometres around South America."
+ },
+ {
+  "id": "sinking-venice",
+  "title": "The city built on wooden poles",
+  "facts": "Venice, Italy, is built on islands in a lagoon. Its buildings stand on millions of wooden poles driven into the mud, many hundreds of years ago. Underwater, with no oxygen, the wood does not rot; it has hardened over time. The city slowly sinks while the sea rises, so high tides flood St Mark's Square. In 2020 a system of giant barriers called MOSE was first raised to keep the high tides out."
+ },
+ {
+  "id": "great-stink",
+  "title": "The smell that changed London",
+  "facts": "Summer 1858, London. The River Thames was full of sewage and a heatwave made the smell unbearable; it was called the Great Stink. The Houses of Parliament are next to the river; curtains were soaked in chemicals to block the smell, and members of Parliament talked about moving. Parliament quickly approved a huge new sewer system designed by engineer Joseph Bazalgette. His sewers, built over the next years, are still used today."
+ },
+ {
+  "id": "falkirk-wheel",
+  "title": "The boat lift powered like a few kettles",
+  "facts": "Scotland, the Falkirk Wheel, opened in 2002. It is the world's only rotating boat lift. It connects two canals that sit about 24 metres apart in height, replacing a long flight of locks that had been filled in decades before. Boats float into a water-filled gondola, and the giant wheel turns to carry them up or down. Because a floating boat pushes out exactly its own weight of water, both gondolas always weigh the same, with or without boats, so the wheel stays balanced. Turning it takes very little energy, about as much as boiling a few kettles. Analogy: a perfectly balanced seesaw."
+ },
+ {
+  "id": "tacoma-narrows",
+  "title": "Galloping Gertie, the bridge the wind tore apart",
+  "facts": "Tacoma Narrows Bridge, Washington state, opened 1 July 1940. It was very thin and light and moved up and down in wind, so people called it Galloping Gertie and some drove over it for fun. On 7 November 1940, in a wind of about 40 miles an hour, it began to twist. The twisting grew bigger until the middle of the bridge tore apart and fell into the water. No people died. It was filmed. After this, engineers began testing bridge designs in wind tunnels. Analogy: a flag flapping in the wind."
+ },
+ {
+  "id": "apollo-13-filter",
+  "title": "The square peg that saved Apollo 13",
+  "facts": "April 1970, on the way to the Moon, an oxygen tank on Apollo 13 exploded. Astronaut Jack Swigert said: Houston, we've had a problem. The three astronauts moved into the small lunar module to use it as a lifeboat. Carbon dioxide from their breath began to build up. The spare air filters from the main ship were square; the lunar module's holders were round. Engineers in Mission Control in Houston built a fix from things on board: plastic bags, cardboard, hoses and duct tape, and read the instructions over the radio. The crew built it and it worked. They landed safely in the Pacific on 17 April 1970."
+ },
+ {
+  "id": "what-if-fall-in-volcano",
+  "title": "What if you fell into an active volcano",
+  "facts": "Lava is molten rock with a density around 2.5 to 3 times greater than water and high viscosity. A human body is mostly water and much less dense, so you would not sink like in a movie—you would stay on the surface and rapidly burn from radiant heat even before touching it."
+ },
+ {
   "id": "landfill-bitcoin",
   "title": "The hard drive in the rubbish dump",
   "facts": "2013, Newport, Wales. James Howells, an IT worker, threw away an old hard drive while clearing his desk. On it were the keys to about 8,000 bitcoin he had mined in 2009. The drive went to the city landfill. Bitcoin's price soared and the coins became worth hundreds of millions of dollars. For years he asked the city council for permission to dig through the landfill. The council refused."
@@ -148,21 +218,6 @@
   "id": "mars-climate-orbiter",
   "title": "The spacecraft lost to a unit mix-up",
   "facts": "September 1999. NASA's Mars Climate Orbiter reached Mars after a nine-month trip. One team's software gave engine force in pound-force seconds; the other team's software expected newton-seconds, the metric unit. Small errors added up during the trip. The craft went far too close to Mars and was lost in the atmosphere. The orbiter cost about 125 million dollars. Analogy: following a recipe in cups when it was written in grams."
- },
- {
-  "id": "apollo-13-filter",
-  "title": "The square peg that saved Apollo 13",
-  "facts": "April 1970, on the way to the Moon, an oxygen tank on Apollo 13 exploded. Astronaut Jack Swigert said: Houston, we've had a problem. The three astronauts moved into the small lunar module to use it as a lifeboat. Carbon dioxide from their breath began to build up. The spare air filters from the main ship were square; the lunar module's holders were round. Engineers in Mission Control in Houston built a fix from things on board: plastic bags, cardboard, hoses and duct tape, and read the instructions over the radio. The crew built it and it worked. They landed safely in the Pacific on 17 April 1970."
- },
- {
-  "id": "millennium-bridge",
-  "title": "The bridge that wobbled when people walked",
-  "facts": "10 June 2000, London's new Millennium Bridge over the Thames opened. Thousands crossed and it began to sway sideways. As it swayed, walkers changed their steps to keep balance, all in time with the sway, which pushed it even more. It closed after two days and was nicknamed the Wobbly Bridge. Engineers fitted dampers, like shock absorbers, and it reopened in 2002 and has not wobbled since."
- },
- {
-  "id": "tacoma-narrows",
-  "title": "Galloping Gertie, the bridge the wind tore apart",
-  "facts": "Tacoma Narrows Bridge, Washington state, opened 1 July 1940. It was very thin and light and moved up and down in wind, so people called it Galloping Gertie and some drove over it for fun. On 7 November 1940, in a wind of about 40 miles an hour, it began to twist. The twisting grew bigger until the middle of the bridge tore apart and fell into the water. No people died. It was filmed. After this, engineers began testing bridge designs in wind tunnels. Analogy: a flag flapping in the wind."
  },
  {
   "id": "great-emu-war",
@@ -188,11 +243,6 @@
   "id": "penicillin",
   "title": "The mouldy dish that saved millions",
   "facts": "1928, London. Scientist Alexander Fleming came back from a holiday to his untidy lab. On one dish of bacteria a mould had grown, and around the mould the bacteria had died. The mould was Penicillium. He called the substance penicillin. It was hard to make, and only in the 1940s did Howard Florey and Ernst Chain's team find how to produce it. It became the first widely used antibiotic and has saved millions of lives. Fleming, Florey and Chain shared the Nobel Prize in 1945."
- },
- {
-  "id": "leaning-tower",
-  "title": "Why the Tower of Pisa leans",
-  "facts": "Building of the bell tower of Pisa began in 1173. By the time the builders reached the second and third floors, around 1178, it had started to lean, because the ground on one side was soft. Wars stopped the work for almost a hundred years, which gave the soil time to settle; without that pause it would probably have fallen. It was finished in the 1300s, still leaning. From 1990 to 2001 engineers closed it and carefully removed soil from under the high side. It straightened by about 45 centimetres and is expected to be safe for centuries. It still leans about 4 degrees."
  },
  {
   "id": "titanic-key",
@@ -333,11 +383,6 @@
   "id": "mary-celeste",
   "title": "The ghost ship with no one aboard",
   "facts": "December 1872, the ship Dei Gratia found the Mary Celeste drifting in the Atlantic between the Azores and Portugal. Nobody was on board. Its cargo of alcohol was almost all there, there was food and water for months, and the crew's belongings were left behind. The lifeboat was missing. Captain Benjamin Briggs, his wife, daughter and the crew were never found. Theories include fear of an explosion from the alcohol fumes making them leave in the lifeboat."
- },
- {
-  "id": "great-stink",
-  "title": "The smell that changed London",
-  "facts": "Summer 1858, London. The River Thames was full of sewage and a heatwave made the smell unbearable; it was called the Great Stink. The Houses of Parliament are next to the river; curtains were soaked in chemicals to block the smell, and members of Parliament talked about moving. Parliament quickly approved a huge new sewer system designed by engineer Joseph Bazalgette. His sewers, built over the next years, are still used today."
  },
  {
   "id": "john-snow-pump",
@@ -560,11 +605,6 @@
   "facts": "Lyme Regis, England, about 1811. Mary Anning was about 12 when she and her brother found the skull and then the skeleton of a strange giant sea reptile in the cliffs: an ichthyosaur. She sold fossils on the beach to help her poor family. She went on to find the first complete plesiosaur. Scientists, all men, used her finds but often did not credit her. She is now recognised as one of the great fossil hunters."
  },
  {
-  "id": "sinking-venice",
-  "title": "The city built on wooden poles",
-  "facts": "Venice, Italy, is built on islands in a lagoon. Its buildings stand on millions of wooden poles driven into the mud, many hundreds of years ago. Underwater, with no oxygen, the wood does not rot; it has hardened over time. The city slowly sinks while the sea rises, so high tides flood St Mark's Square. In 2020 a system of giant barriers called MOSE was first raised to keep the high tides out."
- },
- {
   "id": "great-wall-myth",
   "title": "You can't see the Great Wall from space",
   "facts": "A popular claim says the Great Wall of China is the only human-made thing visible from space with the naked eye. It is false. The wall is very long but only a few metres wide, and similar in colour to the land around it. In 2003 China's first astronaut, Yang Liwei, said he could not see it. Astronauts say city lights at night, roads and airports are easier to spot."
@@ -598,16 +638,6 @@
   "id": "potato-king",
   "title": "The king who tricked people into eating potatoes",
   "facts": "18th century Prussia. King Frederick the Great wanted peasants to grow potatoes, which survived bad weather and could stop famines, but people did not trust them. A popular story says he planted a royal potato field and had soldiers guard it, but told them not to guard too well. People thought anything guarded must be valuable, sneaked in, stole potatoes and planted them. Historians say the guarding story is a legend; his potato orders of 1756 are real."
- },
- {
-  "id": "panama-canal",
-  "title": "The canal that cut a continent",
-  "facts": "The Panama Canal links the Atlantic and Pacific Oceans. France began digging in 1881 and gave up after tropical diseases and landslides killed thousands of workers. The USA took over and finished it in 1914, after controlling mosquitoes that spread yellow fever and malaria. Ships are lifted up over the land by giant water locks, like steps of water, to a lake 26 metres above the sea, then lowered on the other side. It saves ships about 13,000 kilometres around South America."
- },
- {
-  "id": "hoover-dam-concrete",
-  "title": "The dam that would take 125 years to cool",
-  "facts": "Hoover Dam, built in the 1930s on the Colorado River. Concrete gives off heat as it sets. Engineers calculated that if it had been poured as one solid block, it would have taken about 125 years to cool, and would have cracked. So they poured it in separate blocks and ran cold water through pipes inside the concrete to cool it. The dam was finished ahead of schedule in 1936."
  },
  {
   "id": "shipping-container",
@@ -693,5 +723,10 @@
   "id": "moon-dust-smell",
   "title": "What the Moon smells like",
   "facts": "Apollo astronauts walked on the Moon in spacesuits, so they could not smell it there. But moon dust stuck to their suits and came back inside the lunar module. When they took their helmets off, they smelled it. Several astronauts, including Gene Cernan, said it smelled like spent gunpowder, like after fireworks. Moon dust is also sharp, like tiny pieces of glass, because there is no wind or water on the Moon to smooth it."
+ },
+ {
+  "id": "leaning-tower",
+  "title": "Why the Tower of Pisa leans",
+  "facts": "Building of the bell tower of Pisa began in 1173. By the time the builders reached the second and third floors, around 1178, it had started to lean, because the ground on one side was soft. Wars stopped the work for almost a hundred years, which gave the soil time to settle; without that pause it would probably have fallen. It was finished in the 1300s, still leaning. From 1990 to 2001 engineers closed it and carefully removed soil from under the high side. It straightened by about 45 centimetres and is expected to be safe for centuries. It still leans about 4 degrees."
  }
 ]

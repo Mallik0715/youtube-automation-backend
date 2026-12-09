@@ -1,0 +1,293 @@
+{
+  "id": "fact-brooklyn-caissons",
+  "kind": "fact",
+  "title": "The Bridge That Trapped Its Engineer",
+  "interactive": false,
+  "branching": false,
+  "description": "To build the Brooklyn Bridge, workers dug inside underwater air boxes, leading to a condition known as the bends.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#brooklynbridge",
+    "#engineering"
+  ],
+  "tags": [
+    "brooklyn bridge history",
+    "caisson disease bends",
+    "washington roebling",
+    "emily warren roebling",
+    "1883 history"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Washington Roebling",
+      "role": "Chief Engineer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "pale",
+        "hair": "short",
+        "hairColor": "brown",
+        "top": "suit",
+        "topColor": "grey",
+        "bottom": "pants",
+        "bottomColor": "black",
+        "extras": [
+          "beard"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Emily Warren Roebling",
+      "role": "Wife of Engineer",
+      "look": {
+        "age": "adult",
+        "gender": "female",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "long",
+        "hairColor": "brown",
+        "top": "dress",
+        "topColor": "blue",
+        "bottom": "skirt",
+        "bottomColor": "blue",
+        "extras": []
+      }
+    },
+    {
+      "code": "C",
+      "name": "Worker",
+      "role": "Caisson Digger",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "tan",
+        "hair": "short",
+        "hairColor": "black",
+        "top": "shirt",
+        "topColor": "brown",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Washington Roebling",
+    "B": "Emily Warren Roebling",
+    "C": "Worker"
+  },
+  "looks": {
+    "A": {
+      "name": "Washington Roebling",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F8DCC8",
+      "hair": "#5A341A",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#8A9099",
+      "shirtDark": "#6c7077",
+      "sleeve": "#8A9099",
+      "pants": "#1E1E22",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#5a5e63",
+      "overalls": "#1E1E22",
+      "accent": "#8A9099",
+      "top": "suit",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": true,
+      "mustache": true,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Emily Warren Roebling",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "long",
+      "hairPath": null,
+      "shirt": "#3E6FB0",
+      "shirtDark": "#305789",
+      "sleeve": "#3E6FB0",
+      "pants": "#3E6FB0",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#284872",
+      "overalls": "#3E6FB0",
+      "accent": "#3E6FB0",
+      "top": "tee",
+      "bottom": "skirt",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "C": {
+      "name": "Worker",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#D9A27A",
+      "hair": "#1F1A17",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#5A341A",
+      "shirtDark": "#462914",
+      "sleeve": "#5A341A",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#3b2211",
+      "overalls": "#8A9099",
+      "accent": "#5A341A",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Bridge That Trapped Its Engineer",
+      "hook": "Workers dug under a river *inside giant boxes*",
+      "segments": [
+        {
+          "scene": "tunnel",
+          "night": false,
+          "cast": [
+            "C",
+            "A"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "To build New York's Brooklyn Bridge, workers went into giant wooden boxes under the East River.",
+              "emotion": "neutral",
+              "focus": "C"
+            },
+            {
+              "speaker": "N",
+              "text": "The boxes were filled with compressed air to keep the water out, and they dug by candle and gas light.",
+              "emotion": "worried",
+              "focus": "C"
+            },
+            {
+              "speaker": "N",
+              "text": "Coming back up to normal air too fast gave workers caisson disease, now called the bends.",
+              "emotion": "scared",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Chief engineer Washington Roebling went down into the caissons himself.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "He got the bends himself and became seriously ill.",
+              "emotion": "surprised",
+              "fx": "shake",
+              "focus": "A",
+              "sfx": "boom"
+            }
+          ]
+        },
+        {
+          "scene": "room",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Unluckily, he was left too ill to visit the site.",
+              "emotion": "crying",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It is like opening a fizzy drink too fast—the sudden pressure drop creates gas bubbles inside.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Washington watched the work through a telescope from his window instead.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "His wife, Emily Warren Roebling, carried his instructions directly to the engineers.",
+              "emotion": "happy",
+              "focus": "B"
+            }
+          ]
+        },
+        {
+          "scene": "street",
+          "night": false,
+          "cast": [
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "When the Brooklyn Bridge finally finished in 1883, Emily received the ultimate honor.",
+              "emotion": "happy",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "She was the very first person to cross it.",
+              "emotion": "relieved",
+              "focus": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

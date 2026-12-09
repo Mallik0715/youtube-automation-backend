@@ -1,0 +1,242 @@
+{
+  "id": "fact-abu-simbel",
+  "kind": "fact",
+  "title": "The Temple Engineers Cut In Pieces",
+  "interactive": false,
+  "branching": false,
+  "description": "In the 1960s, engineers saved the ancient Abu Simbel temples from flooding by slicing them into over 1,000 massive blocks.",
+  "sources": "",
+  "hashtags": [
+    "#shorts",
+    "#truestory",
+    "#history",
+    "#egypt",
+    "#engineering"
+  ],
+  "tags": [
+    "abu simbel temple move",
+    "aswan high dam history",
+    "egypt temple relocation",
+    "unesco abu simbel",
+    "pharaoh ramesses ii"
+  ],
+  "music": "suspense",
+  "characters": [
+    {
+      "code": "A",
+      "name": "Lead Engineer",
+      "role": "Chief engineer",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "slim",
+        "skin": "fair",
+        "hair": "sidepart",
+        "hairColor": "brown",
+        "top": "shirt",
+        "topColor": "white",
+        "bottom": "pants",
+        "bottomColor": "grey",
+        "extras": [
+          "glasses"
+        ]
+      }
+    },
+    {
+      "code": "B",
+      "name": "Site Worker",
+      "role": "Crane worker",
+      "look": {
+        "age": "adult",
+        "gender": "male",
+        "build": "average",
+        "skin": "tan",
+        "hair": "short",
+        "hairColor": "black",
+        "top": "tee",
+        "topColor": "yellow",
+        "bottom": "pants",
+        "bottomColor": "blue",
+        "extras": []
+      }
+    }
+  ],
+  "names": {
+    "A": "Lead Engineer",
+    "B": "Site Worker"
+  },
+  "looks": {
+    "A": {
+      "name": "Lead Engineer",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "slim",
+      "skin": "#F4CFAE",
+      "hair": "#5A341A",
+      "hairStyle": "sidepart",
+      "hairPath": null,
+      "shirt": "#F2F2F2",
+      "shirtDark": "#bdbdbd",
+      "sleeve": "#F2F2F2",
+      "pants": "#8A9099",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d9d9d",
+      "overalls": "#8A9099",
+      "accent": "#F2F2F2",
+      "top": "shirt",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": true,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    },
+    "B": {
+      "name": "Site Worker",
+      "custom": true,
+      "size": 1,
+      "headScale": 1,
+      "stoop": 0,
+      "build": "average",
+      "skin": "#D9A27A",
+      "hair": "#1F1A17",
+      "hairStyle": "short",
+      "hairPath": null,
+      "shirt": "#F2B83E",
+      "shirtDark": "#bd9030",
+      "sleeve": "#F2B83E",
+      "pants": "#3E6FB0",
+      "shoes": "#1E1E22",
+      "strings": "#F2F2F2",
+      "shawl": "#9d7828",
+      "overalls": "#3E6FB0",
+      "accent": "#F2B83E",
+      "top": "tee",
+      "bottom": "pants",
+      "tie": false,
+      "glasses": false,
+      "beard": false,
+      "mustache": false,
+      "cap": null,
+      "earrings": false,
+      "freckles": false,
+      "wrinkles": false,
+      "bun": false,
+      "creepy": false
+    }
+  },
+  "parts": [
+    {
+      "title": "The Temple Engineers Cut In Pieces",
+      "hook": "Engineers *sawed apart* a 3,000-year-old temple!",
+      "segments": [
+        {
+          "scene": "temple",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "In Egypt during the 1960s, a massive temple was about to drown.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "The new Aswan High Dam was creating a lake that threatened Abu Simbel.",
+              "emotion": "worried",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Carved for Pharaoh Ramesses II over three thousand years ago, four giant seated statues guarded the entrance.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "Countries around the world joined together through UNESCO to save it.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        },
+        {
+          "scene": "desert",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "From 1964 to 1968, engineers did something unbelievable.",
+              "emotion": "surprised",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "They sawed the temples into more than one thousand huge blocks!",
+              "emotion": "surprised",
+              "fx": "shake",
+              "focus": "B",
+              "sfx": "boom"
+            },
+            {
+              "speaker": "N",
+              "text": "Many blocks weighed about twenty tonnes, so engineers numbered every single one.",
+              "emotion": "neutral",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "It was like taking a giant jigsaw puzzle apart and putting it back together on a shelf above the flood.",
+              "emotion": "happy",
+              "focus": "B"
+            }
+          ]
+        },
+        {
+          "scene": "temple",
+          "night": false,
+          "cast": [
+            "A",
+            "B"
+          ],
+          "lines": [
+            {
+              "speaker": "N",
+              "text": "Cranes lifted the heavy blocks to rebuild them.",
+              "emotion": "neutral",
+              "focus": "B"
+            },
+            {
+              "speaker": "N",
+              "text": "They rebuilt the temple about sixty-five metres higher and two hundred metres back inside an artificial hill.",
+              "emotion": "relieved",
+              "focus": "A"
+            },
+            {
+              "speaker": "N",
+              "text": "Twice a year, sunlight still reaches deep inside to light up the statues, as it was designed to.",
+              "emotion": "happy",
+              "focus": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
