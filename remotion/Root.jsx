@@ -2,6 +2,7 @@ import React from "react";
 import { Composition } from "remotion";
 import { Skit } from "./Skit";
 import { MotionShort } from "./MotionShort";
+import { Pisa, PISA_FPS, PISA_FRAMES } from "./showcase/Pisa";
 
 export const FPS = 30;
 
@@ -109,5 +110,6 @@ export const Root = () => (
       durationInFrames: Math.max(FPS, Math.ceil(props.durationSeconds * FPS)),
     })}
   />
+  <Composition id="Pisa" component={Pisa} fps={PISA_FPS} width={1080} height={1920} durationInFrames={PISA_FRAMES} />
   </>
 );

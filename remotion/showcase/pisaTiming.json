@@ -1,0 +1,978 @@
+{
+ "duration": 59.342,
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.15,
+   "end": 2.958
+  },
+  {
+   "id": "dig",
+   "start": 3.098,
+   "end": 6.65
+  },
+  {
+   "id": "start",
+   "start": 6.79,
+   "end": 12.67
+  },
+  {
+   "id": "sink",
+   "start": 12.81,
+   "end": 16.89
+  },
+  {
+   "id": "war",
+   "start": 17.03,
+   "end": 20.918
+  },
+  {
+   "id": "settle",
+   "start": 21.058,
+   "end": 25.978
+  },
+  {
+   "id": "banana",
+   "start": 26.118,
+   "end": 33.558
+  },
+  {
+   "id": "closed",
+   "start": 33.698,
+   "end": 38.81
+  },
+  {
+   "id": "lead",
+   "start": 38.95,
+   "end": 42.502
+  },
+  {
+   "id": "drill",
+   "start": 42.642,
+   "end": 46.722
+  },
+  {
+   "id": "back",
+   "start": 46.862,
+   "end": 51.446
+  },
+  {
+   "id": "stable",
+   "start": 51.586,
+   "end": 54.706
+  },
+  {
+   "id": "cta",
+   "start": 54.846,
+   "end": 58.902
+  }
+ ],
+ "words": [
+  {
+   "text": "This",
+   "start": 0.25,
+   "end": 0.482,
+   "beat": "hook"
+  },
+  {
+   "text": "tower",
+   "start": 0.493,
+   "end": 0.781,
+   "beat": "hook"
+  },
+  {
+   "text": "should",
+   "start": 0.792,
+   "end": 0.936,
+   "beat": "hook"
+  },
+  {
+   "text": "have",
+   "start": 0.947,
+   "end": 1.046,
+   "beat": "hook"
+  },
+  {
+   "text": "collapsed",
+   "start": 1.058,
+   "end": 1.445,
+   "beat": "hook"
+  },
+  {
+   "text": "centuries",
+   "start": 1.456,
+   "end": 1.854,
+   "beat": "hook"
+  },
+  {
+   "text": "ago",
+   "start": 1.865,
+   "end": 2.197,
+   "beat": "hook"
+  },
+  {
+   "text": "Instead",
+   "start": 3.198,
+   "end": 3.696,
+   "beat": "dig"
+  },
+  {
+   "text": "engineers",
+   "start": 3.906,
+   "end": 4.348,
+   "beat": "dig"
+  },
+  {
+   "text": "saved",
+   "start": 4.359,
+   "end": 4.625,
+   "beat": "dig"
+  },
+  {
+   "text": "it",
+   "start": 4.636,
+   "end": 4.747,
+   "beat": "dig"
+  },
+  {
+   "text": "by",
+   "start": 4.758,
+   "end": 4.868,
+   "beat": "dig"
+  },
+  {
+   "text": "digging",
+   "start": 4.879,
+   "end": 5.211,
+   "beat": "dig"
+  },
+  {
+   "text": "underneath",
+   "start": 5.222,
+   "end": 5.654,
+   "beat": "dig"
+  },
+  {
+   "text": "it",
+   "start": 5.665,
+   "end": 5.875,
+   "beat": "dig"
+  },
+  {
+   "text": "Pisa",
+   "start": 6.89,
+   "end": 7.299,
+   "beat": "start"
+  },
+  {
+   "text": "1173",
+   "start": 7.498,
+   "end": 8.616,
+   "beat": "start"
+  },
+  {
+   "text": "Builders",
+   "start": 9.373,
+   "end": 9.716,
+   "beat": "start"
+  },
+  {
+   "text": "start",
+   "start": 9.727,
+   "end": 9.971,
+   "beat": "start"
+  },
+  {
+   "text": "a",
+   "start": 9.982,
+   "end": 10.037,
+   "beat": "start"
+  },
+  {
+   "text": "bell",
+   "start": 10.048,
+   "end": 10.258,
+   "beat": "start"
+  },
+  {
+   "text": "tower",
+   "start": 10.269,
+   "end": 10.568,
+   "beat": "start"
+  },
+  {
+   "text": "on",
+   "start": 10.579,
+   "end": 10.734,
+   "beat": "start"
+  },
+  {
+   "text": "soft",
+   "start": 10.745,
+   "end": 11.165,
+   "beat": "start"
+  },
+  {
+   "text": "wet",
+   "start": 11.32,
+   "end": 11.508,
+   "beat": "start"
+  },
+  {
+   "text": "clay",
+   "start": 11.519,
+   "end": 11.906,
+   "beat": "start"
+  },
+  {
+   "text": "Five",
+   "start": 12.91,
+   "end": 13.297,
+   "beat": "sink"
+  },
+  {
+   "text": "years",
+   "start": 13.308,
+   "end": 13.585,
+   "beat": "sink"
+  },
+  {
+   "text": "later",
+   "start": 13.596,
+   "end": 13.917,
+   "beat": "sink"
+  },
+  {
+   "text": "at",
+   "start": 14.083,
+   "end": 14.182,
+   "beat": "sink"
+  },
+  {
+   "text": "the",
+   "start": 14.193,
+   "end": 14.271,
+   "beat": "sink"
+  },
+  {
+   "text": "third",
+   "start": 14.282,
+   "end": 14.58,
+   "beat": "sink"
+  },
+  {
+   "text": "floor",
+   "start": 14.591,
+   "end": 14.923,
+   "beat": "sink"
+  },
+  {
+   "text": "it",
+   "start": 15.156,
+   "end": 15.255,
+   "beat": "sink"
+  },
+  {
+   "text": "starts",
+   "start": 15.266,
+   "end": 15.62,
+   "beat": "sink"
+  },
+  {
+   "text": "to",
+   "start": 15.631,
+   "end": 15.709,
+   "beat": "sink"
+  },
+  {
+   "text": "sink",
+   "start": 15.72,
+   "end": 16.118,
+   "beat": "sink"
+  },
+  {
+   "text": "Then",
+   "start": 17.13,
+   "end": 17.34,
+   "beat": "war"
+  },
+  {
+   "text": "war",
+   "start": 17.351,
+   "end": 17.484,
+   "beat": "war"
+  },
+  {
+   "text": "breaks",
+   "start": 17.495,
+   "end": 17.816,
+   "beat": "war"
+  },
+  {
+   "text": "out",
+   "start": 17.827,
+   "end": 18.081,
+   "beat": "war"
+  },
+  {
+   "text": "and",
+   "start": 18.225,
+   "end": 18.314,
+   "beat": "war"
+  },
+  {
+   "text": "work",
+   "start": 18.325,
+   "end": 18.546,
+   "beat": "war"
+  },
+  {
+   "text": "stops",
+   "start": 18.557,
+   "end": 18.867,
+   "beat": "war"
+  },
+  {
+   "text": "for",
+   "start": 18.878,
+   "end": 18.977,
+   "beat": "war"
+  },
+  {
+   "text": "almost",
+   "start": 18.988,
+   "end": 19.342,
+   "beat": "war"
+  },
+  {
+   "text": "a",
+   "start": 19.353,
+   "end": 19.387,
+   "beat": "war"
+  },
+  {
+   "text": "hundred",
+   "start": 19.398,
+   "end": 19.696,
+   "beat": "war"
+  },
+  {
+   "text": "years",
+   "start": 19.707,
+   "end": 20.15,
+   "beat": "war"
+  },
+  {
+   "text": "That",
+   "start": 21.158,
+   "end": 21.368,
+   "beat": "settle"
+  },
+  {
+   "text": "pause",
+   "start": 21.379,
+   "end": 21.645,
+   "beat": "settle"
+  },
+  {
+   "text": "saved",
+   "start": 21.656,
+   "end": 21.966,
+   "beat": "settle"
+  },
+  {
+   "text": "it",
+   "start": 21.977,
+   "end": 22.187,
+   "beat": "settle"
+  },
+  {
+   "text": "The",
+   "start": 22.944,
+   "end": 23.088,
+   "beat": "settle"
+  },
+  {
+   "text": "clay",
+   "start": 23.099,
+   "end": 23.365,
+   "beat": "settle"
+  },
+  {
+   "text": "finally",
+   "start": 23.376,
+   "end": 23.752,
+   "beat": "settle"
+  },
+  {
+   "text": "had",
+   "start": 23.763,
+   "end": 23.929,
+   "beat": "settle"
+  },
+  {
+   "text": "time",
+   "start": 23.94,
+   "end": 24.216,
+   "beat": "settle"
+  },
+  {
+   "text": "to",
+   "start": 24.227,
+   "end": 24.316,
+   "beat": "settle"
+  },
+  {
+   "text": "settle",
+   "start": 24.327,
+   "end": 24.67,
+   "beat": "settle"
+  },
+  {
+   "text": "and",
+   "start": 24.681,
+   "end": 24.736,
+   "beat": "settle"
+  },
+  {
+   "text": "harden",
+   "start": 24.747,
+   "end": 25.201,
+   "beat": "settle"
+  },
+  {
+   "text": "When",
+   "start": 26.218,
+   "end": 26.428,
+   "beat": "banana"
+  },
+  {
+   "text": "building",
+   "start": 26.439,
+   "end": 26.771,
+   "beat": "banana"
+  },
+  {
+   "text": "restarted",
+   "start": 26.782,
+   "end": 27.324,
+   "beat": "banana"
+  },
+  {
+   "text": "they",
+   "start": 27.534,
+   "end": 27.645,
+   "beat": "banana"
+  },
+  {
+   "text": "made",
+   "start": 27.656,
+   "end": 27.899,
+   "beat": "banana"
+  },
+  {
+   "text": "one",
+   "start": 27.91,
+   "end": 28.154,
+   "beat": "banana"
+  },
+  {
+   "text": "side",
+   "start": 28.165,
+   "end": 28.453,
+   "beat": "banana"
+  },
+  {
+   "text": "of",
+   "start": 28.464,
+   "end": 28.541,
+   "beat": "banana"
+  },
+  {
+   "text": "every",
+   "start": 28.552,
+   "end": 28.773,
+   "beat": "banana"
+  },
+  {
+   "text": "new",
+   "start": 28.784,
+   "end": 29.006,
+   "beat": "banana"
+  },
+  {
+   "text": "floor",
+   "start": 29.017,
+   "end": 29.249,
+   "beat": "banana"
+  },
+  {
+   "text": "taller",
+   "start": 29.26,
+   "end": 29.691,
+   "beat": "banana"
+  },
+  {
+   "text": "So",
+   "start": 30.449,
+   "end": 30.648,
+   "beat": "banana"
+  },
+  {
+   "text": "the",
+   "start": 30.659,
+   "end": 30.748,
+   "beat": "banana"
+  },
+  {
+   "text": "tower",
+   "start": 30.759,
+   "end": 31.057,
+   "beat": "banana"
+  },
+  {
+   "text": "is",
+   "start": 31.068,
+   "end": 31.212,
+   "beat": "banana"
+  },
+  {
+   "text": "actually",
+   "start": 31.223,
+   "end": 31.533,
+   "beat": "banana"
+  },
+  {
+   "text": "curved",
+   "start": 31.544,
+   "end": 31.931,
+   "beat": "banana"
+  },
+  {
+   "text": "like",
+   "start": 32.108,
+   "end": 32.285,
+   "beat": "banana"
+  },
+  {
+   "text": "a",
+   "start": 32.296,
+   "end": 32.341,
+   "beat": "banana"
+  },
+  {
+   "text": "banana",
+   "start": 32.352,
+   "end": 32.794,
+   "beat": "banana"
+  },
+  {
+   "text": "By 1990",
+   "start": 33.798,
+   "end": 34.76,
+   "beat": "closed"
+  },
+  {
+   "text": "it",
+   "start": 34.893,
+   "end": 34.982,
+   "beat": "closed"
+  },
+  {
+   "text": "leaned",
+   "start": 34.993,
+   "end": 35.214,
+   "beat": "closed"
+  },
+  {
+   "text": "five",
+   "start": 35.225,
+   "end": 35.557,
+   "beat": "closed"
+  },
+  {
+   "text": "and",
+   "start": 35.568,
+   "end": 35.645,
+   "beat": "closed"
+  },
+  {
+   "text": "a",
+   "start": 35.656,
+   "end": 35.69,
+   "beat": "closed"
+  },
+  {
+   "text": "half",
+   "start": 35.701,
+   "end": 35.966,
+   "beat": "closed"
+  },
+  {
+   "text": "degrees",
+   "start": 35.977,
+   "end": 36.486,
+   "beat": "closed"
+  },
+  {
+   "text": "and",
+   "start": 36.663,
+   "end": 36.774,
+   "beat": "closed"
+  },
+  {
+   "text": "Italy",
+   "start": 36.785,
+   "end": 37.072,
+   "beat": "closed"
+  },
+  {
+   "text": "shut",
+   "start": 37.083,
+   "end": 37.316,
+   "beat": "closed"
+  },
+  {
+   "text": "it",
+   "start": 37.327,
+   "end": 37.404,
+   "beat": "closed"
+  },
+  {
+   "text": "to",
+   "start": 37.415,
+   "end": 37.482,
+   "beat": "closed"
+  },
+  {
+   "text": "the",
+   "start": 37.493,
+   "end": 37.57,
+   "beat": "closed"
+  },
+  {
+   "text": "public",
+   "start": 37.581,
+   "end": 38.046,
+   "beat": "closed"
+  },
+  {
+   "text": "Engineers",
+   "start": 39.05,
+   "end": 39.57,
+   "beat": "lead"
+  },
+  {
+   "text": "stacked",
+   "start": 39.581,
+   "end": 39.846,
+   "beat": "lead"
+  },
+  {
+   "text": "hundreds",
+   "start": 39.858,
+   "end": 40.167,
+   "beat": "lead"
+  },
+  {
+   "text": "of",
+   "start": 40.178,
+   "end": 40.256,
+   "beat": "lead"
+  },
+  {
+   "text": "tonnes",
+   "start": 40.267,
+   "end": 40.532,
+   "beat": "lead"
+  },
+  {
+   "text": "of",
+   "start": 40.543,
+   "end": 40.61,
+   "beat": "lead"
+  },
+  {
+   "text": "lead",
+   "start": 40.621,
+   "end": 40.842,
+   "beat": "lead"
+  },
+  {
+   "text": "on",
+   "start": 40.853,
+   "end": 40.93,
+   "beat": "lead"
+  },
+  {
+   "text": "the",
+   "start": 40.942,
+   "end": 40.986,
+   "beat": "lead"
+  },
+  {
+   "text": "high",
+   "start": 40.997,
+   "end": 41.24,
+   "beat": "lead"
+  },
+  {
+   "text": "side",
+   "start": 41.251,
+   "end": 41.727,
+   "beat": "lead"
+  },
+  {
+   "text": "Then",
+   "start": 42.742,
+   "end": 42.941,
+   "beat": "drill"
+  },
+  {
+   "text": "they",
+   "start": 42.952,
+   "end": 43.063,
+   "beat": "drill"
+  },
+  {
+   "text": "drilled",
+   "start": 43.074,
+   "end": 43.395,
+   "beat": "drill"
+  },
+  {
+   "text": "under",
+   "start": 43.406,
+   "end": 43.638,
+   "beat": "drill"
+  },
+  {
+   "text": "it",
+   "start": 43.649,
+   "end": 43.782,
+   "beat": "drill"
+  },
+  {
+   "text": "and",
+   "start": 43.948,
+   "end": 44.036,
+   "beat": "drill"
+  },
+  {
+   "text": "pulled",
+   "start": 44.047,
+   "end": 44.291,
+   "beat": "drill"
+  },
+  {
+   "text": "out",
+   "start": 44.302,
+   "end": 44.468,
+   "beat": "drill"
+  },
+  {
+   "text": "soil",
+   "start": 44.479,
+   "end": 44.833,
+   "beat": "drill"
+  },
+  {
+   "text": "a",
+   "start": 45.021,
+   "end": 45.043,
+   "beat": "drill"
+  },
+  {
+   "text": "little",
+   "start": 45.054,
+   "end": 45.353,
+   "beat": "drill"
+  },
+  {
+   "text": "at",
+   "start": 45.364,
+   "end": 45.441,
+   "beat": "drill"
+  },
+  {
+   "text": "a",
+   "start": 45.452,
+   "end": 45.496,
+   "beat": "drill"
+  },
+  {
+   "text": "time",
+   "start": 45.507,
+   "end": 45.95,
+   "beat": "drill"
+  },
+  {
+   "text": "Slowly",
+   "start": 46.962,
+   "end": 47.449,
+   "beat": "back"
+  },
+  {
+   "text": "the",
+   "start": 47.615,
+   "end": 47.714,
+   "beat": "back"
+  },
+  {
+   "text": "tower",
+   "start": 47.725,
+   "end": 48.002,
+   "beat": "back"
+  },
+  {
+   "text": "sank",
+   "start": 48.013,
+   "end": 48.278,
+   "beat": "back"
+  },
+  {
+   "text": "back",
+   "start": 48.289,
+   "end": 48.555,
+   "beat": "back"
+  },
+  {
+   "text": "about",
+   "start": 48.754,
+   "end": 48.997,
+   "beat": "back"
+  },
+  {
+   "text": "forty-five",
+   "start": 49.008,
+   "end": 49.628,
+   "beat": "back"
+  },
+  {
+   "text": "centimetres",
+   "start": 49.639,
+   "end": 50.17,
+   "beat": "back"
+  },
+  {
+   "text": "straighter",
+   "start": 50.181,
+   "end": 50.668,
+   "beat": "back"
+  },
+  {
+   "text": "Now",
+   "start": 51.686,
+   "end": 51.985,
+   "beat": "stable"
+  },
+  {
+   "text": "it's",
+   "start": 51.996,
+   "end": 52.14,
+   "beat": "stable"
+  },
+  {
+   "text": "stable",
+   "start": 52.151,
+   "end": 52.46,
+   "beat": "stable"
+  },
+  {
+   "text": "for",
+   "start": 52.471,
+   "end": 52.604,
+   "beat": "stable"
+  },
+  {
+   "text": "at",
+   "start": 52.615,
+   "end": 52.726,
+   "beat": "stable"
+  },
+  {
+   "text": "least",
+   "start": 52.737,
+   "end": 52.969,
+   "beat": "stable"
+  },
+  {
+   "text": "two",
+   "start": 52.98,
+   "end": 53.179,
+   "beat": "stable"
+  },
+  {
+   "text": "hundred",
+   "start": 53.19,
+   "end": 53.467,
+   "beat": "stable"
+  },
+  {
+   "text": "years",
+   "start": 53.478,
+   "end": 53.932,
+   "beat": "stable"
+  },
+  {
+   "text": "Would",
+   "start": 54.946,
+   "end": 55.09,
+   "beat": "cta"
+  },
+  {
+   "text": "you",
+   "start": 55.101,
+   "end": 55.189,
+   "beat": "cta"
+  },
+  {
+   "text": "climb",
+   "start": 55.2,
+   "end": 55.488,
+   "beat": "cta"
+  },
+  {
+   "text": "it",
+   "start": 55.499,
+   "end": 55.709,
+   "beat": "cta"
+  },
+  {
+   "text": "Yes",
+   "start": 56.467,
+   "end": 56.777,
+   "beat": "cta"
+  },
+  {
+   "text": "or",
+   "start": 56.788,
+   "end": 56.887,
+   "beat": "cta"
+  },
+  {
+   "text": "no",
+   "start": 56.898,
+   "end": 57.197,
+   "beat": "cta"
+  },
+  {
+   "text": "in",
+   "start": 57.44,
+   "end": 57.518,
+   "beat": "cta"
+  },
+  {
+   "text": "the",
+   "start": 57.529,
+   "end": 57.584,
+   "beat": "cta"
+  },
+  {
+   "text": "comments",
+   "start": 57.595,
+   "end": 58.137,
+   "beat": "cta"
+  }
+ ]
+}

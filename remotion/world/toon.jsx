@@ -335,7 +335,22 @@ const hatOn = (p, o, hp, H, cx, hc, light, seed, facing) => {
     for (let i = 0; i <= 12; i++) { const t = i / 12; base.push([cx + wb * (2 * t - 1), yb + 3 * u * (1 - (2 * t - 1) ** 2)]); }
     return base;
   };
-  if (o.hat === "cowboy") {
+  if (o.hat === "hardhat") {
+    // Construction helmet: glossy dome, centre ridge and a full-width brim
+    const col = o.cap, yb = crown + 0.34 * HH, wb = 0.47 * W;
+    const dome = [];
+    for (let i = 0; i <= 20; i++) {
+      const t = Math.PI + (i / 20) * Math.PI;
+      dome.push([cx + wb * 0.93 * Math.cos(t), yb + 0.42 * HH * Math.sin(t)]);
+    }
+    const body = R(dome);
+    p.shadedFill(body, col, mul(col, [0.78, 0.7, 0.5]), light, wb, 0.4);
+    p.poly(body, null, ow);
+    p.stroke(R([[cx + 4 * u * (facing || 1), yb - 0.4 * HH], [cx + 4 * u * (facing || 1), yb - 2 * u]]), 4 * u, shade(col, 0.75));
+    p.stroke(R([[cx - 18 * u, yb - 0.3 * HH], [cx - 10 * u, yb - 0.36 * HH]]), 3 * u, "#fffbe8");
+    const [bx, by] = R([[cx + (facing || 1) * 5 * u, yb]])[0];
+    p.ell(bx, by, 0.56 * W, 0.055 * HH, shade(col, 0.88), ow, 0, 360, (a * 180) / Math.PI);
+  } else if (o.hat === "cowboy") {
     const yb = crown + 0.28 * HH, ht = 0.58 * HH, wb = 0.28 * W, wt = 0.24 * W, col = "#6b4a2b";
     const body = R([...sag(yb, wb).reverse(), [cx - wt, yb - ht], [cx + wt, yb - ht]]);
     p.shadedFill(body, col, mul(col, SH_FELT), light, wt, 0.4);
@@ -374,6 +389,7 @@ const hatOn = (p, o, hp, H, cx, hc, light, seed, facing) => {
 export function outfitFromLook(look = {}) {
   const hair = look.hair || "#2a221b";
   const hat = look.hat === "cowboy" ? "cowboy"
+    : look.hat === "hardhat" ? "hardhat"
     : look.cap ? "cap"
     : look.hairStyle === "bald" ? null
     : "hair";
@@ -382,7 +398,8 @@ export function outfitFromLook(look = {}) {
     pants: look.pants || "#2B3245",
     boots: look.shoes || INK,
     hat,
-    cap: look.cap || "#3a3d47",
+    cap: look.cap || (look.hat === "hardhat" ? "#f6c215" : "#3a3d47"),
+    vest: !!look.vest,
     hair,
     bun: !!look.bun,
     skin: look.skin || SKIN,
@@ -496,6 +513,16 @@ export function drawToonCharacter(p, look, opts = {}) {
     p.inkRing(sp, ow * 0.9, thick);
   } else {
     p.gradFill(tp, o.jacket, mul(o.jacket, SH_CLOTH), light);
+    if (o.vest) {
+      // Hi-vis vest: two reflective bands across the torso
+      p.clip(tp, () => {
+        for (const k of [0.38, 0.68]) {
+          const y = chin + k * (torsoBot - chin);
+          p.poly([[200, y - 5.5 * u], [400, y - 5.5 * u], [400, y + 5.5 * u], [200, y + 5.5 * u]], "#e8eef2", 0);
+          p.stroke([[200, y - 5.5 * u], [400, y - 5.5 * u]], 1.6 * u, "#9aa7b1");
+        }
+      });
+    }
     p.inkRing(tp, ow, thick);
   }
 

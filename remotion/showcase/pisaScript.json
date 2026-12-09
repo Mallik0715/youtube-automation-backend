@@ -1,0 +1,20 @@
+{
+  "voice": "en-GB-RyanNeural",
+  "rate": "+13%",
+  "gap": 0.14,
+  "beats": [
+    { "id": "hook", "text": "This tower should have collapsed centuries ago." },
+    { "id": "dig", "text": "Instead, engineers saved it by digging underneath it." },
+    { "id": "start", "text": "Pisa, 1173. Builders start a bell tower on soft, wet clay." },
+    { "id": "sink", "text": "Five years later, at the third floor, it starts to sink." },
+    { "id": "war", "text": "Then war breaks out, and work stops for almost a hundred years." },
+    { "id": "settle", "text": "That pause saved it. The clay finally had time to settle and harden." },
+    { "id": "banana", "text": "When building restarted, they made one side of every new floor taller. So the tower is actually curved, like a banana." },
+    { "id": "closed", "text": "By 1990, it leaned five and a half degrees, and Italy shut it to the public." },
+    { "id": "lead", "text": "Engineers stacked hundreds of tonnes of lead on the high side." },
+    { "id": "drill", "text": "Then they drilled under it, and pulled out soil, a little at a time." },
+    { "id": "back", "text": "Slowly, the tower sank back, about forty-five centimetres straighter." },
+    { "id": "stable", "text": "Now it's stable for at least two hundred years." },
+    { "id": "cta", "text": "Would you climb it? Yes or no, in the comments." }
+  ]
+}

@@ -28,3 +28,8 @@ web/dist/
 
 # 3D world assets (CC0, downloaded by npm run fetch:world)
 assets/world/
+
+# Reference clips for the showcase shorts - never commit
+ref/
+# Per-beat narration pieces (only voice.mp3 is used)
+assets/showcase/**/beat*
