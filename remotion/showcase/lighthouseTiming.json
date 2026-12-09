@@ -1,0 +1,925 @@
+{
+ "duration": 51.834,
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.15,
+   "end": 3.198
+  },
+  {
+   "id": "move",
+   "start": 3.338,
+   "end": 6.482
+  },
+  {
+   "id": "built",
+   "start": 6.622,
+   "end": 13.894
+  },
+  {
+   "id": "erode",
+   "start": 14.034,
+   "end": 17.274
+  },
+  {
+   "id": "close",
+   "start": 17.414,
+   "end": 21.134
+  },
+  {
+   "id": "heavy",
+   "start": 21.274,
+   "end": 25.57
+  },
+  {
+   "id": "cut",
+   "start": 25.71,
+   "end": 30.558
+  },
+  {
+   "id": "lift",
+   "start": 30.698,
+   "end": 33.578
+  },
+  {
+   "id": "rails",
+   "start": 33.718,
+   "end": 38.302
+  },
+  {
+   "id": "trip",
+   "start": 38.442,
+   "end": 42.81
+  },
+  {
+   "id": "safe",
+   "start": 42.95,
+   "end": 46.742
+  },
+  {
+   "id": "cta",
+   "start": 46.882,
+   "end": 51.394
+  }
+ ],
+ "words": [
+  {
+   "text": "This",
+   "start": 0.25,
+   "end": 0.493,
+   "beat": "hook"
+  },
+  {
+   "text": "lighthouse",
+   "start": 0.504,
+   "end": 0.991,
+   "beat": "hook"
+  },
+  {
+   "text": "was",
+   "start": 1.002,
+   "end": 1.124,
+   "beat": "hook"
+  },
+  {
+   "text": "about",
+   "start": 1.135,
+   "end": 1.378,
+   "beat": "hook"
+  },
+  {
+   "text": "to",
+   "start": 1.389,
+   "end": 1.456,
+   "beat": "hook"
+  },
+  {
+   "text": "fall",
+   "start": 1.467,
+   "end": 1.71,
+   "beat": "hook"
+  },
+  {
+   "text": "into",
+   "start": 1.721,
+   "end": 1.898,
+   "beat": "hook"
+  },
+  {
+   "text": "the",
+   "start": 1.909,
+   "end": 2.042,
+   "beat": "hook"
+  },
+  {
+   "text": "ocean",
+   "start": 2.053,
+   "end": 2.44,
+   "beat": "hook"
+  },
+  {
+   "text": "So",
+   "start": 3.438,
+   "end": 3.692,
+   "beat": "move"
+  },
+  {
+   "text": "engineers",
+   "start": 3.704,
+   "end": 4.146,
+   "beat": "move"
+  },
+  {
+   "text": "picked",
+   "start": 4.157,
+   "end": 4.367,
+   "beat": "move"
+  },
+  {
+   "text": "it",
+   "start": 4.378,
+   "end": 4.467,
+   "beat": "move"
+  },
+  {
+   "text": "up",
+   "start": 4.478,
+   "end": 4.666,
+   "beat": "move"
+  },
+  {
+   "text": "and",
+   "start": 4.854,
+   "end": 4.965,
+   "beat": "move"
+  },
+  {
+   "text": "rolled",
+   "start": 4.976,
+   "end": 5.197,
+   "beat": "move"
+  },
+  {
+   "text": "it",
+   "start": 5.208,
+   "end": 5.296,
+   "beat": "move"
+  },
+  {
+   "text": "away",
+   "start": 5.307,
+   "end": 5.706,
+   "beat": "move"
+  },
+  {
+   "text": "North",
+   "start": 6.722,
+   "end": 7.021,
+   "beat": "built"
+  },
+  {
+   "text": "Carolina",
+   "start": 7.032,
+   "end": 7.684,
+   "beat": "built"
+  },
+  {
+   "text": "1870",
+   "start": 7.917,
+   "end": 8.691,
+   "beat": "built"
+  },
+  {
+   "text": "The",
+   "start": 9.449,
+   "end": 9.592,
+   "beat": "built"
+  },
+  {
+   "text": "Cape",
+   "start": 9.603,
+   "end": 9.836,
+   "beat": "built"
+  },
+  {
+   "text": "Hatteras",
+   "start": 9.847,
+   "end": 10.223,
+   "beat": "built"
+  },
+  {
+   "text": "lighthouse",
+   "start": 10.234,
+   "end": 10.699,
+   "beat": "built"
+  },
+  {
+   "text": "stands",
+   "start": 10.71,
+   "end": 11.03,
+   "beat": "built"
+  },
+  {
+   "text": "about",
+   "start": 11.041,
+   "end": 11.285,
+   "beat": "built"
+  },
+  {
+   "text": "four",
+   "start": 11.296,
+   "end": 11.462,
+   "beat": "built"
+  },
+  {
+   "text": "hundred",
+   "start": 11.473,
+   "end": 11.761,
+   "beat": "built"
+  },
+  {
+   "text": "and",
+   "start": 11.772,
+   "end": 11.849,
+   "beat": "built"
+  },
+  {
+   "text": "sixty",
+   "start": 11.86,
+   "end": 12.181,
+   "beat": "built"
+  },
+  {
+   "text": "metres",
+   "start": 12.192,
+   "end": 12.524,
+   "beat": "built"
+  },
+  {
+   "text": "from",
+   "start": 12.535,
+   "end": 12.668,
+   "beat": "built"
+  },
+  {
+   "text": "the",
+   "start": 12.679,
+   "end": 12.745,
+   "beat": "built"
+  },
+  {
+   "text": "sea",
+   "start": 12.756,
+   "end": 13.121,
+   "beat": "built"
+  },
+  {
+   "text": "But",
+   "start": 14.134,
+   "end": 14.311,
+   "beat": "erode"
+  },
+  {
+   "text": "every",
+   "start": 14.322,
+   "end": 14.521,
+   "beat": "erode"
+  },
+  {
+   "text": "storm",
+   "start": 14.532,
+   "end": 14.798,
+   "beat": "erode"
+  },
+  {
+   "text": "drags",
+   "start": 14.809,
+   "end": 15.119,
+   "beat": "erode"
+  },
+  {
+   "text": "a",
+   "start": 15.13,
+   "end": 15.174,
+   "beat": "erode"
+  },
+  {
+   "text": "little",
+   "start": 15.185,
+   "end": 15.428,
+   "beat": "erode"
+  },
+  {
+   "text": "more",
+   "start": 15.439,
+   "end": 15.694,
+   "beat": "erode"
+  },
+  {
+   "text": "of",
+   "start": 15.705,
+   "end": 15.771,
+   "beat": "erode"
+  },
+  {
+   "text": "the",
+   "start": 15.782,
+   "end": 15.871,
+   "beat": "erode"
+  },
+  {
+   "text": "beach",
+   "start": 15.882,
+   "end": 16.092,
+   "beat": "erode"
+  },
+  {
+   "text": "away",
+   "start": 16.103,
+   "end": 16.512,
+   "beat": "erode"
+  },
+  {
+   "text": "By",
+   "start": 17.514,
+   "end": 17.68,
+   "beat": "close"
+  },
+  {
+   "text": "the",
+   "start": 17.691,
+   "end": 17.768,
+   "beat": "close"
+  },
+  {
+   "text": "1990s",
+   "start": 17.779,
+   "end": 18.664,
+   "beat": "close"
+  },
+  {
+   "text": "the",
+   "start": 18.764,
+   "end": 18.841,
+   "beat": "close"
+  },
+  {
+   "text": "waves",
+   "start": 18.852,
+   "end": 19.162,
+   "beat": "close"
+  },
+  {
+   "text": "were",
+   "start": 19.173,
+   "end": 19.284,
+   "beat": "close"
+  },
+  {
+   "text": "almost",
+   "start": 19.295,
+   "end": 19.682,
+   "beat": "close"
+  },
+  {
+   "text": "at",
+   "start": 19.693,
+   "end": 19.771,
+   "beat": "close"
+  },
+  {
+   "text": "its",
+   "start": 19.782,
+   "end": 19.914,
+   "beat": "close"
+  },
+  {
+   "text": "base",
+   "start": 19.925,
+   "end": 20.357,
+   "beat": "close"
+  },
+  {
+   "text": "It's",
+   "start": 21.374,
+   "end": 21.584,
+   "beat": "heavy"
+  },
+  {
+   "text": "sixty",
+   "start": 21.595,
+   "end": 21.883,
+   "beat": "heavy"
+  },
+  {
+   "text": "metres",
+   "start": 21.894,
+   "end": 22.17,
+   "beat": "heavy"
+  },
+  {
+   "text": "of",
+   "start": 22.182,
+   "end": 22.292,
+   "beat": "heavy"
+  },
+  {
+   "text": "brick",
+   "start": 22.303,
+   "end": 22.569,
+   "beat": "heavy"
+  },
+  {
+   "text": "and",
+   "start": 22.779,
+   "end": 22.856,
+   "beat": "heavy"
+  },
+  {
+   "text": "it",
+   "start": 22.867,
+   "end": 22.956,
+   "beat": "heavy"
+  },
+  {
+   "text": "weighs",
+   "start": 22.967,
+   "end": 23.277,
+   "beat": "heavy"
+  },
+  {
+   "text": "four",
+   "start": 23.288,
+   "end": 23.387,
+   "beat": "heavy"
+  },
+  {
+   "text": "thousand",
+   "start": 23.398,
+   "end": 23.83,
+   "beat": "heavy"
+  },
+  {
+   "text": "eight",
+   "start": 23.841,
+   "end": 24.018,
+   "beat": "heavy"
+  },
+  {
+   "text": "hundred",
+   "start": 24.029,
+   "end": 24.305,
+   "beat": "heavy"
+  },
+  {
+   "text": "tons",
+   "start": 24.316,
+   "end": 24.792,
+   "beat": "heavy"
+  },
+  {
+   "text": "First",
+   "start": 25.81,
+   "end": 26.275,
+   "beat": "cut"
+  },
+  {
+   "text": "they",
+   "start": 26.474,
+   "end": 26.573,
+   "beat": "cut"
+  },
+  {
+   "text": "cut",
+   "start": 26.584,
+   "end": 26.806,
+   "beat": "cut"
+  },
+  {
+   "text": "it",
+   "start": 26.817,
+   "end": 26.905,
+   "beat": "cut"
+  },
+  {
+   "text": "free",
+   "start": 26.916,
+   "end": 27.115,
+   "beat": "cut"
+  },
+  {
+   "text": "from",
+   "start": 27.126,
+   "end": 27.259,
+   "beat": "cut"
+  },
+  {
+   "text": "its",
+   "start": 27.27,
+   "end": 27.403,
+   "beat": "cut"
+  },
+  {
+   "text": "foundation",
+   "start": 27.414,
+   "end": 28.022,
+   "beat": "cut"
+  },
+  {
+   "text": "and",
+   "start": 28.166,
+   "end": 28.277,
+   "beat": "cut"
+  },
+  {
+   "text": "slid",
+   "start": 28.288,
+   "end": 28.531,
+   "beat": "cut"
+  },
+  {
+   "text": "steel",
+   "start": 28.542,
+   "end": 28.885,
+   "beat": "cut"
+  },
+  {
+   "text": "beams",
+   "start": 28.896,
+   "end": 29.184,
+   "beat": "cut"
+  },
+  {
+   "text": "underneath",
+   "start": 29.195,
+   "end": 29.781,
+   "beat": "cut"
+  },
+  {
+   "text": "Then",
+   "start": 30.798,
+   "end": 30.986,
+   "beat": "lift"
+  },
+  {
+   "text": "hydraulic",
+   "start": 30.997,
+   "end": 31.473,
+   "beat": "lift"
+  },
+  {
+   "text": "jacks",
+   "start": 31.484,
+   "end": 31.794,
+   "beat": "lift"
+  },
+  {
+   "text": "lifted",
+   "start": 31.805,
+   "end": 32.114,
+   "beat": "lift"
+  },
+  {
+   "text": "the",
+   "start": 32.125,
+   "end": 32.181,
+   "beat": "lift"
+  },
+  {
+   "text": "whole",
+   "start": 32.192,
+   "end": 32.435,
+   "beat": "lift"
+  },
+  {
+   "text": "tower",
+   "start": 32.446,
+   "end": 32.822,
+   "beat": "lift"
+  },
+  {
+   "text": "It",
+   "start": 33.818,
+   "end": 34.017,
+   "beat": "rails"
+  },
+  {
+   "text": "rode",
+   "start": 34.028,
+   "end": 34.227,
+   "beat": "rails"
+  },
+  {
+   "text": "inland",
+   "start": 34.238,
+   "end": 34.581,
+   "beat": "rails"
+  },
+  {
+   "text": "on",
+   "start": 34.592,
+   "end": 34.692,
+   "beat": "rails"
+  },
+  {
+   "text": "steel",
+   "start": 34.703,
+   "end": 35.013,
+   "beat": "rails"
+  },
+  {
+   "text": "rails",
+   "start": 35.024,
+   "end": 35.411,
+   "beat": "rails"
+  },
+  {
+   "text": "pushed",
+   "start": 35.621,
+   "end": 35.842,
+   "beat": "rails"
+  },
+  {
+   "text": "about",
+   "start": 35.853,
+   "end": 36.075,
+   "beat": "rails"
+  },
+  {
+   "text": "a",
+   "start": 36.086,
+   "end": 36.13,
+   "beat": "rails"
+  },
+  {
+   "text": "metre",
+   "start": 36.141,
+   "end": 36.406,
+   "beat": "rails"
+  },
+  {
+   "text": "and",
+   "start": 36.418,
+   "end": 36.606,
+   "beat": "rails"
+  },
+  {
+   "text": "a",
+   "start": 36.617,
+   "end": 36.65,
+   "beat": "rails"
+  },
+  {
+   "text": "half",
+   "start": 36.661,
+   "end": 36.971,
+   "beat": "rails"
+  },
+  {
+   "text": "at",
+   "start": 36.982,
+   "end": 37.048,
+   "beat": "rails"
+  },
+  {
+   "text": "a",
+   "start": 37.059,
+   "end": 37.103,
+   "beat": "rails"
+  },
+  {
+   "text": "time",
+   "start": 37.114,
+   "end": 37.546,
+   "beat": "rails"
+  },
+  {
+   "text": "The",
+   "start": 38.542,
+   "end": 38.675,
+   "beat": "trip"
+  },
+  {
+   "text": "trip",
+   "start": 38.686,
+   "end": 38.918,
+   "beat": "trip"
+  },
+  {
+   "text": "took",
+   "start": 38.929,
+   "end": 39.073,
+   "beat": "trip"
+  },
+  {
+   "text": "twenty-three",
+   "start": 39.084,
+   "end": 39.593,
+   "beat": "trip"
+  },
+  {
+   "text": "days",
+   "start": 39.604,
+   "end": 40.024,
+   "beat": "trip"
+  },
+  {
+   "text": "and",
+   "start": 40.201,
+   "end": 40.301,
+   "beat": "trip"
+  },
+  {
+   "text": "covered",
+   "start": 40.312,
+   "end": 40.6,
+   "beat": "trip"
+  },
+  {
+   "text": "almost",
+   "start": 40.611,
+   "end": 40.998,
+   "beat": "trip"
+  },
+  {
+   "text": "nine",
+   "start": 41.009,
+   "end": 41.263,
+   "beat": "trip"
+  },
+  {
+   "text": "hundred",
+   "start": 41.274,
+   "end": 41.562,
+   "beat": "trip"
+  },
+  {
+   "text": "metres",
+   "start": 41.573,
+   "end": 42.038,
+   "beat": "trip"
+  },
+  {
+   "text": "It",
+   "start": 43.05,
+   "end": 43.205,
+   "beat": "safe"
+  },
+  {
+   "text": "arrived",
+   "start": 43.216,
+   "end": 43.581,
+   "beat": "safe"
+  },
+  {
+   "text": "in",
+   "start": 43.592,
+   "end": 43.692,
+   "beat": "safe"
+  },
+  {
+   "text": "one",
+   "start": 43.703,
+   "end": 43.924,
+   "beat": "safe"
+  },
+  {
+   "text": "piece",
+   "start": 43.935,
+   "end": 44.278,
+   "beat": "safe"
+  },
+  {
+   "text": "and",
+   "start": 44.444,
+   "end": 44.521,
+   "beat": "safe"
+  },
+  {
+   "text": "it's",
+   "start": 44.532,
+   "end": 44.665,
+   "beat": "safe"
+  },
+  {
+   "text": "safe",
+   "start": 44.676,
+   "end": 44.908,
+   "beat": "safe"
+  },
+  {
+   "text": "from",
+   "start": 44.919,
+   "end": 45.041,
+   "beat": "safe"
+  },
+  {
+   "text": "the",
+   "start": 45.052,
+   "end": 45.119,
+   "beat": "safe"
+  },
+  {
+   "text": "sea",
+   "start": 45.13,
+   "end": 45.318,
+   "beat": "safe"
+  },
+  {
+   "text": "once",
+   "start": 45.329,
+   "end": 45.572,
+   "beat": "safe"
+  },
+  {
+   "text": "again",
+   "start": 45.583,
+   "end": 45.97,
+   "beat": "safe"
+  },
+  {
+   "text": "Would",
+   "start": 46.982,
+   "end": 47.148,
+   "beat": "cta"
+  },
+  {
+   "text": "you",
+   "start": 47.159,
+   "end": 47.247,
+   "beat": "cta"
+  },
+  {
+   "text": "have",
+   "start": 47.259,
+   "end": 47.402,
+   "beat": "cta"
+  },
+  {
+   "text": "moved",
+   "start": 47.413,
+   "end": 47.734,
+   "beat": "cta"
+  },
+  {
+   "text": "it",
+   "start": 47.745,
+   "end": 47.889,
+   "beat": "cta"
+  },
+  {
+   "text": "or",
+   "start": 48.044,
+   "end": 48.099,
+   "beat": "cta"
+  },
+  {
+   "text": "let",
+   "start": 48.11,
+   "end": 48.343,
+   "beat": "cta"
+  },
+  {
+   "text": "it",
+   "start": 48.354,
+   "end": 48.464,
+   "beat": "cta"
+  },
+  {
+   "text": "fall",
+   "start": 48.475,
+   "end": 48.852,
+   "beat": "cta"
+  },
+  {
+   "text": "Tell",
+   "start": 49.609,
+   "end": 49.83,
+   "beat": "cta"
+  },
+  {
+   "text": "me",
+   "start": 49.841,
+   "end": 49.952,
+   "beat": "cta"
+  },
+  {
+   "text": "in",
+   "start": 49.963,
+   "end": 50.04,
+   "beat": "cta"
+  },
+  {
+   "text": "the",
+   "start": 50.051,
+   "end": 50.118,
+   "beat": "cta"
+  },
+  {
+   "text": "comments",
+   "start": 50.129,
+   "end": 50.627,
+   "beat": "cta"
+  }
+ ]
+}

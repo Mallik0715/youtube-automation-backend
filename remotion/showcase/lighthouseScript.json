@@ -1,0 +1,19 @@
+{
+  "voice": "en-GB-RyanNeural",
+  "rate": "+13%",
+  "gap": 0.14,
+  "beats": [
+    { "id": "hook", "text": "This lighthouse was about to fall into the ocean." },
+    { "id": "move", "text": "So engineers picked it up, and rolled it away." },
+    { "id": "built", "text": "North Carolina, 1870. The Cape Hatteras lighthouse stands about four hundred and sixty metres from the sea." },
+    { "id": "erode", "text": "But every storm drags a little more of the beach away." },
+    { "id": "close", "text": "By the 1990s, the waves were almost at its base." },
+    { "id": "heavy", "text": "It's sixty metres of brick, and it weighs four thousand eight hundred tons." },
+    { "id": "cut", "text": "First, they cut it free from its foundation, and slid steel beams underneath." },
+    { "id": "lift", "text": "Then hydraulic jacks lifted the whole tower." },
+    { "id": "rails", "text": "It rode inland on steel rails, pushed about a metre and a half at a time." },
+    { "id": "trip", "text": "The trip took twenty-three days, and covered almost nine hundred metres." },
+    { "id": "safe", "text": "It arrived in one piece, and it's safe from the sea once again." },
+    { "id": "cta", "text": "Would you have moved it, or let it fall? Tell me in the comments." }
+  ]
+}

@@ -32,6 +32,31 @@ const POSTS = {
       "#reels #pisa #leaningtower #history #engineering #italy #facts #didyouknow",
     ].join("\n"),
   },
+  lighthouse: {
+    file: "storage/showcase_lighthouse.mp4",
+    title: "They Moved a Whole Lighthouse Before the Ocean Took It #shorts",
+    description: [
+      "The Cape Hatteras Lighthouse was about to fall into the ocean. So in 1999, engineers picked it up and rolled it inland.",
+      "",
+      "1870: built about 460 m (1,500 ft) from the sea",
+      "By the 1990s: storms had eaten the beach and the waves were almost at its base",
+      "60 m tall, about 4,800 tons of brick",
+      "Cut from its foundation, lifted by hydraulic jacks, pushed along steel rails",
+      "23 days, 2,900 ft (about 884 m) inland",
+      "",
+      "Would you have moved it, or let it fall? 👇",
+      "",
+      "#shorts #lighthouse #capehatteras #engineering #history #outerbanks #facts",
+    ].join("\n"),
+    tags: ["cape hatteras lighthouse", "lighthouse move", "engineering", "history", "outer banks", "north carolina", "facts", "shorts"],
+    caption: [
+      "This lighthouse was about to fall into the ocean 🌊 So in 1999 they cut it free, jacked it up and rolled it 2,900 ft inland in 23 days.",
+      "",
+      "Move it, or let it fall? 👇",
+      "",
+      "#reels #lighthouse #capehatteras #engineering #history #outerbanks #facts #didyouknow",
+    ].join("\n"),
+  },
 };
 
 (async () => {

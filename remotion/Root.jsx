@@ -3,6 +3,7 @@ import { Composition } from "remotion";
 import { Skit } from "./Skit";
 import { MotionShort } from "./MotionShort";
 import { Pisa, PISA_FPS, PISA_FRAMES } from "./showcase/Pisa";
+import { Lighthouse, LIGHTHOUSE_FPS, LIGHTHOUSE_FRAMES } from "./showcase/Lighthouse";
 
 export const FPS = 30;
 
@@ -111,5 +112,6 @@ export const Root = () => (
     })}
   />
   <Composition id="Pisa" component={Pisa} fps={PISA_FPS} width={1080} height={1920} durationInFrames={PISA_FRAMES} />
+  <Composition id="Lighthouse" component={Lighthouse} fps={LIGHTHOUSE_FPS} width={1080} height={1920} durationInFrames={LIGHTHOUSE_FRAMES} />
   </>
 );
