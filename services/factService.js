@@ -24,10 +24,20 @@ function loadFact(id) {
   return { ...JSON.parse(fs.readFileSync(factFile(id), "utf8")), file: `facts/${id}` };
 }
 
+/** Topics a hand-made showcase short covers (scripts/showcase/posts.js): never also posted as an automatic fact */
+function showcaseTopics() {
+  try {
+    return new Set(Object.values(require("../scripts/showcase/posts").POSTS).map((p) => p.topic).filter(Boolean));
+  } catch {
+    return new Set();
+  }
+}
+
 /** The next written fact that isn't on YouTube yet (topics.json order), or null */
 function nextFact() {
   const videos = progress().videos || {};
-  const t = topics().find((x) => fs.existsSync(factFile(x.id)) && !videos[key(x.id)]);
+  const skip = showcaseTopics();
+  const t = topics().find((x) => fs.existsSync(factFile(x.id)) && !videos[key(x.id)] && !skip.has(x.id));
   return t ? t.id : null;
 }
 

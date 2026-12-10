@@ -7,6 +7,7 @@ const { selectComposition, renderMedia } = require("@remotion/renderer");
 const { pickMusicTrack, FFMPEG } = require("./videoBuilderService");
 const { runFfmpeg } = require("./dialogueVoiceService");
 const { world3d, threeScenes, chromiumOptionsFor } = require("./remotionGl");
+const { factCards } = require("../remotion/factCards");
 
 const ENTRY = path.join(__dirname, "../remotion/index.jsx");
 // assets/ is served to the video, so it can load assets/backgrounds/<key>.jpg
@@ -75,8 +76,14 @@ function voiceEnvelope(voicePath, frames) {
 // sounds automatically; script lines can ask for one with `sfx`.
 const SFX_VOLUME = { boom: 0.55, whoosh: 0.4, stinger: 0.75, knock: 0.9, thunder: 0.7, footsteps: 0.6, pop: 0.35 };
 
-function sfxEvents(lines, endCard, hook) {
+function sfxEvents(lines, endCard, hook, world = false) {
   const events = [];
+  if (world) {
+    // 3D videos: a soft whoosh on every camera cut and a pop on every number / year card (remotion/factCards.js)
+    lines.forEach((l, i) => { if (i > 0 && l.speaker !== "CARD") events.push({ name: "whoosh", at: Math.max(0, l.start - 0.12), volume: 0.14 }); });
+    const hookEnd = Math.min(3.6, Math.max(2.6, (lines.find(l => l.speaker !== "CARD") || { end: 2.6 }).end));
+    factCards(lines).filter(c => c.at > hookEnd).forEach(c => events.push({ name: "pop", at: c.at, volume: 0.32 }));
+  }
   if (hook) events.push({ name: "pop", at: 0.05 });
   lines.forEach((l, i) => {
     const prev = lines[i - 1];
@@ -167,12 +174,12 @@ async function renderSkit(timedDialogue, voicePath, voiceDuration, options = {})
     musicFilter = "[2:a]anull[music]";
   }
 
-  const events = sfxEvents(timedDialogue.lines, card, hook);
+  const events = sfxEvents(timedDialogue.lines, card, hook, inputProps.world3d);
   console.log(`🔊 ${events.length} sound effect(s)`);
   const sfxFilters = events.map((e, i) => {
     args.push("-i", path.join(SFX_DIR, `${e.name}.mp3`));
     const ms = Math.round(e.at * 1000);
-    return `[${3 + i}:a]adelay=${ms}|${ms},volume=${SFX_VOLUME[e.name] ?? 0.6}[s${i}]`;
+    return `[${3 + i}:a]adelay=${ms}|${ms},volume=${e.volume ?? SFX_VOLUME[e.name] ?? 0.6}[s${i}]`;
   });
   const mixInputs = ["[voice]", "[music]", ...events.map((_, i) => `[s${i}]`)];
 

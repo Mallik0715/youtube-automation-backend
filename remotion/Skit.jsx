@@ -7,6 +7,8 @@ import { VECTOR_SCENES, VectorFront } from "./Scenes";
 import { DoorOverlay, PhoneScreen, PeekShot, CarShot, FightCloud } from "./Actions";
 import { loadFont } from "@remotion/google-fonts/Montserrat";
 import { World3D } from "./world/World3D";
+import { YearCard, Stat, HookTitle } from "./showcase/common/kit";
+import { lineWords, factCards } from "./factCards";
 
 // Character placement (px on the 1080x1920 canvas). The SVG is 400x900 units, feet at y=868.
 const FEET_Y = FLOOR_Y + 330;
@@ -239,6 +241,37 @@ function whipAt(lines, t) {
   return { blur: 12 * k, zoom: 1 + 0.04 * k };
 }
 
+// The big hook title stays through the first line (2.6-3.6 s)
+export const hookEndOf = (lines) => {
+  const first = lines.find(l => l.speaker !== "CARD");
+  return Math.min(3.6, Math.max(2.6, first ? first.end : 2.6));
+};
+
+// "Engineers *sawed apart* a 3,000-year-old temple!" -> 2-3 lines of up to 3 words, starred words in yellow
+function hookLines(text) {
+  const words = String(text).split(/\s+/).filter(Boolean);
+  const hot = [];
+  let inStar = false;
+  const clean = words.map(w => {
+    const starts = w.startsWith("*"), ends = /\*[^a-z0-9]*$/i.test(w);
+    const c = w.replace(/\*/g, "").toUpperCase();
+    if (starts || inStar) hot.push(c);
+    if (starts && !ends) inStar = true;
+    if (ends) inStar = false;
+    return c;
+  });
+  // short lines so the title can be big: wrap at ~13 characters
+  const lines = [];
+  for (const w of clean) {
+    const cur = lines[lines.length - 1];
+    if (cur && (cur.join(" ") + " " + w).length <= 13) cur.push(w);
+    else lines.push([w]);
+  }
+  const longest = Math.max(...lines.map(l => l.join(" ").length));
+  const size = Math.max(60, Math.min(lines.length > 3 ? 84 : 96, Math.floor(980 / (longest * 0.74))));
+  return { lines, hot, size };
+}
+
 function ProgressBar({ t, duration }) {
   return (
     <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 12, background: "rgba(0,0,0,0.35)" }}>
@@ -251,13 +284,10 @@ function Captions({ lines, t, frame, fps, words: perCaption = WORDS_PER_CAPTION,
   const line = lines.find(l => l.speaker !== "CARD" && !l.choice && t >= l.start && t <= l.end + 0.15);
   if (!line) return null;
 
-  const words = line.text.split(/\s+/).filter(Boolean);
-  // Each word gets time in proportion to its length (long words take longer to say than "a")
-  const weight = words.map(w => w.length + 2);
-  const total = weight.reduce((a, b) => a + b, 0);
-  const startOf = [];
-  let acc = 0;
-  for (const w of weight) { startOf.push(line.start + (line.end - line.start) * (acc / total)); acc += w; }
+  // Each word gets time in proportion to its length; spelled-out numbers become digits ("3,000"), *stars* go
+  const lw = lineWords(line);
+  const words = lw.map(w => w.text);
+  const startOf = lw.map(w => w.start);
   let wordIdx = 0;
   startOf.forEach((s, i) => { if (s <= t) wordIdx = i; });
   // Chunks of up to 3 words that never run across a full stop or comma ("TIME." / "THEN HE...")
@@ -312,10 +342,10 @@ function Captions({ lines, t, frame, fps, words: perCaption = WORDS_PER_CAPTION,
         }}>{label}</div>
       )}
       {chunk.map((w, i) => (
-        <span key={i} style={{ ...(bottom ? wordPop(t - startOf[chunkStart + i]) : null), color: offscreen ? (chunkStart + i === wordIdx ? "#fff" : ghostColor) : chunkStart + i === wordIdx ? (line.thought ? "#C58BFF" : line.via ? "#5CE1E6" : accent) : "#fff" }}>
+        <span key={i} style={{ ...(bottom ? wordPop(t - startOf[chunkStart + i]) : null), marginRight: i < chunk.length - 1 ? "0.3em" : 0, color: offscreen ? (chunkStart + i === wordIdx ? "#fff" : ghostColor) : chunkStart + i === wordIdx ? (line.thought ? "#C58BFF" : line.via ? "#5CE1E6" : accent) : bottom && lw[chunkStart + i].num ? "#FFD60A" : "#fff" }}>
           {w}
         </span>
-      )).flatMap((el, i) => (i < chunk.length - 1 ? [el, " "] : [el]))}
+      ))}
     </div>
   );
 }
@@ -493,6 +523,8 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
   const t = frame / fps;
+  const cards = React.useMemo(() => (world3d ? factCards(lines) : []), [lines, world3d]);
+  const cardOn = cards.some(c => t >= c.at && t <= c.until && c.at > hookEndOf(lines));
 
   const idx = currentLineIndex(lines, t);
   const choiceLine = lines.find(l => l.choice);
@@ -820,7 +852,7 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
         return <Prop name={line.prop} at={line.propAt ?? line.start} until={until} t={t} frame={frame} fps={fps} x={x} y={y} size={size} held={!!holdInfo} />;
       })()}
       <Captions lines={lines} t={t} frame={frame} fps={fps} words={world3d ? 2 : WORDS_PER_CAPTION} bottom={!!world3d} />
-      {world3d && line.speaker !== "CARD" && (() => {
+      {world3d && line.speaker !== "CARD" && !cardOn && t > hookEndOf(lines) && (() => {
         const em = line.emotion;
         const mark = em === "surprised" || em === "scared" || line.fx === "shake" ? "!" : (em === "worried" || em === "confused" || em === "dizzy" || /\?/.test(line.text || "")) ? "?" : null;
         if (!mark) return null;
@@ -839,7 +871,20 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
         );
       })()}
       {line.speaker === "CARD" && t <= line.end + 0.3 && <TitleCard line={line} t={t} frame={frame} fps={fps} />}
-      {hook && line.speaker !== "CARD" && !(choiceLine && t >= choiceLine.start) && !(endCard && t >= endCard.start) && <HookBanner text={hook} frame={frame} fps={fps} />}
+      {world3d && (() => {
+        // Showcase-style: the hook stomps in big, then a card pops for every year / number the narrator says
+        const hookEnd = hookEndOf(lines);
+        const visible = cards.filter(c => t >= c.at && t <= c.until && c.at > hookEnd);
+        return (
+          <div style={{ position: "absolute", inset: 0, fontFamily: FONT }}>
+            {hook && <HookTitle t={t} font={FONT} lines={hookLines(hook).lines} hot={hookLines(hook).hot} to={hookEnd} size={hookLines(hook).size} />}
+            {visible.map((c, k) => c.kind === "year"
+              ? <YearCard key={`${c.at}`} t={t} from={c.at} to={c.until} year={c.big} tag="YEAR" y={c.row ? 430 : 230} />
+              : <Stat key={`${c.at}`} t={t} from={c.at} to={c.until} top={c.top || " "} big={c.big} y={c.row ? 430 : 230} tilt={c.row ? -2 : 2} />)}
+          </div>
+        );
+      })()}
+      {hook && !world3d && line.speaker !== "CARD" && !(choiceLine && t >= choiceLine.start) && !(endCard && t >= endCard.start) && <HookBanner text={hook} frame={frame} fps={fps} />}
       {choiceLine && t >= choiceLine.start && <ChoiceCard line={choiceLine} t={t} frame={frame} fps={fps} />}
       {endCard && !endCard.choice && <EndCard card={endCard} t={t} frame={frame} fps={fps} />}
       {world3d && <ProgressBar t={t} duration={durationInFrames / fps} />}

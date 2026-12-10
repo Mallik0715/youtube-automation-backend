@@ -16,7 +16,7 @@ jobs:
   upload:
     runs-on: ubuntu-latest
     # 3D renders on the runner CPU (no graphics card) take a while
-    timeout-minutes: 120
+    timeout-minutes: 220
     permissions:
       contents: write
     steps:
@@ -85,6 +85,17 @@ jobs:
         # Up to 3 tries if the free voice service is down for a while. Progress is reset before each
         # retry so a failed try never skips a part.
         run: |
+          # A hand-made showcase short waiting in the queue (scripts/showcase/posts.js) takes this slot first.
+          # If it can't be rendered or posted in time, the slot falls back to an automatic fact.
+          NEXT=$(node scripts/showcase/next.js)
+          if [ -n "$NEXT" ]; then
+            echo "Posting the queued showcase short: $NEXT"
+            if timeout 110m node scripts/showcase/render.js --comp "$NEXT" --concurrency 2 && node scripts/showcase/upload.js "$NEXT" --record; then
+              exit 0
+            fi
+            echo "Showcase short failed - posting an automatic fact instead"
+            git checkout -- services/series_progress.json
+          fi
           for try in 1 2 3; do
             npm run fact -- --upload && exit 0
             echo "Attempt $try failed - waiting 3 minutes before retrying"

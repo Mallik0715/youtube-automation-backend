@@ -1,0 +1,21 @@
+{
+  "voice": "en-GB-RyanNeural",
+  "rate": "+18%",
+  "gap": 0.14,
+  "beats": [
+    { "id": "hook", "text": "This temple was about to drown." },
+    { "id": "cut", "text": "So engineers sawed it into pieces." },
+    { "id": "egypt", "text": "Egypt, the 1960s. A huge new dam on the Nile is about to flood the whole valley." },
+    { "id": "temple", "text": "In the way is Abu Simbel, carved into a cliff for Pharaoh Ramesses the Second, over three thousand years ago." },
+    { "id": "statues", "text": "Four giant statues of the king guard the entrance." },
+    { "id": "rising", "text": "And the water is coming." },
+    { "id": "world", "text": "Countries around the world joined in to save it." },
+    { "id": "saw", "text": "From 1964, workers sliced the temples into more than one thousand blocks." },
+    { "id": "blocks", "text": "Many weighed about twenty tonnes, and every single one was numbered." },
+    { "id": "lift", "text": "Cranes lifted them, block by block, up the hill." },
+    { "id": "rebuild", "text": "They rebuilt it sixty-five metres higher, and two hundred metres back, inside a man-made hill." },
+    { "id": "puzzle", "text": "A giant jigsaw puzzle, put back together on a shelf above the flood." },
+    { "id": "sun", "text": "And twice a year, the sunrise still reaches deep inside, and lights up the statues." },
+    { "id": "cta", "text": "Would you have moved it, or let it drown? Tell me in the comments." }
+  ]
+}
