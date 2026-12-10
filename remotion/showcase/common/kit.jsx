@@ -159,6 +159,7 @@ export function Captions({ t, font, chunks, hot, top = 1180 }) {
       <div style={{ fontFamily: font, fontWeight: 900, fontSize: 104, lineHeight: 1.05, textAlign: "center", letterSpacing: -1 }}>
         {c.words.map((w, i) => {
           const isHot = hot.has(clean(w.text)) || /^[0-9,.]+s?$/.test(w.text.replace(/[.,!?]$/, ""));
+          const pop = 1 + 0.12 * Math.max(0, 1 - Math.abs(t - w.start - 0.06) / 0.14);
           return (
             <span key={i} style={{
               color: isHot ? YEL : "#ffffff",
@@ -166,8 +167,9 @@ export function Captions({ t, font, chunks, hot, top = 1180 }) {
               paintOrder: "stroke fill",
               textShadow: "0 10px 0 rgba(0,0,0,0.35)",
               opacity: t >= w.start - 0.02 ? 1 : 0.55,
-              marginRight: i < c.words.length - 1 ? 24 : 0,
+              marginRight: i < c.words.length - 1 ? 34 : 0,
               display: "inline-block",
+              transform: `scale(${pop}) rotate(${(pop - 1) * (i % 2 ? 12 : -12)}deg)`,
             }}>{w.text.replace(/[.!?]$/, "").replace(/,$/, "")}</span>
           );
         })}

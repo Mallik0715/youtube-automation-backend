@@ -225,6 +225,28 @@ function shakeOffset(line, t, strength = 22) {
   return { x: Math.sin(k * 90) * amp, y: Math.cos(k * 70) * amp * 0.7 };
 }
 
+// The word being spoken punches up a little (same feel as the hand-made showcase shorts)
+function wordPop(dt) {
+  const k = Math.max(0, 1 - Math.abs(dt - 0.06) / 0.14);
+  return { display: "inline-block", transform: `scale(${1 + 0.14 * k}) rotate(${-2 * k}deg)` };
+}
+
+// Whip blur + small zoom right at every camera cut
+function whipAt(lines, t) {
+  let d = Infinity;
+  for (let i = 1; i < lines.length; i++) d = Math.min(d, Math.abs(t - lines[i].start));
+  const k = Math.max(0, 1 - d / 0.1);
+  return { blur: 12 * k, zoom: 1 + 0.04 * k };
+}
+
+function ProgressBar({ t, duration }) {
+  return (
+    <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 12, background: "rgba(0,0,0,0.35)" }}>
+      <div style={{ width: `${Math.min(100, (t / duration) * 100)}%`, height: "100%", background: "#FFC93C" }} />
+    </div>
+  );
+}
+
 function Captions({ lines, t, frame, fps, words: perCaption = WORDS_PER_CAPTION, bottom = false }) {
   const line = lines.find(l => l.speaker !== "CARD" && !l.choice && t >= l.start && t <= l.end + 0.15);
   if (!line) return null;
@@ -290,10 +312,10 @@ function Captions({ lines, t, frame, fps, words: perCaption = WORDS_PER_CAPTION,
         }}>{label}</div>
       )}
       {chunk.map((w, i) => (
-        <span key={i} style={{ color: offscreen ? (chunkStart + i === wordIdx ? "#fff" : ghostColor) : chunkStart + i === wordIdx ? (line.thought ? "#C58BFF" : line.via ? "#5CE1E6" : accent) : "#fff" }}>
-          {w}{i < chunk.length - 1 ? " " : ""}
+        <span key={i} style={{ ...(bottom ? wordPop(t - startOf[chunkStart + i]) : null), color: offscreen ? (chunkStart + i === wordIdx ? "#fff" : ghostColor) : chunkStart + i === wordIdx ? (line.thought ? "#C58BFF" : line.via ? "#5CE1E6" : accent) : "#fff" }}>
+          {w}
         </span>
-      ))}
+      )).flatMap((el, i) => (i < chunk.length - 1 ? [el, " "] : [el]))}
     </div>
   );
 }
@@ -469,7 +491,7 @@ function ChoiceCard({ line, t, frame, fps }) {
  */
 export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgrounds = [], looks = null, threeScenes = [], world3d = false }) {
   const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
+  const { fps, durationInFrames } = useVideoConfig();
   const t = frame / fps;
 
   const idx = currentLineIndex(lines, t);
@@ -628,7 +650,10 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
   if (world3d) {
     // the whole stage in 3D (remotion/world): set, cast and camera from the script
     stage = (
-      <AbsoluteFill>
+      <AbsoluteFill style={(() => {
+        const w = whipAt(lines, t);
+        return { filter: `saturate(1.1) contrast(1.05)${w.blur > 0.2 ? ` blur(${w.blur.toFixed(1)}px)` : ""}`, transform: `scale(${w.zoom})` };
+      })()}>
         <World3D lines={lines} scene={scene} frame={frame} fps={fps} looks={looks} mouth={mouth} />
       </AbsoluteFill>
     );
@@ -817,6 +842,7 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
       {hook && line.speaker !== "CARD" && !(choiceLine && t >= choiceLine.start) && !(endCard && t >= endCard.start) && <HookBanner text={hook} frame={frame} fps={fps} />}
       {choiceLine && t >= choiceLine.start && <ChoiceCard line={choiceLine} t={t} frame={frame} fps={fps} />}
       {endCard && !endCard.choice && <EndCard card={endCard} t={t} frame={frame} fps={fps} />}
+      {world3d && <ProgressBar t={t} duration={durationInFrames / fps} />}
       {audio ? <Audio src={staticFile(audio)} /> : null}
     </AbsoluteFill>
   );

@@ -100,15 +100,16 @@ function mats() {
   M.roof = new THREE.MeshStandardMaterial({ color: "#4b4f57", roughness: 0.7 });
   M.red = new THREE.MeshStandardMaterial({ color: "#b8382c", roughness: 0.7 });
   M.dist = new THREE.MeshBasicMaterial({ color: "#ffd60a", toneMapped: false, depthTest: false, transparent: true });
-  M.spark = new THREE.MeshBasicMaterial({ color: "#ffb347", toneMapped: false });
-  M.cutGlow = new THREE.MeshBasicMaterial({ color: "#ff6a1a", toneMapped: false, transparent: true });
+  M.spark = new THREE.MeshBasicMaterial({ color: new THREE.Color(4, 2.2, 0.6), toneMapped: false });
+  M.cutGlow = new THREE.MeshBasicMaterial({ color: new THREE.Color(3.2, 1.0, 0.2), toneMapped: false, transparent: true });
+  M.dust = new THREE.MeshStandardMaterial({ color: "#e3cf9c", roughness: 1, transparent: true, opacity: 0.7 });
   M.beam = new THREE.MeshBasicMaterial({ color: "#fff2b0", transparent: true, opacity: 0.16, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide, toneMapped: false });
   return M;
 }
 
 // ------------------------------------------------------------------ sky state (storm-aware)
-export function skyState(t) {
-  const s = skyAt(t);
+export function skyState(t, skyFn = skyAt) {
+  const s = skyFn(t);
   let elev, az = 0.55;
   if (s.timelapse >= 0) {
     elev = Math.sin(s.sunAngle) * 1.1;
@@ -139,7 +140,7 @@ export function Clouds({ t, sky }) {
   const drift = sky.timelapse >= 0 ? sky.timelapse * 160 : t * (1.4 + sky.storm * 6);
   const low = sky.storm * 25;
   return CLOUDS.map((c) => (
-    <group key={c.seed} position={[c.x + drift, c.y - low, c.z]} scale={c.s * (1 + sky.storm * 0.5)}>
+    <group key={c.seed} position={[c.x + drift, c.y - low, c.z]} scale={c.s * (1 + sky.storm * 0.5)} userData={{ noink: true }}>
       {Array.from({ length: c.n }, (_, j) => (
         <mesh key={j} material={mat} position={[(j - c.n / 2) * 0.85 + hash(c.seed * 10 + j) * 0.4, Math.sin(j * 1.7) * 0.25 + (j % 2) * 0.3, hash(c.seed + j) * 0.6]} scale={[1, 0.8, 0.9]}>
           <sphereGeometry args={[0.7 + hash(c.seed * 3 + j) * 0.55, 14, 10]} />
@@ -153,9 +154,18 @@ export function Clouds({ t, sky }) {
 const SHAFT_H = 25;
 export const TOWER_H = 3.2 + SHAFT_H + 6.2;
 
-function Lighthouse({ t, night }) {
+/** lamp: 1 = lit, 0 = dead. cut: the front half of the shaft is removed to show the spiral stairs. */
+export function Lighthouse({ t, night, lamp = 1, cut = false, stairGlow = 0 }) {
   const m = mats();
-  m.glass.emissiveIntensity = lerp(0.6, 3.2, night);
+  m.glass.emissiveIntensity = lerp(0.6, 3.2, night) * lamp;
+  m.glass.color.set(new THREE.Color("#3a4250").lerp(new THREE.Color("#fff3c4"), lamp));
+  if (!M.stair) {
+    M.stair = new THREE.MeshStandardMaterial({ color: "#8a8f99", roughness: 0.6, metalness: 0.4 });
+    M.inner = new THREE.MeshStandardMaterial({ color: "#d9d2c3", roughness: 0.9, side: THREE.DoubleSide });
+  }
+  M.stair.emissive.set("#ffb000");
+  M.stair.emissiveIntensity = stairGlow;
+  const half = cut ? [Math.PI / 2, Math.PI] : [0, Math.PI * 2];
   const y0 = 3.2, y1 = y0 + SHAFT_H;
   const posts = [];
   for (let i = 0; i < 20; i++) {
@@ -171,14 +181,16 @@ function Lighthouse({ t, night }) {
   return (
     <group>
       {/* octagonal granite + brick base with a door */}
-      <mesh position={[0, 1.6, 0]} material={m.granite} castShadow receiveShadow><cylinderGeometry args={[3.7, 4.0, 3.2, 8]} /></mesh>
+      <mesh position={[0, 1.6, 0]} material={m.granite} castShadow receiveShadow><cylinderGeometry args={[3.7, 4.0, 3.2, 8, 1, cut, ...half]} /></mesh>
       <mesh position={[0, 3.05, 0]} material={m.black}><cylinderGeometry args={[3.85, 3.8, 0.3, 8]} /></mesh>
-      <mesh position={[0, 1.2, 3.72]} material={m.door}><boxGeometry args={[1.2, 2.2, 0.2]} /></mesh>
-      <mesh position={[0, 2.45, 3.74]} material={m.red}><boxGeometry args={[1.6, 0.25, 0.2]} /></mesh>
+      {!cut && <mesh position={[0, 1.2, 3.72]} material={m.door}><boxGeometry args={[1.2, 2.2, 0.2]} /></mesh>}
+      {!cut && <mesh position={[0, 2.45, 3.74]} material={m.red}><boxGeometry args={[1.6, 0.25, 0.2]} /></mesh>}
       {/* the striped shaft */}
-      <mesh position={[0, (y0 + y1) / 2, 0]} material={m.stripes} castShadow receiveShadow><cylinderGeometry args={[2.05, 3.1, SHAFT_H, 48, 1]} /></mesh>
+      <mesh position={[0, (y0 + y1) / 2, 0]} material={m.stripes} castShadow receiveShadow><cylinderGeometry args={[2.05, 3.1, SHAFT_H, 48, 1, cut, ...half]} /></mesh>
+      {cut && <mesh position={[0, (y0 + y1) / 2, 0]} material={M.inner}><cylinderGeometry args={[1.85, 2.85, SHAFT_H, 48, 1, true, ...half]} /></mesh>}
+      {cut && <Stairs y0={y0} y1={y1} />}
       {/* a few windows up the shaft */}
-      {[8, 14, 20].map((y, i) => (
+      {!cut && [8, 14, 20].map((y, i) => (
         <mesh key={y} position={[Math.sin(i * 2.1) * (3.0 - (y - 3) * 0.042), y, Math.cos(i * 2.1) * (3.0 - (y - 3) * 0.042)]} rotation={[0, i * 2.1, 0]} material={m.black}>
           <boxGeometry args={[0.45, 0.9, 0.2]} />
         </mesh>
@@ -194,7 +206,7 @@ function Lighthouse({ t, night }) {
       <mesh position={[0, y1 + 4.4, 0]} material={m.black} castShadow><coneGeometry args={[1.85, 1.3, 24]} /></mesh>
       <mesh position={[0, y1 + 5.3, 0]} material={m.black}><sphereGeometry args={[0.32, 12, 10]} /></mesh>
       <mesh position={[0, y1 + 5.85, 0]} material={m.black}><cylinderGeometry args={[0.04, 0.04, 0.8, 6]} /></mesh>
-      {night > 0.05 && (
+      {night > 0.05 && lamp > 0.5 && (
         <group position={[0, y1 + 3.3, 0]} rotation={[0, beamRot, 0]}>
           {[0, Math.PI].map((r) => (
             <mesh key={r} rotation={[0, r, Math.PI / 2]} position={[Math.cos(r) * 32, 0, -Math.sin(r) * 32]} material={M.beam}>
@@ -203,6 +215,28 @@ function Lighthouse({ t, night }) {
           ))}
         </group>
       )}
+    </group>
+  );
+}
+
+/** spiral iron stairs inside the shaft (seen in the cut-away) */
+const STEPS = 96;
+function Stairs({ y0, y1 }) {
+  const out = [];
+  for (let i = 0; i < STEPS; i++) {
+    const k = i / STEPS, y = y0 + 0.3 + k * (y1 - y0 - 0.6);
+    const r = lerp(3.1, 2.05, (y - y0) / (y1 - y0)) - 0.95;
+    const a = i * 0.5;
+    out.push(
+      <mesh key={i} position={[Math.sin(a) * r * 0.55, y, Math.cos(a) * r * 0.55]} rotation={[0, a, 0]} material={M.stair}>
+        <boxGeometry args={[0.55, 0.1, r * 1.05]} />
+      </mesh>
+    );
+  }
+  return (
+    <group>
+      {out}
+      <mesh position={[0, (y0 + y1) / 2, 0]} material={M.stair}><cylinderGeometry args={[0.18, 0.18, y1 - y0, 10]} /></mesh>
     </group>
   );
 }
@@ -265,7 +299,41 @@ function Dollies({ h, t, moving }) {
 }
 
 /** the whole moving assembly: tower on its frame, raised by jacks or riding on dollies */
+/** what the narrator is naming glows: beams while "steel beams", jacks while lifting, rails while rolling */
+function highlight(t) {
+  const m = mats();
+  const pulse = 0.5 + 0.5 * Math.sin(t * 9);
+  const on = (a, b) => (t >= a && t < b ? ramp(t, a, a + 0.3) * (1 - ramp(t, b - 0.3, b)) : 0);
+  m.steel.emissive.set("#3b82f6");
+  m.steel.emissiveIntensity = 0.9 * pulse * on(KEY.slid, BEAT.cut.end + 0.6);
+  m.yellow.emissive.set("#ffb000");
+  m.yellow.emissiveIntensity = 0.7 * pulse * on(BEAT.lift.start + 0.4, BEAT.lift.end);
+  m.steelLight.emissive.set("#22c55e");
+  m.steelLight.emissiveIntensity = 0.8 * pulse * on(BEAT.rails.start + 0.3, KEY.pushed);
+}
+
+/** sand kicked up by the dollies while the tower rolls */
+function Dust({ t, x }) {
+  const m = mats();
+  const speed = Math.abs(towerX(t) - towerX(t - 0.1)) * 10;
+  if (speed < 0.3) return null;
+  const out = [];
+  for (let i = 0; i < 24; i++) {
+    const life = (t * 1.8 + hash(i)) % 1;
+    const side = i % 2 ? 2 : -2;
+    const wx = (hash(i + 1) - 0.2) * 9 + life * 2.5;
+    out.push(
+      <mesh key={i} position={[x + wx, 0.3 + life * 1.4, side + (hash(i + 2) - 0.5) * 1.5]} material={m.dust} scale={(0.25 + life * 0.6) * Math.min(1, speed / 2)}>
+        <sphereGeometry args={[1, 8, 6]} />
+      </mesh>
+    );
+  }
+  m.dust.opacity = 0.55;
+  return out;
+}
+
 export function TowerRig({ t, night }) {
+  highlight(t);
   const x = towerX(t);
   const lift = liftAt(t);
   const gap = gapAt(t);
@@ -316,6 +384,10 @@ function Saw({ t, y }) {
 }
 
 /** foundation plinths: the original one (left behind) and the new one inland */
+export function MovingDust({ t }) {
+  return dolliesOn(t) ? <Dust t={t} x={towerX(t)} /> : null;
+}
+
 export function Foundations({ t }) {
   const m = mats();
   return (
@@ -364,13 +436,13 @@ export function PushJack({ t }) {
 }
 
 // ------------------------------------------------------------------ beach + ocean
-export function Beach({ t }) {
+export function Beach({ t, shore: shoreIn }) {
   const sandMat = useMemo(() => new THREE.MeshStandardMaterial({ map: sand(), roughness: 1 }), []);
   const wetMat = useMemo(() => new THREE.MeshStandardMaterial({ color: "#b99b62", roughness: 0.5 }), []);
   const duneMat = useMemo(() => new THREE.MeshStandardMaterial({ map: sand(), color: "#f0dfb0", roughness: 1 }), []);
   const grass = useMemo(() => new THREE.MeshStandardMaterial({ color: "#7c9a4a", roughness: 1 }), []);
   const floorMat = useMemo(() => new THREE.MeshStandardMaterial({ color: "#0f6a8e", roughness: 1 }), []);
-  const shore = shoreAt(t);
+  const shore = shoreIn ?? shoreAt(t);
   return (
     <group>
       {/* the beach ends at the water; beyond it only the sea floor */}
@@ -423,7 +495,7 @@ const OCEAN_GEO = () => {
   return g;
 };
 
-export function Ocean({ t, storm }) {
+export function Ocean({ t, storm, shore: shoreIn }) {
   const geo = useMemo(OCEAN_GEO, []);
   const mat = useMemo(() => new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.18, metalness: 0.05, flatShading: true }), []);
   const foam = useMemo(() => new THREE.MeshStandardMaterial({ color: "#ffffff", roughness: 0.6, transparent: true, opacity: 0.9 }), []);
@@ -440,14 +512,14 @@ export function Ocean({ t, storm }) {
   }
   pos.needsUpdate = true;
   geo.computeVertexNormals();
-  const shore = shoreAt(t);
+  const shore = shoreIn ?? shoreAt(t);
   const lap = Math.sin(t * 1.3) * (0.6 + storm * 0.9);
   // breaking wave line rolling in toward the beach
   const roll = (t * 0.32) % 1;
   foam2.opacity = 0.75 * Math.sin(roll * Math.PI);
   return (
     <group>
-      <mesh geometry={geo} material={mat} position={[shore + lap, 0.1, 0]} receiveShadow />
+      <mesh geometry={geo} material={mat} position={[shore + lap, 0.1, 0]} receiveShadow userData={{ noink: true }} />
       <mesh position={[shore + lap + 0.6, 0.32, 0]} rotation={[-Math.PI / 2, 0, 0]} material={foam}><planeGeometry args={[2.4, 900]} /></mesh>
       <mesh position={[shore + 1.5 + (1 - roll) * 14, 0.45 + storm * 0.6, 0]} rotation={[-Math.PI / 2, 0, 0]} material={foam2}><planeGeometry args={[1.6 + storm * 1.2, 900]} /></mesh>
     </group>
@@ -455,15 +527,15 @@ export function Ocean({ t, storm }) {
 }
 
 /** wave spray bursting up at the shore in front of the tower */
-export function Spray({ t, strength = 1 }) {
+export function Spray({ t, strength = 1, shore: shoreIn, z0 = 0 }) {
   const mat = useMemo(() => new THREE.MeshStandardMaterial({ color: "#ffffff", roughness: 0.4, transparent: true, opacity: 0.85 }), []);
-  const shore = shoreAt(t);
+  const shore = shoreIn ?? shoreAt(t);
   const out = [];
   for (let i = 0; i < 48; i++) {
     const cyc = 2.3, ph = hash(i) * 0.35;
     const life = ((t + ph) % cyc) / 1.3;
     if (life > 1) continue;
-    const z = (hash(i + 4) - 0.5) * 14;
+    const z = z0 + (hash(i + 4) - 0.5) * 14;
     const vx = -(1.5 + hash(i + 5) * 3), vy = 4 + hash(i + 6) * 6 * strength;
     const x = shore + 0.6 + vx * life * 0.9, y = 0.3 + vy * life - 6 * life * life;
     if (y < 0.1) continue;

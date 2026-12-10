@@ -7,8 +7,9 @@ import { ThreeCanvas } from "@remotion/three";
 import { useThree } from "@react-three/fiber";
 import { loadFont } from "@remotion/google-fonts/Montserrat";
 import { clamp01 } from "./common/kit";
+import { Post } from "./common/post";
 import { cameraAt, shotAt, SHOTS, BEAT, KEY, DURATION, W, towerX } from "./lighthouse/timeline";
-import { skyState, Clouds, TowerRig, Foundations, Rails, PushJack, Beach, Ocean, Spray, Rain, Village, DistLine } from "./lighthouse/world";
+import { skyState, Clouds, TowerRig, MovingDust, Foundations, Rails, PushJack, Beach, Ocean, Spray, Rain, Village, DistLine } from "./lighthouse/world";
 import { Sky, Lights, Label, Actor } from "./pisa/world";
 import { Overlay } from "./lighthouse/overlay";
 
@@ -17,11 +18,7 @@ export const LIGHTHOUSE_FPS = 30;
 export const LIGHTHOUSE_FRAMES = Math.ceil(DURATION * LIGHTHOUSE_FPS);
 
 function CameraRig({ cam }) {
-  const { camera, gl } = useThree();
-  if (gl.toneMapping !== THREE.NeutralToneMapping) {
-    gl.toneMapping = THREE.NeutralToneMapping;
-    gl.toneMappingExposure = 1.05;
-  }
+  const { camera } = useThree();
   camera.position.set(...cam.pos);
   camera.fov = cam.fov;
   camera.near = 0.3;
@@ -35,6 +32,7 @@ const LABELS = {
   cut: { text: "CUT FREE", at: [1.2, 7.4, 9], to: [-2.6, 1.3, 3.2], accent: "#ff4d3a" },
   beams: { text: "STEEL BEAMS", at: [3.5, 7.5, 9], to: [2.2, 1.9, 5.2], accent: "#3b82f6" },
   jacks: { text: "HYDRAULIC JACKS", at: [3, 12.5, 8], to: [3.6, 1.6, 3.6], accent: "#f59e0b" },
+  oldspot: { text: "WHERE IT STOOD", at: [-11, 9, 10], to: [0, 1.1, 3.5], accent: "#ff4d3a" },
   rails: { text: "STEEL RAILS", at: [-7, 9.5, 9], to: [-9, 0.35, 2], accent: "#22c55e" },
 };
 
@@ -47,6 +45,7 @@ function World({ t }) {
   return (
     <>
       <CameraRig cam={cam} />
+      <Post />
       <fog attach="fog" args={[fogCol, 200 - sky.storm * 140, 900 - sky.storm * 450]} />
       <Sky sky={sky} />
       <Lights sky={sky} />
@@ -58,6 +57,7 @@ function World({ t }) {
       <Rails t={t} />
       <PushJack t={t} />
       <TowerRig t={t} night={night} />
+      <MovingDust t={t} />
       {(shot.name === "hook" || shot.spray) && <Spray t={t} strength={shot.name === "hook" ? 1.3 : 1} />}
       <Rain t={t} at={cam.look} amount={sky.storm > 0.6 ? sky.storm : 0} />
       {shot.dist && <DistLine t={t} from={towerX(t)} />}
@@ -102,7 +102,10 @@ const SFX = (() => {
   const per = (b.rails.end - KEY.pushed + 0.6) / 3;
   for (let i = 0; i < 3; i++) { add(KEY.pushed - 0.6 + i * per, "hiss", 0.4); add(KEY.pushed - 0.55 + i * per, "rumble", 0.35); }
   for (let i = 0; i < 9; i++) add(b.trip.start + 0.3 + i * ((b.trip.end - b.trip.start - 0.6) / 9), "tick", 0.3);
+  add(b.safe.start - 2.3, "riser", 0.45);
+  add(KEY.piece - 0.05, "boom", 0.5);
   add(KEY.piece - 0.05, "thud", 0.55);
+  add(b.trip.start + 1.6, "pop", 0.4);
   add(KEY.piece + 0.15, "ding", 0.45);
   add(b.cta.start, "pop", 0.45);
   add(KEY.moved, "pop", 0.35);
@@ -110,16 +113,27 @@ const SFX = (() => {
   return ev;
 })();
 
+/** blur (px) + zoom right around each cut: a quick whip transition */
+function whip(t) {
+  let d = Infinity;
+  for (const s of SHOTS.slice(1)) d = Math.min(d, Math.abs(t - s.from));
+  const k = Math.max(0, 1 - d / 0.1);
+  return { blur: 12 * k, zoom: 1 + 0.04 * k };
+}
+
 export const Lighthouse = () => {
   const frame = useCurrentFrame();
   const { fps, width, height, durationInFrames } = useVideoConfig();
   const t = frame / fps;
+  const w = whip(t);
   const musicVol = (f) => interpolate(f, [0, 10, durationInFrames - 30, durationInFrames], [0, 0.11, 0.11, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
     <AbsoluteFill style={{ backgroundColor: "#8ec9ff" }}>
-      <ThreeCanvas width={width} height={height} shadows gl={{ antialias: true, powerPreference: "high-performance" }} camera={{ fov: 40, position: [0, 10, 60] }}>
-        <World t={t} />
-      </ThreeCanvas>
+      <AbsoluteFill style={{ filter: `saturate(1.12) contrast(1.05)${w.blur > 0.2 ? ` blur(${w.blur.toFixed(1)}px)` : ""}`, transform: `scale(${w.zoom})` }}>
+        <ThreeCanvas width={width} height={height} shadows gl={{ antialias: true, powerPreference: "high-performance" }} camera={{ fov: 40, position: [0, 10, 60] }}>
+          <World t={t} />
+        </ThreeCanvas>
+      </AbsoluteFill>
       <Overlay t={t} font={fontFamily} />
       <Audio src={staticFile("showcase/lighthouse/voice.mp3")} />
       <Audio src={staticFile("music/warm_lofi.mp3")} volume={musicVol} />

@@ -1,0 +1,18 @@
+{
+  "voice": "en-GB-RyanNeural",
+  "rate": "+6%",
+  "gap": 0.18,
+  "beats": [
+    { "id": "hook", "text": "The lighthouse just went dark. And a boat is heading straight for the rocks." },
+    { "id": "keeper", "text": "Night one. Elias has kept this light burning for thirty years." },
+    { "id": "storm", "text": "Tonight, the worst storm in a decade hits the coast." },
+    { "id": "dies", "text": "At midnight, the lamp flickers. And dies." },
+    { "id": "sees", "text": "Then he sees it. A tiny light, out on the black water." },
+    { "id": "boat", "text": "A fishing boat. No light to guide it. Drifting toward the rocks." },
+    { "id": "dead", "text": "The radio is dead. The phone line is down." },
+    { "id": "stairs", "text": "The spare bulb is at the very top. Two hundred steps." },
+    { "id": "rowboat", "text": "His old rowboat is tied up on the beach below." },
+    { "id": "time", "text": "He has maybe five minutes." },
+    { "id": "cta", "text": "A, climb the stairs and fix the light. B, row out to the boat. What would you do? Comment A or B." }
+  ]
+}

@@ -93,7 +93,7 @@ export const tripDay = (t) => Math.max(1, Math.round(lerp(1, 23, ramp(t, B.trip.
 /** {sunAngle, timelapse (-1 = off), golden, storm 0..1, flash 0..1} */
 export function skyAt(t) {
   let storm = 0, golden = 0, timelapse = -1, sunAngle = 0.95, flash = 0;
-  if (t < B.move.start) { storm = 1; sunAngle = 0.5; }
+  if (t < B.move.start) { storm = 1; sunAngle = 0.5; flash = Math.max(0, 1 - Math.abs(t - 0.75) * 9); }
   else if (t >= B.erode.start && t < B.close.start) {
     storm = 0.95;
     const k = (t - B.erode.start) / (B.close.start - B.erode.start);
@@ -140,7 +140,7 @@ shot(B.rails.start, { name: "rails", fov: 44, a: { pos: [8, 5, 44], look: [-4, 9
 shot(B.trip.start, { name: "trip", fov: 46, a: { pos: [-8, 56, 80], look: [-22, 2, 0] }, b: { pos: [-14, 50, 72], look: [-24, 2, 0] }, cast: [] });
 shot(B.safe.start, { name: "safe", fov: 62, a: { pos: [-33, 2.2, 40], look: [DEST, 13, 0] }, b: { pos: [-34, 2.2, 37], look: [DEST, 13.5, 0] },
   cast: [{ who: "tourist", at: [-39.5, 0, 25], emotion: "happy", wave: 1 }, { who: "tourist2", at: [-36.5, 0, 26.5], emotion: "happy", wave: 1 }, { who: "engineer", at: [-33.5, 0, 28], emotion: "smug" }] });
-shot(KEY.safe - 0.3, { name: "safewide", fov: 46, a: { pos: [-52, 34, 112], look: [-34, 9, 0] }, b: { pos: [-50, 31, 104], look: [-34, 9, 0] }, cast: [], dist: true });
+shot(KEY.safe - 0.3, { name: "safewide", fov: 50, a: { pos: [-41, 36, 116], look: [-23, 9, 0] }, b: { pos: [-40, 33, 108], look: [-23, 9, 0] }, cast: [], dist: true, labels: [{ key: "oldspot", from: KEY.safe }] });
 shot(B.cta.start, { name: "cta", fov: 42, orbit: { center: [DEST, 0, 0], r: 52, h: 12, a0: 0.25, a1: 0.75 }, look: [DEST, 15, 0], cast: [] });
 export const SHOTS = S;
 

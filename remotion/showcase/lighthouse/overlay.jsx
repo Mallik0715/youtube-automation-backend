@@ -74,6 +74,7 @@ export function Overlay({ t, font }) {
       <YearCard t={t} from={b.trip.start} to={b.safe.start - 0.05} tag="DAY" tagColor="#2b82e4" year={`${tripDay(t)} / 23`} sub="SUMMER 1999" />
       <Stat t={t} from={b.trip.start + 0.2} to={b.safe.start - 0.05} y={430} top="MOVED INLAND" big={`${Math.round(884 * tripK)} m`} icon={<Ruler />} tilt={-2} />
 
+      <Stat t={t} from={b.trip.start + 1.6} to={b.safe.start - 0.05} y={660} top="BUT..." big="WILL IT CRACK?" color="#e0241b" tilt={3} />
       <Stat t={t} from={KEY.piece - 0.2} to={b.safe.end + 0.05} top="ARRIVED" big="IN ONE PIECE" icon={<Check />} color="#16a34a" />
 
       <CTA t={t} font={font} />
