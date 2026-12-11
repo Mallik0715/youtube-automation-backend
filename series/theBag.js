@@ -143,10 +143,10 @@ module.exports = {
         ]),
         seg("cabin", true, ["E", "C", "D"], [
           N("They burst through the door. And froze.", { focus: "E", emotion: "surprised", sfx: "boom" }),
-          N("Grandma was sitting by the fire. Drinking tea. With one of the robbers.", { focus: "D", emotion: "smug" }),
+          N("Grandma was sitting by the fire. Drinking tea. With one of the robbers.", { focus: "D", emotion: "smug", stat: { top: "TEA WITH", big: "A ROBBER" } }),
           L("D", "smug", "Your grandma's a tough negotiator."),
           L("C", "happy", "Bruno here only wants his bag, dear. Then he'll leave."),
-          L("D", "smug", "You have five minutes."),
+          L("D", "smug", "You have five minutes.", { stat: { top: "TIME LEFT", big: "5 MINUTES" } }),
         ]),
       ],
     },
@@ -157,7 +157,7 @@ module.exports = {
       choice: { question: "Who has the real money?", a: "Grandma", b: "The investigator" },
       segments: [
         seg("cabin", true, ["A", "E", "D"], [
-          N("Max had an idea. Under his coat, he'd brought a second black bag. Full of old newspaper.", { focus: "A", emotion: "smug" }),
+          N("Max had an idea. Under his coat, he'd brought a second black bag. Full of old newspaper.", { focus: "A", emotion: "smug", stat: { top: "PLAN B", big: "A FAKE BAG" } }),
           N("They swapped them in the dark of the hallway.", { focus: "E", emotion: "worried" }),
           L("A", "neutral", "Here. Take it and go."),
           N("Bruno grabbed it. And drove off into the night.", { focus: "D", emotion: "smug", sfx: "whoosh" }),
@@ -165,7 +165,7 @@ module.exports = {
         seg("cabin", true, ["A", "E", "C"], [
           L("A", "happy", "We did it! We actually did it!"),
           N("Zara unzipped the real bag. Just to be sure.", { focus: "E" }),
-          N("It was full of newspaper too.", { focus: "E", emotion: "surprised", fx: "shake" }),
+          N("It was full of newspaper too.", { focus: "E", emotion: "surprised", fx: "shake", stat: { top: "THE REAL BAG", big: "NEWSPAPER" } }),
           L("C", "smug", "Looking for something, dears?"),
         ]),
       ],
@@ -177,13 +177,13 @@ module.exports = {
       choice: { question: "How should they split the reward?", a: "Fifty-fifty", b: "Give it all to Grandma" },
       segments: [
         seg("cabin", true, ["A", "E", "C"], [
-          L("C", "smug", "Forty years as a bank teller. I know stolen money when I see it."),
-          N("Grandma had swapped the bag the very first night. The real money was locked in her woodshed.", { focus: "C", emotion: "smug" }),
+          L("C", "smug", "Forty years as a bank teller. I know stolen money when I see it.", { stat: { top: "BANK TELLER", big: "40 YEARS" } }),
+          N("Grandma had swapped the bag the very first night. The real money was locked in her woodshed.", { focus: "C", emotion: "smug", stat: { top: "THE REAL MONEY", big: "IN THE WOODSHED" } }),
           L("C", "neutral", "And I called that nice investigator this morning."),
         ]),
         seg("street", true, ["A", "E", "F"], [
           N("An hour later, Bruno was stopped at a police roadblock. With a bag of newspaper.", { focus: "F", emotion: "smug" }),
-          L("F", "happy", "Every dollar is back. The reward is yours. Two hundred thousand. Legally."),
+          L("F", "happy", "Every dollar is back. The reward is yours. Two hundred thousand. Legally.", { stat: { top: "LEGAL REWARD", big: "$200,000" } }),
           N("Max and Zara looked at each other. The friendship had almost broken. Now this.", { focus: "E", emotion: "happy" }),
         ]),
       ],
@@ -195,16 +195,16 @@ module.exports = {
       choice: { question: "Who is calling?", a: "The robbers' boss", b: "Someone who knows Grandma's secret" },
       segments: [
         seg("cafe", false, ["A", "E"], [
-          N("They split it fifty-fifty. A hundred thousand each.", { focus: "E", emotion: "happy" }),
+          N("They split it fifty-fifty. A hundred thousand each.", { focus: "E", emotion: "happy", stat: { top: "EACH", big: "$100,000" } }),
           L("E", "worried", "Max. I'm sorry I lied to you."),
           L("A", "smug", "I'm sorry too. About the watch."),
-          L("A", "happy", "It was fake. Twenty dollars from a market. I wanted to see if you trusted me."),
+          L("A", "happy", "It was fake. Twenty dollars from a market. I wanted to see if you trusted me.", { stat: { top: "THE WATCH", big: "FAKE" } }),
           L("E", "smug", "Well. I didn't."),
           N("They laughed until the whole cafe stared.", { focus: "A", emotion: "happy" }),
         ]),
         seg("cabin", true, ["C"], [
           N("Back at the cabin, Grandma was counting something. One single bundle of cash.", { focus: "C", emotion: "smug" }),
-          N("Then a phone rang. The phone they threw in the river.", { focus: "C", emotion: "surprised", fx: "shake" }),
+          N("Then a phone rang. The phone they threw in the river.", { focus: "C", emotion: "surprised", fx: "shake", stat: { top: "THE PHONE", big: "IS RINGING" } }),
           L("C", "smug", "Hello? Yes. I've been expecting your call."),
         ]),
       ],

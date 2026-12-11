@@ -268,7 +268,7 @@ function buildPart(series, partIndex, branch = null) {
   for (const seg of segments) {
     const details = segmentDetails(seg, sticky, segments);
     for (const line of seg.lines) {
-      const base = { scene: seg.scene, night: !!seg.night, cast: seg.cast, seated: seg.seated || [], details, light: lineLight(line.text), ...lineMove(line.text) };
+      const base = { scene: seg.scene, night: !!seg.night, cast: seg.cast, seated: seg.seated || [], details, light: lineLight(line.text), ...lineMove(line.text), stat: line.stat || null };
       if (line.card) {
         lines.push({ ...base, speaker: "CARD", text: line.card, seconds: line.seconds || CARD_SECONDS, fx: line.fx || null, sfx: line.sfx || null });
       } else if (NARRATOR_ONLY && line.speaker !== "N") {
@@ -314,6 +314,15 @@ function buildPart(series, partIndex, branch = null) {
         });
       }
     }
+  }
+
+  // "PART 6 / THE BAG" card on the second spoken line (the first one sits under the hook title), like the
+  // "NIGHT 1" card in the hand-made story short
+  if (series.kind !== "fact") {
+    const spoken = lines.filter(l => l.speaker !== "CARD");
+    const second = spoken[1] || spoken[0];
+    const title = String(series.title || "").toUpperCase();
+    if (second && !second.stat) second.stat = title && title.length <= 18 ? { top: `PART ${number}`, big: title, part: true } : { top: "", big: `PART ${number}`, part: true };
   }
 
   // Body positions from the narration ("slid under the bed"...): kept on the following lines in the same

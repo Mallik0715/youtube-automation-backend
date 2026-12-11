@@ -130,6 +130,8 @@ ${index === 0
 - No other voices. Notes and messages are told by the narrator: "The note said: Tell anyone, and it stops forever."
 - emotion: one of ${EMOTIONS.join(", ")}.
 - Optional on any line: "fx": "shake" for a shock (max 2 per part); "sfx": one of ${SFX.join(", ")}.
+- On 3-5 key lines add a pop-up card with the story beat, like a documentary: "stat": {"top": "RADIO", "big": "DEAD"},
+  {"top": "TIME LEFT", "big": "5 MINUTES"}, {"top": "TO THE TOP", "big": "200 STEPS"}. big max 16 characters, top max 20, only what the story says.
 - Length: ${index === 0 ? "8-10 lines, 80-110 words" : "segments 5-8 lines, 60-90 words"}. Short punchy sentences, present the facts cinematically.
 - Mention concrete objects (money, phone, envelope, car, bag, watch, key, police, clock...) - they appear on screen.
 - The picture acts out what the narrator says, so describe actions plainly: walked in / walked away / ran / followed,
@@ -176,6 +178,7 @@ function normalizeSegments(segments) {
         }
       }
       if (l.sfx && sfx.has(l.sfx)) out.sfx = l.sfx;
+      if (l.stat && l.stat.big) out.stat = { top: String(l.stat.top || "").toUpperCase().slice(0, 22), big: String(l.stat.big).toUpperCase().slice(0, 18) };
       return out;
     });
     return { scene: String(seg.scene || "").toLowerCase(), night: !!seg.night, cast: cast.length ? cast : ["B"], lines };

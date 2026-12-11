@@ -7,7 +7,7 @@ const { selectComposition, renderMedia } = require("@remotion/renderer");
 const { pickMusicTrack, FFMPEG } = require("./videoBuilderService");
 const { runFfmpeg } = require("./dialogueVoiceService");
 const { world3d, threeScenes, chromiumOptionsFor } = require("./remotionGl");
-const { factCards } = require("../remotion/factCards");
+const { allCards } = require("../remotion/factCards");
 
 const ENTRY = path.join(__dirname, "../remotion/index.jsx");
 // assets/ is served to the video, so it can load assets/backgrounds/<key>.jpg
@@ -82,7 +82,7 @@ function sfxEvents(lines, endCard, hook, world = false) {
     // 3D videos: a soft whoosh on every camera cut and a pop on every number / year card (remotion/factCards.js)
     lines.forEach((l, i) => { if (i > 0 && l.speaker !== "CARD") events.push({ name: "whoosh", at: Math.max(0, l.start - 0.12), volume: 0.14 }); });
     const hookEnd = Math.min(3.6, Math.max(2.6, (lines.find(l => l.speaker !== "CARD") || { end: 2.6 }).end));
-    factCards(lines).filter(c => c.at > hookEnd).forEach(c => events.push({ name: "pop", at: c.at, volume: 0.32 }));
+    allCards(lines).filter(c => c.at > hookEnd).forEach(c => events.push({ name: "pop", at: c.at, volume: 0.32 }));
   }
   if (hook) events.push({ name: "pop", at: 0.05 });
   lines.forEach((l, i) => {

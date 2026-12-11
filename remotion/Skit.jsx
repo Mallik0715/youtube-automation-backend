@@ -8,7 +8,7 @@ import { DoorOverlay, PhoneScreen, PeekShot, CarShot, FightCloud } from "./Actio
 import { loadFont } from "@remotion/google-fonts/Montserrat";
 import { World3D } from "./world/World3D";
 import { YearCard, Stat, HookTitle } from "./showcase/common/kit";
-import { lineWords, factCards } from "./factCards";
+import { lineWords, allCards } from "./factCards";
 
 // Character placement (px on the 1080x1920 canvas). The SVG is 400x900 units, feet at y=868.
 const FEET_Y = FLOOR_Y + 330;
@@ -453,6 +453,49 @@ function EndCard({ card, t, frame, fps }) {
 }
 
 // End of an interactive part: the question and two options, highlighted as the narrator reads them
+// The A/B ending in the style of the hand-made story short: white cards, coloured letter badges, a pulsing
+// "What would you do?" - each option pops in as the narrator reads it
+function ChoiceCard3D({ line, t }) {
+  const { question, a, b } = line.choice;
+  const words = (s) => s.split(/\s+/).filter(Boolean).length;
+  const total = words(line.text) || 1;
+  const dur = line.end - line.start;
+  const at = (marker, fallback) => {
+    const i = line.text.indexOf(marker);
+    return line.start + dur * ((i >= 0 ? words(line.text.slice(0, i)) : fallback) / total);
+  };
+  const aAt = at("A:", words(question));
+  const bAt = at("B:", words(question) + 1 + words(a) + 1);
+  const ctaAt = at("Comment A or B", total - 4);
+  const pop = (from) => backOutK(Math.max(0, Math.min(1, (t - from + 0.05) / 0.3)));
+  const pulse = 1 + Math.sin(t * 8) * 0.025;
+  const INKC = "#16131f";
+  const card = { background: "#fff", border: `7px solid ${INKC}`, borderRadius: 34, boxShadow: `0 12px 0 ${INKC}`, color: INKC };
+  const opt = (letter, text, bg, k, active) => (
+    <div style={{ ...card, display: "flex", alignItems: "center", gap: 22, padding: "16px 30px", width: 900, boxSizing: "border-box",
+      transform: `scale(${k * (active ? pulse * 1.04 : 1)})`, opacity: k > 0 ? 1 : 0 }}>
+      <div style={{ flex: "0 0 auto", width: 96, height: 96, borderRadius: 24, background: bg, border: `6px solid ${INKC}`, color: "#fff", fontSize: 70, fontWeight: 900,
+        display: "flex", alignItems: "center", justifyContent: "center", WebkitTextStroke: `3px ${INKC}` }}>{letter}</div>
+      <div style={{ fontSize: 52, fontWeight: 900, lineHeight: 1.05, textTransform: "none" }}>{text}</div>
+    </div>
+  );
+  const q = pop(line.start);
+  return (
+    <AbsoluteFill style={{ fontFamily: FONT }}>
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(5,5,12,0.55) 0%, rgba(5,5,12,0.15) 45%, rgba(5,5,12,0) 60%)", opacity: Math.min(1, (t - line.start) / 0.3) }} />
+      <div style={{ position: "absolute", top: 150, left: 0, right: 0, display: "flex", flexDirection: "column", alignItems: "center", gap: 26 }}>
+        <div style={{ ...card, background: "#FFD60A", fontSize: 62, fontWeight: 900, padding: "14px 40px", maxWidth: 920, textAlign: "center", lineHeight: 1.08,
+          transform: `scale(${q}) rotate(-2deg)`, opacity: q > 0 ? 1 : 0 }}>{question}</div>
+        {opt("A", a, "#f59e0b", pop(aAt), t >= aAt && t < bAt)}
+        {opt("B", b, "#3b82f6", pop(bAt), t >= bAt && t < ctaAt)}
+        <div style={{ fontSize: 66, fontWeight: 900, color: "#fff", WebkitTextStroke: `12px ${INKC}`, paintOrder: "stroke fill",
+          transform: `scale(${pop(ctaAt) * (t >= ctaAt ? 1 + 0.05 * Math.sin((t - ctaAt) * 7) : 1)})`, opacity: t >= ctaAt - 0.05 ? 1 : 0 }}>Comment A or B</div>
+      </div>
+    </AbsoluteFill>
+  );
+}
+const backOutK = (x) => { const c = 1.9; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+
 function ChoiceCard({ line, t, frame, fps }) {
   const k = t - line.start;
   const { question, a, b } = line.choice;
@@ -523,7 +566,7 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
   const t = frame / fps;
-  const cards = React.useMemo(() => (world3d ? factCards(lines) : []), [lines, world3d]);
+  const cards = React.useMemo(() => (world3d ? allCards(lines) : []), [lines, world3d]);
   const cardOn = cards.some(c => t >= c.at && t <= c.until && c.at > hookEndOf(lines));
 
   const idx = currentLineIndex(lines, t);
@@ -880,12 +923,18 @@ export function Skit({ scene, lines, hook, endCard, audio, mouth = null, backgro
             {hook && <HookTitle t={t} font={FONT} lines={hookLines(hook).lines} hot={hookLines(hook).hot} to={hookEnd} size={hookLines(hook).size} />}
             {visible.map((c, k) => c.kind === "year"
               ? <YearCard key={`${c.at}`} t={t} from={c.at} to={c.until} year={c.big} tag="YEAR" y={c.row ? 430 : 230} />
+              : c.kind === "part"
+              ? <YearCard key={`${c.at}`} t={t} from={c.at} to={c.until} year={c.top || c.big} sub={c.top ? c.big : ""} tag="STORY" tagColor="#3b82f6" y={230} />
+              : c.kind === "story"
+              ? <Stat key={`${c.at}`} t={t} from={c.at} to={c.until} top={c.top || "\u00a0"} big={c.big} color={c.danger ? "#e0241b" : "#16131f"} y={230} tilt={-2} />
               : <Stat key={`${c.at}`} t={t} from={c.at} to={c.until} top={c.top || " "} big={c.big} y={c.row ? 430 : 230} tilt={c.row ? -2 : 2} />)}
           </div>
         );
       })()}
       {hook && !world3d && line.speaker !== "CARD" && !(choiceLine && t >= choiceLine.start) && !(endCard && t >= endCard.start) && <HookBanner text={hook} frame={frame} fps={fps} />}
-      {choiceLine && t >= choiceLine.start && <ChoiceCard line={choiceLine} t={t} frame={frame} fps={fps} />}
+      {choiceLine && t >= choiceLine.start && (world3d
+        ? <ChoiceCard3D line={choiceLine} t={t} />
+        : <ChoiceCard line={choiceLine} t={t} frame={frame} fps={fps} />)}
       {endCard && !endCard.choice && <EndCard card={endCard} t={t} frame={frame} fps={fps} />}
       {world3d && <ProgressBar t={t} duration={durationInFrames / fps} />}
       {audio ? <Audio src={staticFile(audio)} /> : null}

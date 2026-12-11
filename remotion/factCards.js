@@ -174,4 +174,29 @@ function factCards(lines) {
   return out;
 }
 
-module.exports = { lineWords, cardsForLine, factCards };
+const DANGER = /\b(DEAD|DOWN|GONE|LOCKED|NO |NONE|ZERO|LOST|DYING|DANGER|BROKEN|TRAPPED|MISSING|STOLEN|LATE|EMPTY|DARK|OUT)\b/;
+
+/**
+ * Everything that pops up in an automatic video: the script's own story cards ("stat": {top, big}) on row 0,
+ * then the number / year cards read from the narration (pushed to row 1 on a line that has a story card).
+ */
+function allCards(lines) {
+  const story = [];
+  lines.forEach((l, i) => {
+    if (!l.stat || !l.stat.big || l.speaker === "CARD" || l.choice) return;
+    const until = lines[i + 1] ? lines[i + 1].start - 0.05 : l.end + 0.4;
+    const big = String(l.stat.big).toUpperCase(), top = String(l.stat.top || "").toUpperCase();
+    story.push({ kind: l.stat.part ? "part" : "story", at: l.start + 0.15, until, row: 0, top, big, danger: DANGER.test(`${top} ${big} `), line: i });
+  });
+  const withStory = new Set(story.map((c) => c.line));
+  const facts = [];
+  lines.forEach((l, i) => {
+    const until = lines[i + 1] ? lines[i + 1].start - 0.05 : l.end + 0.4;
+    const cs = cardsForLine(l);
+    if (withStory.has(i)) cs.splice(0); // the story card already says it
+    cs.forEach((c, k) => facts.push({ ...c, at: Math.max(l.start, c.at - 0.08), until, row: withStory.has(i) ? 1 : k }));
+  });
+  return [...story, ...facts];
+}
+
+module.exports = { lineWords, cardsForLine, factCards, allCards };
