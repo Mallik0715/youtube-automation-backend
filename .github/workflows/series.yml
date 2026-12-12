@@ -1,10 +1,9 @@
 name: Story Series Upload
 
 on:
-  # PAUSED 2026-12-12 while the automatic videos are upgraded to the showcase format
-  # schedule:
-  #   # One series part a day (with 2 facts/day = 3 posts/day)
-  #   - cron: '0 9 * * *'    # 09:00 UTC = 2:30 PM IST
+  schedule:
+    # One series part a day (with 2 facts/day = 3 posts/day)
+    - cron: '0 9 * * *'    # 09:00 UTC = 2:30 PM IST
   workflow_dispatch:
   # Day-by-day stories: pushing a new part from the writer page uploads it straight away.
   # Push runs only post the creator's own (daily) parts - the queue keeps to its schedule.
@@ -22,7 +21,7 @@ jobs:
   upload:
     runs-on: ubuntu-latest
     # 3D renders on the runner CPU (no graphics card) take a while
-    timeout-minutes: 120
+    timeout-minutes: 220
     permissions:
       contents: write
     steps:
@@ -89,6 +88,9 @@ jobs:
           # Optional: also posts each part as an Instagram Reel and counts its A/B comments
           INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          # The AI director that plans each video's 3D world (Gemini if set, else Groq; a keyword plan without either)
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         # Up to 3 tries if the free voice service is down for a while. Progress is reset before each
         # retry so a failed try never skips a part.
         run: |

@@ -44,6 +44,17 @@ const { getNextTopic, peekNextTopic } = require("./services/topicService");
 const { generateDialogueVoices } = require("./services/dialogueVoiceService");
 const { renderSkit } = require("./services/remotionRenderService");
 
+// Fact and series videos use the showcase format (remotion/auto): an AI director builds the story's real
+// world in 3D, with labels, cards and whip cuts. AUTO_SHOWCASE=0 goes back to the old two-character skit.
+const AUTO_SHOWCASE = process.env.AUTO_SHOWCASE !== "0";
+async function renderPart(timed, voicePath, duration, part, outputName, kind) {
+  if (!AUTO_SHOWCASE) {
+    return renderSkit(timed, voicePath, duration, { outputName, hook: part.hook, endCard: part.endCard, music: part.music, looks: part.looks });
+  }
+  const { renderAuto } = require("./services/autoRenderService");
+  return renderAuto(timed, voicePath, duration, { outputName, hook: part.hook, endCard: part.endCard, music: part.music, title: part.seriesTitle, kind });
+}
+
 const DEMO_DIALOGUE = {
   scene: "cafe",
   lines: [
@@ -122,9 +133,7 @@ async function runSeries() {
   fs.writeFileSync(path.join(workDir, "dialogue.json"), JSON.stringify({ series: part.seriesId, part: part.number, ...timed }, null, 2));
 
   const outputName = `series_${part.seriesId}_part${part.number}.mp4`;
-  const video = await renderSkit(timed, voicePath, duration, {
-    outputName, hook: part.hook, endCard: part.endCard, music: part.music, looks: part.looks,
-  });
+  const video = await renderPart(timed, voicePath, duration, part, outputName, "series");
 
   if (IG_ONLY) {
     if (!instagram.isConfigured()) throw new Error("INSTAGRAM_USER_ID / INSTAGRAM_ACCESS_TOKEN are not set");
@@ -169,9 +178,7 @@ async function runFact() {
   const { voicePath, duration, lines } = await generateDialogueVoices(part.dialogue, workDir);
   const timed = { scene: part.dialogue.scene, lines };
   fs.writeFileSync(path.join(workDir, "dialogue.json"), JSON.stringify({ fact: id, ...timed }, null, 2));
-  const video = await renderSkit(timed, voicePath, duration, {
-    outputName: `fact_${id}.mp4`, hook: part.hook, endCard: part.endCard, music: part.music, looks: part.looks,
-  });
+  const video = await renderPart(timed, voicePath, duration, part, `fact_${id}.mp4`, "fact");
   if (!UPLOAD) {
     console.log("📝 Title would be:", part.seo.title);
     console.log("🧪 Test run - not uploaded. Watch it here:", video);

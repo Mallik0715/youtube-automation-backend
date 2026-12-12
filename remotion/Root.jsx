@@ -6,6 +6,7 @@ import { Pisa, PISA_FPS, PISA_FRAMES } from "./showcase/Pisa";
 import { Lighthouse, LIGHTHOUSE_FPS, LIGHTHOUSE_FRAMES } from "./showcase/Lighthouse";
 import { Keeper, KEEPER_FPS, KEEPER_FRAMES } from "./showcase/Keeper";
 import { Abu, ABU_FPS, ABU_FRAMES } from "./showcase/Abu";
+import { AutoShort } from "./auto/AutoShort";
 
 export const FPS = 30;
 
@@ -117,5 +118,18 @@ export const Root = () => (
   <Composition id="Lighthouse" component={Lighthouse} fps={LIGHTHOUSE_FPS} width={1080} height={1920} durationInFrames={LIGHTHOUSE_FRAMES} />
   <Composition id="Keeper" component={Keeper} fps={KEEPER_FPS} width={1080} height={1920} durationInFrames={KEEPER_FRAMES} />
   <Composition id="Abu" component={Abu} fps={ABU_FPS} width={1080} height={1920} durationInFrames={ABU_FRAMES} />
+  {/* Automatic showcase-style shorts: world built by the AI director (services/autoDirectorService.js) */}
+  <Composition
+    id="AutoShort"
+    component={AutoShort}
+    fps={FPS}
+    width={1080}
+    height={1920}
+    durationInFrames={FPS * 10}
+    defaultProps={{ lines: [], plan: { objects: [], beats: [] }, hook: null, endCard: null, durationSeconds: 10 }}
+    calculateMetadata={({ props }) => ({
+      durationInFrames: Math.max(FPS, Math.ceil(props.durationSeconds * FPS)),
+    })}
+  />
   </>
 );
