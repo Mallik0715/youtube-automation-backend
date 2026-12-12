@@ -44,15 +44,15 @@ const { getNextTopic, peekNextTopic } = require("./services/topicService");
 const { generateDialogueVoices } = require("./services/dialogueVoiceService");
 const { renderSkit } = require("./services/remotionRenderService");
 
-// Fact and series videos use the showcase format (remotion/auto): an AI director builds the story's real
-// world in 3D, with labels, cards and whip cuts. AUTO_SHOWCASE=0 goes back to the old two-character skit.
+// Fact and series videos use the showcase format: facts get an AI-built 3D world of their subject
+// (remotion/auto), story parts get their characters acting each scene out in a 3D set (remotion/story). AUTO_SHOWCASE=0 goes back to the old two-character skit.
 const AUTO_SHOWCASE = process.env.AUTO_SHOWCASE !== "0";
 async function renderPart(timed, voicePath, duration, part, outputName, kind) {
   if (!AUTO_SHOWCASE) {
     return renderSkit(timed, voicePath, duration, { outputName, hook: part.hook, endCard: part.endCard, music: part.music, looks: part.looks });
   }
   const { renderAuto } = require("./services/autoRenderService");
-  return renderAuto(timed, voicePath, duration, { outputName, hook: part.hook, endCard: part.endCard, music: part.music, title: part.seriesTitle, kind });
+  return renderAuto(timed, voicePath, duration, { outputName, hook: part.hook, endCard: part.endCard, music: part.music, title: part.seriesTitle, kind, looks: part.looks });
 }
 
 const DEMO_DIALOGUE = {

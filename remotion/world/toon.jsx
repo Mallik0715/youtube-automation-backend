@@ -371,8 +371,43 @@ const hatOn = (p, o, hp, H, cx, hc, light, seed, facing) => {
       for (let i = 1; i < 6; i++) arc.push([x0 + ((x1 - x0) * i) / 6, y0 + ((y1 - y0) * i) / 6 + (i % 2 ? 4 * u : 0)]);
     }
     const col = o.hat === "cap" ? o.cap : o.hair;
+    const f = facing || 1;
+    const style = o.hat === "hair" ? o.style : null;
+    // volume drawn first so the main cap of hair sits on top of it (curly / long styles)
+    if (style === "curly") {
+      for (let i = 0; i <= 10; i++) {
+        const t = Math.PI * (0.95 + (i / 10) * 1.1);
+        const r = (13 + 4 * rnd(seed, 30 + i)) * u;
+        p.ell(cx + Math.cos(t) * (H.a + 4 * u), hc + Math.sin(t) * (H.b + 4 * u) + 2 * u, r, r, col, ow * 0.85);
+      }
+    } else if (style === "long" || style === "bob") {
+      const down = style === "long" ? 0.95 * HH : 0.42 * HH;
+      for (const sd of [-1, 1]) {
+        const x0 = cx + sd * (H.a - 2 * u), x1 = cx + sd * (H.a + 9 * u);
+        p.poly([[x0, crown + 0.3 * HH], [x1, crown + 0.36 * HH], [x1 + sd * 2 * u, hc + down - 0.5 * H.b], [x0 + sd * 2 * u, hc + down - 0.42 * H.b]], col, ow * 0.85);
+      }
+    } else if (style === "ponytail") {
+      p.ell(cx - f * (H.a + 8 * u), hc - 0.05 * HH, 11 * u, 22 * u, col, ow * 0.85, 0, 360, -f * 25);
+    }
     p.shadedFill(arc, col, mul(col, SH_FELT), light, H.a, 0.35);
     p.poly(arc, null, ow);
+    if (style === "spiky" || style === "messy") {
+      const n = style === "spiky" ? 5 : 7, h = style === "spiky" ? 20 : 9;
+      for (let i = 0; i < n; i++) {
+        const t = Math.PI * (1.12 + (i / (n - 1)) * 0.76);
+        const bx = cx + Math.cos(t) * H.a * 0.98, by = hc + Math.sin(t) * H.b * 0.98;
+        const nx = Math.cos(t), ny = Math.sin(t);
+        const tip = [bx + nx * h * u + f * 5 * u, by + ny * h * u];
+        const w = (style === "spiky" ? 11 : 6) * u;
+        p.poly([[bx - ny * w, by + nx * w], tip, [bx + ny * w, by - nx * w]], col, ow * 0.8);
+      }
+      p.shadedFill(arc, col, mul(col, SH_FELT), light, H.a, 0.35);
+    } else if (style === "slick") {
+      p.stroke([[cx - f * 14 * u, crown + 5 * u], [cx - f * 10 * u, crown + 0.36 * HH]], 2.4 * u, shade(col, 0.6));
+      p.stroke([[cx + f * 6 * u, crown + 7 * u], [cx + f * 26 * u, crown + 12 * u]], 3 * u, mix(col, "#ffffff", 0.35));
+    } else if (style === "sidepart") {
+      p.poly([[cx - f * 30 * u, crown + 0.2 * HH], [cx + f * 34 * u, crown + 0.12 * HH], [cx + f * 40 * u, crown + 0.42 * HH], [cx + f * 8 * u, crown + 0.3 * HH]], col, ow * 0.8);
+    }
     if (o.hat === "hair" && o.bun) {
       p.ell(cx - (facing || 1) * 32 * u, crown + 6 * u, 16 * u, 16 * u, col, ow * 0.85);
     }
@@ -405,6 +440,9 @@ export function outfitFromLook(look = {}) {
     skin: look.skin || SKIN,
     glasses: !!look.glasses,
     moustache: look.mustache ? (hair === "#ffffff" ? INK : hair) : null,
+    style: look.toonHair || look.hairStyle || null,
+    tie: look.top === "suit" ? (look.tie || "#d62f3a") : null,
+    shawl: look.top === "shawl" ? (look.shawl || null) : null,
     dress: look.bottom === "skirt" ? (look.pants || "#3F3550") : null,
     creepy: !!look.creepy,
     build: "adult",
@@ -510,6 +548,7 @@ export function drawToonCharacter(p, look, opts = {}) {
     const Sw = { a: 0.37 * W, b: 0.3 * HH, nTop: 2.2, nBot: 2.4, egg: 0.1, asym: 0, rot: 0, noise: 0.006, seed: seed + 8 };
     const sp = blobPts(300, chin + 0.12 * HH, Sw);
     p.gradFill(sp, o.jacket, mul(o.jacket, SH_CLOTH), light);
+    if (o.shawl) p.clip(sp, () => p.poly([[300 - 0.6 * W, chin], [300 + 0.6 * W, chin], [300 + 0.2 * W, chin + 0.5 * HH], [300 - 0.2 * W, chin + 0.5 * HH]], o.shawl, 0));
     p.inkRing(sp, ow * 0.9, thick);
   } else {
     p.gradFill(tp, o.jacket, mul(o.jacket, SH_CLOTH), light);
@@ -522,6 +561,14 @@ export function drawToonCharacter(p, look, opts = {}) {
           p.stroke([[200, y - 5.5 * u], [400, y - 5.5 * u]], 1.6 * u, "#9aa7b1");
         }
       });
+    }
+    if (o.tie) {
+      // suit: white shirt collar and a tie
+      p.poly([[300 - 9 * u, chin + 2 * u], [300 + 9 * u, chin + 2 * u], [300, chin + 0.22 * HH]], "#ffffff", 1.6 * u);
+      p.poly([[300 - 4 * u, chin + 5 * u], [300 + 4 * u, chin + 5 * u], [300 + 5.5 * u, chin + 0.5 * HH], [300, chin + 0.58 * HH], [300 - 5.5 * u, chin + 0.5 * HH]], o.tie, 1.8 * u);
+    }
+    if (o.shawl) {
+      p.poly([[300 - 0.5 * W, chin + 0.1 * HH], [300 + 0.5 * W, chin + 0.1 * HH], [300 + 0.3 * W, chin + 0.42 * HH], [300, chin + 0.55 * HH], [300 - 0.3 * W, chin + 0.42 * HH]], o.shawl, 2 * u);
     }
     p.inkRing(tp, ow, thick);
   }

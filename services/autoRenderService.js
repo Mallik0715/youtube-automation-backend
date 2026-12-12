@@ -9,6 +9,7 @@ const { runFfmpeg } = require("./dialogueVoiceService");
 const { chromiumOptionsFor } = require("./remotionGl");
 const { directWorld, validatePlan } = require("./autoDirectorService");
 const { buildTimeline, sfxPlan } = require("../remotion/auto/plan");
+const story = require("../remotion/story/stage");
 const { allCards } = require("../remotion/factCards");
 
 const ENTRY = path.join(__dirname, "../remotion/index.jsx");
@@ -32,7 +33,9 @@ function musicTrack(mood) {
  * @param {{lines: object[]}} timed - narration lines with start/end (dialogueVoiceService)
  * @param {string} voicePath
  * @param {number} voiceDuration
- * @param {{outputName?: string, hook?: string, endCard?: object, music?: string|false, title?: string, kind?: "fact"|"series", plan?: object}} [options]
+ * Facts: the AI director builds the subject's world (AutoShort). Series parts: the characters act the scene out
+ * in a set for each place (StoryShort, staged from the script itself - no AI call needed).
+ * @param {{outputName?: string, hook?: string, endCard?: object, music?: string|false, title?: string, kind?: "fact"|"series", plan?: object, looks?: object}} [options]
  */
 async function renderAuto(timed, voicePath, voiceDuration, options = {}) {
   const { outputName = "autoVideo.mp4", hook = null, endCard = null, music = null, title = "", kind = "fact" } = options;
@@ -43,18 +46,26 @@ async function renderAuto(timed, voicePath, voiceDuration, options = {}) {
   const output = path.join(storage, outputName);
   for (const f of [silent, output]) fs.rmSync(f, { force: true });
 
-  const lines = timed.lines.map((l) => ({ speaker: l.speaker, text: l.text, start: l.start, end: l.end, stat: l.stat || null, choice: l.choice || null }));
-  const plan = options.plan ? validatePlan(options.plan, lines.length) : await directWorld(lines, { title, kind });
-  fs.writeFileSync(path.join(workDir, "world.json"), JSON.stringify(plan, null, 2));
-
+  const isStory = kind === "series";
   const total = voiceDuration + (endCard ? END_CARD_SECONDS : 0.8);
   const card = endCard ? { ...endCard, start: voiceDuration + 0.1 } : null;
-  const inputProps = { lines, plan, hook, endCard: card, durationSeconds: total };
+  let lines, plan = null, inputProps, compId;
+  if (isStory) {
+    lines = timed.lines;
+    compId = "StoryShort";
+    inputProps = { lines, hook, endCard: card, looks: options.looks || null, durationSeconds: total };
+  } else {
+    lines = timed.lines.map((l) => ({ speaker: l.speaker, text: l.text, start: l.start, end: l.end, stat: l.stat || null, choice: l.choice || null }));
+    plan = options.plan ? validatePlan(options.plan, lines.length) : await directWorld(lines, { title, kind });
+    fs.writeFileSync(path.join(workDir, "world.json"), JSON.stringify(plan, null, 2));
+    compId = "AutoShort";
+    inputProps = { lines, plan, hook, endCard: card, durationSeconds: total };
+  }
   const chromiumOptions = chromiumOptionsFor([], true);
-  console.log(`🌍 Automatic showcase render (WebGL: ${chromiumOptions.gl})`);
+  console.log(`🌍 ${isStory ? "Story" : "Automatic showcase"} render (WebGL: ${chromiumOptions.gl})`);
   console.log("📦 Bundling Remotion project...");
   const serveUrl = await bundle({ entryPoint: ENTRY, publicDir: ASSETS });
-  const composition = await selectComposition({ serveUrl, id: "AutoShort", inputProps, chromiumOptions, timeoutInMilliseconds: 180000 });
+  const composition = await selectComposition({ serveUrl, id: compId, inputProps, chromiumOptions, timeoutInMilliseconds: 180000 });
   console.log(`🎬 Rendering ${composition.durationInFrames} frames...`);
   let last = -10;
   const started = Date.now();
@@ -70,10 +81,11 @@ async function renderAuto(timed, voicePath, voiceDuration, options = {}) {
   });
 
   // ---- sound: same timeline as the picture
-  const tl = buildTimeline({ lines, plan, duration: card ? card.start : total });
+  const spoken = card ? card.start : total;
+  const cueSfx = isStory ? story.sfxPlan(story.buildStage({ lines, duration: spoken })) : sfxPlan(buildTimeline({ lines, plan, duration: spoken }));
   const hookTo = Math.min(3.6, Math.max(2.6, (lines.find((l) => l.speaker !== "CARD") || { end: 2.6 }).end));
   const events = [
-    ...sfxPlan(tl),
+    ...cueSfx,
     ...allCards(lines).filter((c) => c.at > hookTo).map((c) => ({ at: c.at, name: "pop", volume: 0.3 })),
     ...(hook ? [{ at: 0.05, name: "pop", volume: 0.45 }] : []),
     ...(card ? [{ at: Math.max(0, card.start - 0.15), name: card.sfx || "pop", volume: card.sfx ? 0.6 : 0.45 }] : []),

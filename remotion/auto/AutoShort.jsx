@@ -312,3 +312,5 @@ export const AutoShort = ({ lines = [], plan = { objects: [], beats: [] }, hook 
     </AbsoluteFill>
   );
 };
+
+export { Overlay, CameraRig, Stars, MOON };

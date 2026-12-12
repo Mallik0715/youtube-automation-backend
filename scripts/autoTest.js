@@ -19,8 +19,8 @@ async function source() {
     fs.rmSync(work, { recursive: true, force: true });
     fs.mkdirSync(work, { recursive: true });
     const { voicePath, duration, lines } = await generateDialogueVoices(part.dialogue, work);
-    fs.writeFileSync(path.join(work, "dialogue.json"), JSON.stringify({ title: part.seriesTitle, hook: part.hook, endCard: part.endCard, lines }, null, 2));
-    return { lines, voicePath, duration, hook: part.hook, endCard: part.endCard, title: part.seriesTitle, kind: flag("--fact") ? "fact" : "series", name: flag("--fact") || `${flag("--series")}_${flag("--part") || 1}` };
+    fs.writeFileSync(path.join(work, "dialogue.json"), JSON.stringify({ title: part.seriesTitle, hook: part.hook, endCard: part.endCard, series: flag("--series"), part: Number(flag("--part") || 1), lines }, null, 2));
+    return { lines, voicePath, duration, hook: part.hook, endCard: part.endCard, title: part.seriesTitle, looks: part.looks, kind: flag("--fact") ? "fact" : "series", name: flag("--fact") || `${flag("--series")}_${flag("--part") || 1}` };
   }
   const d = JSON.parse(fs.readFileSync(path.join(work, "dialogue.json"), "utf8"));
   const voicePath = path.join(work, "voice.mp3");
@@ -30,7 +30,12 @@ async function source() {
     const p = require("../services/factService").factPart(d.fact);
     hook = p.hook; endCard = p.endCard; title = p.seriesTitle;
   }
-  return { lines: d.lines, voicePath, duration, hook, endCard, title, kind: d.fact ? "fact" : "series", name: d.fact || "last" };
+  let looks = null;
+  if (d.series && !hook) {
+    const p = require("../services/seriesService").getPart(d.series, d.part);
+    hook = p.hook; endCard = p.endCard; title = p.seriesTitle; looks = p.looks;
+  }
+  return { lines: d.lines, voicePath, duration, hook, endCard, title, looks, kind: d.fact ? "fact" : "series", name: d.fact || (d.series ? `${d.series}_${d.part}` : "last") };
 }
 
 (async () => {
@@ -42,14 +47,22 @@ async function source() {
     const { selectComposition, renderStill } = require("@remotion/renderer");
     const { chromiumOptionsFor } = require("../services/remotionGl");
     const { directWorld, validatePlan } = require("../services/autoDirectorService");
-    const lines = src.lines.map((l) => ({ speaker: l.speaker, text: l.text, start: l.start, end: l.end, stat: l.stat || null, choice: l.choice || null }));
-    const world = plan ? validatePlan(plan, lines.length) : await directWorld(lines, { title: src.title, kind: src.kind });
-    fs.writeFileSync(path.join(__dirname, "../storage/skit/world.json"), JSON.stringify(world, null, 2));
     const total = src.duration + (src.endCard ? 2.8 : 0.8);
-    const inputProps = { lines, plan: world, hook: src.hook, endCard: src.endCard ? { ...src.endCard, start: src.duration + 0.1 } : null, durationSeconds: total };
+    const endCard = src.endCard ? { ...src.endCard, start: src.duration + 0.1 } : null;
+    let inputProps, compId;
+    if (src.kind === "series") {
+      compId = "StoryShort";
+      inputProps = { lines: src.lines, hook: src.hook, endCard, looks: src.looks || null, durationSeconds: total };
+    } else {
+      const lines = src.lines.map((l) => ({ speaker: l.speaker, text: l.text, start: l.start, end: l.end, stat: l.stat || null, choice: l.choice || null }));
+      const world = plan ? validatePlan(plan, lines.length) : await directWorld(lines, { title: src.title, kind: src.kind });
+      fs.writeFileSync(path.join(__dirname, "../storage/skit/world.json"), JSON.stringify(world, null, 2));
+      compId = "AutoShort";
+      inputProps = { lines, plan: world, hook: src.hook, endCard, durationSeconds: total };
+    }
     const chromiumOptions = chromiumOptionsFor([], true);
     const serveUrl = await bundle({ entryPoint: path.join(__dirname, "../remotion/index.jsx"), publicDir: path.join(__dirname, "../assets") });
-    const composition = await selectComposition({ serveUrl, id: "AutoShort", inputProps, chromiumOptions });
+    const composition = await selectComposition({ serveUrl, id: compId, inputProps, chromiumOptions });
     const out = path.join(__dirname, "../storage/stills");
     fs.mkdirSync(out, { recursive: true });
     for (const s of stills.split(",").map(Number)) {
@@ -60,5 +73,5 @@ async function source() {
     return;
   }
   const { renderAuto } = require("../services/autoRenderService");
-  await renderAuto({ lines: src.lines }, src.voicePath, src.duration, { outputName: `auto_${src.name}.mp4`, hook: src.hook, endCard: src.endCard, title: src.title, kind: src.kind, plan });
+  await renderAuto({ lines: src.lines }, src.voicePath, src.duration, { outputName: `auto_${src.name}.mp4`, hook: src.hook, endCard: src.endCard, title: src.title, kind: src.kind, plan, looks: src.looks });
 })().then(() => process.exit(0)).catch((e) => { console.error("❌", e); process.exit(1); });

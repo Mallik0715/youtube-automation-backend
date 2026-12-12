@@ -7,6 +7,7 @@ import { Lighthouse, LIGHTHOUSE_FPS, LIGHTHOUSE_FRAMES } from "./showcase/Lighth
 import { Keeper, KEEPER_FPS, KEEPER_FRAMES } from "./showcase/Keeper";
 import { Abu, ABU_FPS, ABU_FRAMES } from "./showcase/Abu";
 import { AutoShort } from "./auto/AutoShort";
+import { StoryShort } from "./story/StoryShort";
 
 export const FPS = 30;
 
@@ -127,6 +128,18 @@ export const Root = () => (
     height={1920}
     durationInFrames={FPS * 10}
     defaultProps={{ lines: [], plan: { objects: [], beats: [] }, hook: null, endCard: null, durationSeconds: 10 }}
+    calculateMetadata={({ props }) => ({
+      durationInFrames: Math.max(FPS, Math.ceil(props.durationSeconds * FPS)),
+    })}
+  />
+  <Composition
+    id="StoryShort"
+    component={StoryShort}
+    fps={FPS}
+    width={1080}
+    height={1920}
+    durationInFrames={FPS * 10}
+    defaultProps={{ lines: [], hook: null, endCard: null, looks: null, durationSeconds: 10 }}
     calculateMetadata={({ props }) => ({
       durationInFrames: Math.max(FPS, Math.ceil(props.durationSeconds * FPS)),
     })}
