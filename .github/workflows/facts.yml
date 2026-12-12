@@ -2,9 +2,10 @@ name: Upload true-story facts
 
 # Two fact shorts a day (2 facts + 1 series part = 3 posts/day).
 on:
-  schedule:
-    - cron: '30 2 * * *'   # 02:30 UTC = 8:00 AM IST
-    - cron: '30 14 * * *'  # 14:30 UTC = 8:00 PM IST
+  # PAUSED 2026-12-12 while the automatic videos are upgraded to the showcase format
+  # schedule:
+  #   - cron: '30 2 * * *'   # 02:30 UTC = 8:00 AM IST
+  #   - cron: '30 14 * * *'  # 14:30 UTC = 8:00 PM IST
   workflow_dispatch:
 
 # Shares the upload lock with the series workflow (same quota, same progress file)
