@@ -1,9 +1,10 @@
 name: Story Series Upload
 
 on:
-  schedule:
-    # One series part a day (with 2 facts/day = 3 posts/day)
-    - cron: '0 9 * * *'    # 09:00 UTC = 2:30 PM IST
+  # PAUSED 2026-12-12 while story parts get their own character-driven format (facts stay on)
+  # schedule:
+  #   # One series part a day (with 2 facts/day = 3 posts/day)
+  #   - cron: '0 9 * * *'    # 09:00 UTC = 2:30 PM IST
   workflow_dispatch:
   # Day-by-day stories: pushing a new part from the writer page uploads it straight away.
   # Push runs only post the creator's own (daily) parts - the queue keeps to its schedule.
