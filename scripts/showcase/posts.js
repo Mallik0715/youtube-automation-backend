@@ -133,6 +133,32 @@ const POSTS = {
       "#reels #chicago #history #engineering #facts #didyouknow",
     ].join("\n"),
   },
+  taipei: {
+    comp: "Taipei",
+    file: "storage/showcase_taipei.mp4",
+    title: "This Skyscraper Hides a 660-Tonne Ball Inside #shorts",
+    description: [
+      "Taipei 101 has a giant steel ball hanging between its 87th and 92nd floors. It keeps the tower calm in typhoons.",
+      "",
+      "Taipei 101 opened in 2004 at 508 metres, the tallest building in the world for six years",
+      "Taiwan gets typhoons and earthquakes",
+      "The 660-tonne ball is a tuned mass damper: when wind pushes the tower one way, the ball swings the other way",
+      "In 2015, during Typhoon Soudelor, it swung about one metre",
+      "Visitors can see it today, and it even has mascots: the Damper Babies",
+      "",
+      "Would you stand next to it in a typhoon? Yes or no 👇",
+      "",
+      "#shorts #taipei101 #taiwan #engineering #skyscraper #facts",
+    ].join("\n"),
+    tags: ["taipei 101", "tuned mass damper", "taipei 101 damper", "skyscraper", "engineering", "typhoon", "facts", "shorts"],
+    caption: [
+      "This skyscraper hides a 660-tonne steel ball 🌀 When typhoons push Taipei 101, the ball swings back and calms the sway.",
+      "",
+      "Would you stand next to it in a typhoon? Yes or no 👇",
+      "",
+      "#reels #taipei101 #taiwan #engineering #facts #didyouknow",
+    ].join("\n"),
+  },
 };
 
 // Posting order for the scheduled slots (Pisa is already on YouTube)

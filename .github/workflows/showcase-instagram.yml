@@ -9,15 +9,22 @@ on:
         description: "Composition id (e.g. Pisa)"
         required: true
         default: "Pisa"
+      release:
+        description: "Optional: release tag holding an already-rendered <Comp>.mp4 (skips the slow CPU render)"
+        required: false
+        default: ""
 
+# Own queue: posting a Reel doesn't touch series_progress.json, so it needn't wait behind YouTube uploads
 concurrency:
-  group: youtube-upload
+  group: showcase-instagram
   cancel-in-progress: false
 
 jobs:
   instagram:
     runs-on: ubuntu-latest
     timeout-minutes: 240
+    permissions:
+      contents: read
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
@@ -36,11 +43,21 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg
 
+      - name: Download the rendered video
+        if: inputs.release != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p storage
+          gh release download "${{ inputs.release }}" -p "${{ inputs.comp }}.mp4" -O "storage/showcase_$(echo '${{ inputs.comp }}' | tr '[:upper:]' '[:lower:]').mp4"
+
       - name: Install Remotion browser
+        if: inputs.release == ''
         run: npx remotion browser ensure
 
       # No graphics card on GitHub runners: WebGL is drawn on the CPU (swangle), so this takes a while
       - name: Render the video
+        if: inputs.release == ''
         run: node scripts/showcase/render.js --comp "${{ inputs.comp }}" --concurrency 2
 
       - name: Post it to Instagram
