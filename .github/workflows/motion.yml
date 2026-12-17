@@ -43,7 +43,9 @@ jobs:
         run: pip install edge-tts==7.4.2
 
       - name: Install FFmpeg
-        uses: FedericoCarboni/setup-ffmpeg@v3
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
 
       # Backup voices, used only if edge-tts is unreachable. Never blocks the upload if it fails to install.
       - name: Install Kokoro backup voices
