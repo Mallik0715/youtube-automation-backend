@@ -1,0 +1,984 @@
+{
+ "duration": 54.926,
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.15,
+   "end": 3.126
+  },
+  {
+   "id": "boxes",
+   "start": 3.266,
+   "end": 5.45
+  },
+  {
+   "id": "nyc",
+   "start": 5.59,
+   "end": 10.39
+  },
+  {
+   "id": "caisson",
+   "start": 10.53,
+   "end": 15.57
+  },
+  {
+   "id": "air",
+   "start": 15.71,
+   "end": 20.15
+  },
+  {
+   "id": "sink",
+   "start": 20.29,
+   "end": 24.25
+  },
+  {
+   "id": "bends",
+   "start": 24.39,
+   "end": 29.382
+  },
+  {
+   "id": "fizzy",
+   "start": 29.522,
+   "end": 33.386
+  },
+  {
+   "id": "roebling",
+   "start": 33.526,
+   "end": 38.734
+  },
+  {
+   "id": "telescope",
+   "start": 38.874,
+   "end": 42.018
+  },
+  {
+   "id": "emily",
+   "start": 42.158,
+   "end": 46.142
+  },
+  {
+   "id": "first",
+   "start": 46.282,
+   "end": 50.482
+  },
+  {
+   "id": "cta",
+   "start": 50.622,
+   "end": 54.486
+  }
+ ],
+ "words": [
+  {
+   "text": "To",
+   "start": 0.25,
+   "end": 0.377,
+   "beat": "hook"
+  },
+  {
+   "text": "build",
+   "start": 0.388,
+   "end": 0.621,
+   "beat": "hook"
+  },
+  {
+   "text": "this",
+   "start": 0.631,
+   "end": 0.759,
+   "beat": "hook"
+  },
+  {
+   "text": "bridge",
+   "start": 0.769,
+   "end": 1.097,
+   "beat": "hook"
+  },
+  {
+   "text": "men",
+   "start": 1.299,
+   "end": 1.564,
+   "beat": "hook"
+  },
+  {
+   "text": "dug",
+   "start": 1.574,
+   "end": 1.797,
+   "beat": "hook"
+  },
+  {
+   "text": "under",
+   "start": 1.807,
+   "end": 1.987,
+   "beat": "hook"
+  },
+  {
+   "text": "a",
+   "start": 1.998,
+   "end": 2.04,
+   "beat": "hook"
+  },
+  {
+   "text": "river",
+   "start": 2.051,
+   "end": 2.39,
+   "beat": "hook"
+  },
+  {
+   "text": "Inside",
+   "start": 3.366,
+   "end": 3.832,
+   "beat": "boxes"
+  },
+  {
+   "text": "giant",
+   "start": 3.843,
+   "end": 4.203,
+   "beat": "boxes"
+  },
+  {
+   "text": "boxes",
+   "start": 4.213,
+   "end": 4.711,
+   "beat": "boxes"
+  },
+  {
+   "text": "New",
+   "start": 5.69,
+   "end": 5.955,
+   "beat": "nyc"
+  },
+  {
+   "text": "York",
+   "start": 5.965,
+   "end": 6.294,
+   "beat": "nyc"
+  },
+  {
+   "text": "1870",
+   "start": 6.474,
+   "end": 7.258,
+   "beat": "nyc"
+  },
+  {
+   "text": "Work",
+   "start": 7.981,
+   "end": 8.309,
+   "beat": "nyc"
+  },
+  {
+   "text": "begins",
+   "start": 8.32,
+   "end": 8.648,
+   "beat": "nyc"
+  },
+  {
+   "text": "on",
+   "start": 8.659,
+   "end": 8.754,
+   "beat": "nyc"
+  },
+  {
+   "text": "the",
+   "start": 8.765,
+   "end": 8.829,
+   "beat": "nyc"
+  },
+  {
+   "text": "Brooklyn",
+   "start": 8.839,
+   "end": 9.231,
+   "beat": "nyc"
+  },
+  {
+   "text": "Bridge",
+   "start": 9.242,
+   "end": 9.644,
+   "beat": "nyc"
+  },
+  {
+   "text": "For",
+   "start": 10.63,
+   "end": 10.789,
+   "beat": "caisson"
+  },
+  {
+   "text": "its",
+   "start": 10.8,
+   "end": 10.927,
+   "beat": "caisson"
+  },
+  {
+   "text": "towers",
+   "start": 10.937,
+   "end": 11.308,
+   "beat": "caisson"
+  },
+  {
+   "text": "huge",
+   "start": 11.488,
+   "end": 11.753,
+   "beat": "caisson"
+  },
+  {
+   "text": "wooden",
+   "start": 11.763,
+   "end": 12.039,
+   "beat": "caisson"
+  },
+  {
+   "text": "boxes",
+   "start": 12.05,
+   "end": 12.516,
+   "beat": "caisson"
+  },
+  {
+   "text": "open",
+   "start": 12.706,
+   "end": 12.918,
+   "beat": "caisson"
+  },
+  {
+   "text": "at",
+   "start": 12.929,
+   "end": 12.992,
+   "beat": "caisson"
+  },
+  {
+   "text": "the",
+   "start": 13.003,
+   "end": 13.066,
+   "beat": "caisson"
+  },
+  {
+   "text": "bottom",
+   "start": 13.077,
+   "end": 13.427,
+   "beat": "caisson"
+  },
+  {
+   "text": "are",
+   "start": 13.628,
+   "end": 13.681,
+   "beat": "caisson"
+  },
+  {
+   "text": "sunk",
+   "start": 13.691,
+   "end": 13.956,
+   "beat": "caisson"
+  },
+  {
+   "text": "into",
+   "start": 13.967,
+   "end": 14.147,
+   "beat": "caisson"
+  },
+  {
+   "text": "the",
+   "start": 14.158,
+   "end": 14.242,
+   "beat": "caisson"
+  },
+  {
+   "text": "East",
+   "start": 14.253,
+   "end": 14.518,
+   "beat": "caisson"
+  },
+  {
+   "text": "River",
+   "start": 14.528,
+   "end": 14.846,
+   "beat": "caisson"
+  },
+  {
+   "text": "Air",
+   "start": 15.81,
+   "end": 15.979,
+   "beat": "air"
+  },
+  {
+   "text": "pumped",
+   "start": 15.99,
+   "end": 16.244,
+   "beat": "air"
+  },
+  {
+   "text": "in",
+   "start": 16.255,
+   "end": 16.34,
+   "beat": "air"
+  },
+  {
+   "text": "keeps",
+   "start": 16.35,
+   "end": 16.615,
+   "beat": "air"
+  },
+  {
+   "text": "the",
+   "start": 16.626,
+   "end": 16.7,
+   "beat": "air"
+  },
+  {
+   "text": "water",
+   "start": 16.71,
+   "end": 17.028,
+   "beat": "air"
+  },
+  {
+   "text": "out",
+   "start": 17.039,
+   "end": 17.261,
+   "beat": "air"
+  },
+  {
+   "text": "and",
+   "start": 17.357,
+   "end": 17.441,
+   "beat": "air"
+  },
+  {
+   "text": "men",
+   "start": 17.452,
+   "end": 17.643,
+   "beat": "air"
+  },
+  {
+   "text": "dig",
+   "start": 17.653,
+   "end": 17.801,
+   "beat": "air"
+  },
+  {
+   "text": "the",
+   "start": 17.812,
+   "end": 17.886,
+   "beat": "air"
+  },
+  {
+   "text": "riverbed",
+   "start": 17.897,
+   "end": 18.257,
+   "beat": "air"
+  },
+  {
+   "text": "by",
+   "start": 18.268,
+   "end": 18.363,
+   "beat": "air"
+  },
+  {
+   "text": "candle",
+   "start": 18.374,
+   "end": 18.723,
+   "beat": "air"
+  },
+  {
+   "text": "and",
+   "start": 18.734,
+   "end": 18.797,
+   "beat": "air"
+  },
+  {
+   "text": "gas",
+   "start": 18.808,
+   "end": 19.052,
+   "beat": "air"
+  },
+  {
+   "text": "light",
+   "start": 19.062,
+   "end": 19.422,
+   "beat": "air"
+  },
+  {
+   "text": "As",
+   "start": 20.39,
+   "end": 20.591,
+   "beat": "sink"
+  },
+  {
+   "text": "they",
+   "start": 20.602,
+   "end": 20.708,
+   "beat": "sink"
+  },
+  {
+   "text": "dig",
+   "start": 20.718,
+   "end": 20.951,
+   "beat": "sink"
+  },
+  {
+   "text": "the",
+   "start": 21.1,
+   "end": 21.174,
+   "beat": "sink"
+  },
+  {
+   "text": "box",
+   "start": 21.184,
+   "end": 21.439,
+   "beat": "sink"
+  },
+  {
+   "text": "sinks",
+   "start": 21.449,
+   "end": 21.672,
+   "beat": "sink"
+  },
+  {
+   "text": "deeper",
+   "start": 21.682,
+   "end": 21.99,
+   "beat": "sink"
+  },
+  {
+   "text": "and",
+   "start": 22.138,
+   "end": 22.233,
+   "beat": "sink"
+  },
+  {
+   "text": "the",
+   "start": 22.244,
+   "end": 22.307,
+   "beat": "sink"
+  },
+  {
+   "text": "tower",
+   "start": 22.318,
+   "end": 22.615,
+   "beat": "sink"
+  },
+  {
+   "text": "is",
+   "start": 22.625,
+   "end": 22.763,
+   "beat": "sink"
+  },
+  {
+   "text": "built",
+   "start": 22.773,
+   "end": 23.028,
+   "beat": "sink"
+  },
+  {
+   "text": "on",
+   "start": 23.038,
+   "end": 23.155,
+   "beat": "sink"
+  },
+  {
+   "text": "top",
+   "start": 23.165,
+   "end": 23.515,
+   "beat": "sink"
+  },
+  {
+   "text": "But",
+   "start": 24.49,
+   "end": 24.649,
+   "beat": "bends"
+  },
+  {
+   "text": "coming",
+   "start": 24.66,
+   "end": 24.914,
+   "beat": "bends"
+  },
+  {
+   "text": "back",
+   "start": 24.924,
+   "end": 25.126,
+   "beat": "bends"
+  },
+  {
+   "text": "up",
+   "start": 25.136,
+   "end": 25.274,
+   "beat": "bends"
+  },
+  {
+   "text": "too",
+   "start": 25.285,
+   "end": 25.443,
+   "beat": "bends"
+  },
+  {
+   "text": "fast",
+   "start": 25.454,
+   "end": 25.761,
+   "beat": "bends"
+  },
+  {
+   "text": "made",
+   "start": 25.772,
+   "end": 25.962,
+   "beat": "bends"
+  },
+  {
+   "text": "workers",
+   "start": 25.973,
+   "end": 26.312,
+   "beat": "bends"
+  },
+  {
+   "text": "sick",
+   "start": 26.323,
+   "end": 26.619,
+   "beat": "bends"
+  },
+  {
+   "text": "Today",
+   "start": 27.343,
+   "end": 27.639,
+   "beat": "bends"
+  },
+  {
+   "text": "we",
+   "start": 27.65,
+   "end": 27.787,
+   "beat": "bends"
+  },
+  {
+   "text": "call",
+   "start": 27.798,
+   "end": 28.031,
+   "beat": "bends"
+  },
+  {
+   "text": "it",
+   "start": 28.042,
+   "end": 28.105,
+   "beat": "bends"
+  },
+  {
+   "text": "the",
+   "start": 28.116,
+   "end": 28.179,
+   "beat": "bends"
+  },
+  {
+   "text": "bends",
+   "start": 28.19,
+   "end": 28.645,
+   "beat": "bends"
+  },
+  {
+   "text": "Like",
+   "start": 29.622,
+   "end": 29.919,
+   "beat": "fizzy"
+  },
+  {
+   "text": "opening",
+   "start": 29.929,
+   "end": 30.236,
+   "beat": "fizzy"
+  },
+  {
+   "text": "a",
+   "start": 30.247,
+   "end": 30.279,
+   "beat": "fizzy"
+  },
+  {
+   "text": "fizzy",
+   "start": 30.289,
+   "end": 30.554,
+   "beat": "fizzy"
+  },
+  {
+   "text": "drink",
+   "start": 30.565,
+   "end": 30.819,
+   "beat": "fizzy"
+  },
+  {
+   "text": "too",
+   "start": 30.83,
+   "end": 31.01,
+   "beat": "fizzy"
+  },
+  {
+   "text": "fast",
+   "start": 31.02,
+   "end": 31.476,
+   "beat": "fizzy"
+  },
+  {
+   "text": "bubbles",
+   "start": 31.645,
+   "end": 31.921,
+   "beat": "fizzy"
+  },
+  {
+   "text": "form",
+   "start": 31.931,
+   "end": 32.133,
+   "beat": "fizzy"
+  },
+  {
+   "text": "in",
+   "start": 32.143,
+   "end": 32.196,
+   "beat": "fizzy"
+  },
+  {
+   "text": "the",
+   "start": 32.207,
+   "end": 32.27,
+   "beat": "fizzy"
+  },
+  {
+   "text": "blood",
+   "start": 32.281,
+   "end": 32.641,
+   "beat": "fizzy"
+  },
+  {
+   "text": "The",
+   "start": 33.626,
+   "end": 33.764,
+   "beat": "roebling"
+  },
+  {
+   "text": "chief",
+   "start": 33.774,
+   "end": 34.05,
+   "beat": "roebling"
+  },
+  {
+   "text": "engineer",
+   "start": 34.06,
+   "end": 34.516,
+   "beat": "roebling"
+  },
+  {
+   "text": "Washington",
+   "start": 34.675,
+   "end": 35.088,
+   "beat": "roebling"
+  },
+  {
+   "text": "Roebling",
+   "start": 35.098,
+   "end": 35.49,
+   "beat": "roebling"
+  },
+  {
+   "text": "got",
+   "start": 35.713,
+   "end": 35.882,
+   "beat": "roebling"
+  },
+  {
+   "text": "it",
+   "start": 35.893,
+   "end": 36.009,
+   "beat": "roebling"
+  },
+  {
+   "text": "too",
+   "start": 36.02,
+   "end": 36.274,
+   "beat": "roebling"
+  },
+  {
+   "text": "and",
+   "start": 36.539,
+   "end": 36.645,
+   "beat": "roebling"
+  },
+  {
+   "text": "was",
+   "start": 36.656,
+   "end": 36.804,
+   "beat": "roebling"
+  },
+  {
+   "text": "too",
+   "start": 36.815,
+   "end": 37.005,
+   "beat": "roebling"
+  },
+  {
+   "text": "ill",
+   "start": 37.016,
+   "end": 37.164,
+   "beat": "roebling"
+  },
+  {
+   "text": "to",
+   "start": 37.175,
+   "end": 37.249,
+   "beat": "roebling"
+  },
+  {
+   "text": "visit",
+   "start": 37.259,
+   "end": 37.503,
+   "beat": "roebling"
+  },
+  {
+   "text": "the",
+   "start": 37.514,
+   "end": 37.577,
+   "beat": "roebling"
+  },
+  {
+   "text": "site",
+   "start": 37.588,
+   "end": 38.012,
+   "beat": "roebling"
+  },
+  {
+   "text": "So",
+   "start": 38.974,
+   "end": 39.175,
+   "beat": "telescope"
+  },
+  {
+   "text": "he",
+   "start": 39.186,
+   "end": 39.302,
+   "beat": "telescope"
+  },
+  {
+   "text": "watched",
+   "start": 39.313,
+   "end": 39.588,
+   "beat": "telescope"
+  },
+  {
+   "text": "from",
+   "start": 39.599,
+   "end": 39.716,
+   "beat": "telescope"
+  },
+  {
+   "text": "his",
+   "start": 39.726,
+   "end": 39.853,
+   "beat": "telescope"
+  },
+  {
+   "text": "window",
+   "start": 39.864,
+   "end": 40.266,
+   "beat": "telescope"
+  },
+  {
+   "text": "through",
+   "start": 40.425,
+   "end": 40.616,
+   "beat": "telescope"
+  },
+  {
+   "text": "a",
+   "start": 40.627,
+   "end": 40.679,
+   "beat": "telescope"
+  },
+  {
+   "text": "telescope",
+   "start": 40.69,
+   "end": 41.283,
+   "beat": "telescope"
+  },
+  {
+   "text": "His",
+   "start": 42.258,
+   "end": 42.48,
+   "beat": "emily"
+  },
+  {
+   "text": "wife",
+   "start": 42.491,
+   "end": 42.894,
+   "beat": "emily"
+  },
+  {
+   "text": "Emily",
+   "start": 43.074,
+   "end": 43.37,
+   "beat": "emily"
+  },
+  {
+   "text": "carried",
+   "start": 43.54,
+   "end": 43.847,
+   "beat": "emily"
+  },
+  {
+   "text": "his",
+   "start": 43.858,
+   "end": 43.985,
+   "beat": "emily"
+  },
+  {
+   "text": "instructions",
+   "start": 43.995,
+   "end": 44.536,
+   "beat": "emily"
+  },
+  {
+   "text": "to",
+   "start": 44.546,
+   "end": 44.631,
+   "beat": "emily"
+  },
+  {
+   "text": "the",
+   "start": 44.641,
+   "end": 44.758,
+   "beat": "emily"
+  },
+  {
+   "text": "engineers",
+   "start": 44.769,
+   "end": 45.415,
+   "beat": "emily"
+  },
+  {
+   "text": "When",
+   "start": 46.382,
+   "end": 46.573,
+   "beat": "first"
+  },
+  {
+   "text": "it",
+   "start": 46.583,
+   "end": 46.679,
+   "beat": "first"
+  },
+  {
+   "text": "opened",
+   "start": 46.689,
+   "end": 46.922,
+   "beat": "first"
+  },
+  {
+   "text": "in 1883",
+   "start": 46.933,
+   "end": 47.844,
+   "beat": "first"
+  },
+  {
+   "text": "Emily",
+   "start": 48.056,
+   "end": 48.289,
+   "beat": "first"
+  },
+  {
+   "text": "was",
+   "start": 48.299,
+   "end": 48.437,
+   "beat": "first"
+  },
+  {
+   "text": "the",
+   "start": 48.448,
+   "end": 48.522,
+   "beat": "first"
+  },
+  {
+   "text": "first",
+   "start": 48.532,
+   "end": 48.85,
+   "beat": "first"
+  },
+  {
+   "text": "person",
+   "start": 48.861,
+   "end": 49.157,
+   "beat": "first"
+  },
+  {
+   "text": "to",
+   "start": 49.168,
+   "end": 49.242,
+   "beat": "first"
+  },
+  {
+   "text": "cross",
+   "start": 49.253,
+   "end": 49.518,
+   "beat": "first"
+  },
+  {
+   "text": "it",
+   "start": 49.528,
+   "end": 49.74,
+   "beat": "first"
+  },
+  {
+   "text": "Would",
+   "start": 50.722,
+   "end": 50.881,
+   "beat": "cta"
+  },
+  {
+   "text": "you",
+   "start": 50.892,
+   "end": 50.976,
+   "beat": "cta"
+  },
+  {
+   "text": "have",
+   "start": 50.987,
+   "end": 51.072,
+   "beat": "cta"
+  },
+  {
+   "text": "gone",
+   "start": 51.082,
+   "end": 51.252,
+   "beat": "cta"
+  },
+  {
+   "text": "down",
+   "start": 51.262,
+   "end": 51.495,
+   "beat": "cta"
+  },
+  {
+   "text": "into",
+   "start": 51.506,
+   "end": 51.707,
+   "beat": "cta"
+  },
+  {
+   "text": "the",
+   "start": 51.718,
+   "end": 51.803,
+   "beat": "cta"
+  },
+  {
+   "text": "box",
+   "start": 51.813,
+   "end": 52.279,
+   "beat": "cta"
+  },
+  {
+   "text": "Yes",
+   "start": 53.002,
+   "end": 53.267,
+   "beat": "cta"
+  },
+  {
+   "text": "or",
+   "start": 53.278,
+   "end": 53.373,
+   "beat": "cta"
+  },
+  {
+   "text": "no",
+   "start": 53.384,
+   "end": 53.755,
+   "beat": "cta"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{ "voice": "en-GB-RyanNeural", "rate": "+18%", "gap": 0.14, "beats": [
+ { "id": "hook", "text": "This skyscraper was one storm away from falling." },
+ { "id": "secret", "text": "And almost nobody knew." },
+ { "id": "city", "text": "New York, 1977. The brand new Citicorp Center rises fifty-nine storeys." },
+ { "id": "church", "text": "But a church owned the corner of the block." },
+ { "id": "stilts", "text": "So the tower stands on four giant columns, in the middle of each side, high above the church." },
+ { "id": "student", "text": "In 1978, a student's question made its engineer, William LeMessurier, check his maths." },
+ { "id": "wind", "text": "Winds hitting the corners strained the joints far more than he had planned." },
+ { "id": "bolts", "text": "And to save money, those joints had been bolted, not welded." },
+ { "id": "storm", "text": "A bad enough storm could have knocked the whole tower down." },
+ { "id": "night", "text": "So every night, welders secretly fixed thick steel plates over the joints, while the offices stayed open by day." },
+ { "id": "ella", "text": "Then Hurricane Ella headed for New York, and turned out to sea." },
+ { "id": "kept", "text": "The repair stayed secret for nearly twenty years." },
+ { "id": "cta", "text": "Would you have told the public? Yes or no, in the comments." }
+]}

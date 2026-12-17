@@ -1,0 +1,14 @@
+{ "voice": "en-GB-RyanNeural", "rate": "+18%", "gap": 0.14, "beats": [
+ { "id": "hook", "text": "This giant wheel lifts boats twenty-four metres." },
+ { "id": "kettles", "text": "Using about as much energy as boiling a few kettles." },
+ { "id": "scotland", "text": "Scotland, 2002. The Falkirk Wheel opens." },
+ { "id": "gap", "text": "Two canals here sit about twenty-four metres apart in height." },
+ { "id": "locks", "text": "The old flight of locks had been filled in, decades before." },
+ { "id": "only", "text": "So they built the world's only rotating boat lift." },
+ { "id": "gondola", "text": "Boats float into a water-filled gondola." },
+ { "id": "turn", "text": "And the whole wheel turns, carrying them up, or down." },
+ { "id": "trick", "text": "Here is the trick. A floating boat pushes out exactly its own weight of water." },
+ { "id": "same", "text": "So both gondolas always weigh the same, with or without boats, like a perfectly balanced seesaw." },
+ { "id": "energy", "text": "So turning it takes very little energy." },
+ { "id": "cta", "text": "Would you ride it? Yes or no, in the comments." }
+]}

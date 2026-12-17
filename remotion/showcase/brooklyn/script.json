@@ -1,0 +1,15 @@
+{ "voice": "en-GB-RyanNeural", "rate": "+18%", "gap": 0.14, "beats": [
+ { "id": "hook", "text": "To build this bridge, men dug under a river." },
+ { "id": "boxes", "text": "Inside giant boxes." },
+ { "id": "nyc", "text": "New York, 1870. Work begins on the Brooklyn Bridge." },
+ { "id": "caisson", "text": "For its towers, huge wooden boxes, open at the bottom, are sunk into the East River." },
+ { "id": "air", "text": "Air pumped in keeps the water out, and men dig the riverbed by candle and gas light." },
+ { "id": "sink", "text": "As they dig, the box sinks deeper, and the tower is built on top." },
+ { "id": "bends", "text": "But coming back up too fast made workers sick. Today we call it the bends." },
+ { "id": "fizzy", "text": "Like opening a fizzy drink too fast, bubbles form in the blood." },
+ { "id": "roebling", "text": "The chief engineer, Washington Roebling, got it too, and was too ill to visit the site." },
+ { "id": "telescope", "text": "So he watched from his window, through a telescope." },
+ { "id": "emily", "text": "His wife, Emily, carried his instructions to the engineers." },
+ { "id": "first", "text": "When it opened in 1883, Emily was the first person to cross it." },
+ { "id": "cta", "text": "Would you have gone down into the box? Yes or no?" }
+]}

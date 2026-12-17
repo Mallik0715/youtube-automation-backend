@@ -1,0 +1,14 @@
+{ "voice": "en-GB-RyanNeural", "rate": "+18%", "gap": 0.14, "beats": [
+ { "id": "hook", "text": "This dam would have taken a hundred and twenty-five years to cool." },
+ { "id": "crack", "text": "And it would have cracked." },
+ { "id": "river", "text": "The 1930s. America is building the Hoover Dam, across the Colorado River." },
+ { "id": "heat", "text": "But concrete gets hot as it sets." },
+ { "id": "solid", "text": "Poured as one giant block, engineers worked out, it would take about a hundred and twenty-five years to cool." },
+ { "id": "shrink", "text": "And as it cooled and shrank, it would crack apart." },
+ { "id": "blocks", "text": "So they poured it in separate blocks, like giant building bricks, column by column." },
+ { "id": "pipes", "text": "Inside, they laid steel pipes, and pumped cold water through them." },
+ { "id": "cool", "text": "The water carried the heat away." },
+ { "id": "fill", "text": "Then the pipes were filled with concrete too." },
+ { "id": "done", "text": "The dam was finished in 1936, ahead of schedule." },
+ { "id": "cta", "text": "Would you have trusted it? Yes or no, in the comments." }
+]}

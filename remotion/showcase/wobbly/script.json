@@ -1,0 +1,13 @@
+{ "voice": "en-GB-RyanNeural", "rate": "+18%", "gap": 0.14, "beats": [
+ { "id": "hook", "text": "This bridge started wobbling on opening day." },
+ { "id": "people", "text": "Because of the people walking on it." },
+ { "id": "london", "text": "London, June 2000. The new Millennium Bridge opens over the Thames." },
+ { "id": "crowd", "text": "Thousands of people cross it on the very first day." },
+ { "id": "sway", "text": "Then it starts to sway, sideways." },
+ { "id": "steps", "text": "To keep their balance, walkers widen their steps, in time with the sway." },
+ { "id": "push", "text": "And all those feet in step push it even harder." },
+ { "id": "closed", "text": "After just two days, it closed. Londoners called it the Wobbly Bridge." },
+ { "id": "fix", "text": "Engineers fitted dampers underneath, like giant shock absorbers." },
+ { "id": "reopen", "text": "It reopened in 2002, and it has not wobbled since." },
+ { "id": "cta", "text": "Would you have walked across it? Yes or no, in the comments." }
+]}

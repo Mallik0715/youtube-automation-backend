@@ -6,6 +6,16 @@ import { Pisa, PISA_FPS, PISA_FRAMES } from "./showcase/Pisa";
 import { Lighthouse, LIGHTHOUSE_FPS, LIGHTHOUSE_FRAMES } from "./showcase/Lighthouse";
 import { Keeper, KEEPER_FPS, KEEPER_FRAMES } from "./showcase/Keeper";
 import { Abu, ABU_FPS, ABU_FRAMES } from "./showcase/Abu";
+import { Citicorp, CITICORP_FRAMES } from "./showcase/citicorp";
+import { Falkirk, FALKIRK_FRAMES } from "./showcase/falkirk";
+import { Venice, VENICE_FRAMES } from "./showcase/venice";
+import { Panama, PANAMA_FRAMES } from "./showcase/panama";
+import { Titanic, TITANIC_FRAMES } from "./showcase/titanic";
+import { Brooklyn, BROOKLYN_FRAMES } from "./showcase/brooklyn";
+import { Hoover, HOOVER_FRAMES } from "./showcase/hoover";
+import { Wobbly, WOBBLY_FRAMES } from "./showcase/wobbly";
+import { Taipei, TAIPEI_FRAMES } from "./showcase/taipei";
+import { Chicago, CHICAGO_FRAMES } from "./showcase/chicago";
 import { AutoShort } from "./auto/AutoShort";
 import { StoryShort } from "./story/StoryShort";
 
@@ -119,6 +129,17 @@ export const Root = () => (
   <Composition id="Lighthouse" component={Lighthouse} fps={LIGHTHOUSE_FPS} width={1080} height={1920} durationInFrames={LIGHTHOUSE_FRAMES} />
   <Composition id="Keeper" component={Keeper} fps={KEEPER_FPS} width={1080} height={1920} durationInFrames={KEEPER_FRAMES} />
   <Composition id="Abu" component={Abu} fps={ABU_FPS} width={1080} height={1920} durationInFrames={ABU_FRAMES} />
+  {/* Batch 2 hand-made showcase shorts (one folder each: remotion/showcase/<id>/) */}
+  <Composition id="Citicorp" component={Citicorp} fps={30} width={1080} height={1920} durationInFrames={CITICORP_FRAMES} />
+  <Composition id="Chicago" component={Chicago} fps={30} width={1080} height={1920} durationInFrames={CHICAGO_FRAMES} />
+  <Composition id="Taipei" component={Taipei} fps={30} width={1080} height={1920} durationInFrames={TAIPEI_FRAMES} />
+  <Composition id="Wobbly" component={Wobbly} fps={30} width={1080} height={1920} durationInFrames={WOBBLY_FRAMES} />
+  <Composition id="Hoover" component={Hoover} fps={30} width={1080} height={1920} durationInFrames={HOOVER_FRAMES} />
+  <Composition id="Brooklyn" component={Brooklyn} fps={30} width={1080} height={1920} durationInFrames={BROOKLYN_FRAMES} />
+  <Composition id="Titanic" component={Titanic} fps={30} width={1080} height={1920} durationInFrames={TITANIC_FRAMES} />
+  <Composition id="Panama" component={Panama} fps={30} width={1080} height={1920} durationInFrames={PANAMA_FRAMES} />
+  <Composition id="Venice" component={Venice} fps={30} width={1080} height={1920} durationInFrames={VENICE_FRAMES} />
+  <Composition id="Falkirk" component={Falkirk} fps={30} width={1080} height={1920} durationInFrames={FALKIRK_FRAMES} />
   {/* Automatic showcase-style shorts: world built by the AI director (services/autoDirectorService.js) */}
   <Composition
     id="AutoShort"

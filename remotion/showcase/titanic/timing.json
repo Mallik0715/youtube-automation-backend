@@ -1,0 +1,876 @@
+{
+ "duration": 49.718,
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.15,
+   "end": 2.43
+  },
+  {
+   "id": "sank",
+   "start": 2.57,
+   "end": 5.066
+  },
+  {
+   "id": "voyage",
+   "start": 5.206,
+   "end": 10.726
+  },
+  {
+   "id": "compart",
+   "start": 10.866,
+   "end": 14.466
+  },
+  {
+   "id": "four",
+   "start": 14.606,
+   "end": 17.294
+  },
+  {
+   "id": "iceberg",
+   "start": 17.434,
+   "end": 22.186
+  },
+  {
+   "id": "five",
+   "start": 22.326,
+   "end": 25.758
+  },
+  {
+   "id": "walls",
+   "start": 25.898,
+   "end": 28.826
+  },
+  {
+   "id": "tray",
+   "start": 28.966,
+   "end": 35.71
+  },
+  {
+   "id": "gone",
+   "start": 35.85,
+   "end": 39.066
+  },
+  {
+   "id": "boats",
+   "start": 39.206,
+   "end": 42.59
+  },
+  {
+   "id": "died",
+   "start": 42.73,
+   "end": 45.298
+  },
+  {
+   "id": "cta",
+   "start": 45.438,
+   "end": 49.278
+  }
+ ],
+ "words": [
+  {
+   "text": "They",
+   "start": 0.25,
+   "end": 0.398,
+   "beat": "hook"
+  },
+  {
+   "text": "called",
+   "start": 0.409,
+   "end": 0.695,
+   "beat": "hook"
+  },
+  {
+   "text": "this",
+   "start": 0.706,
+   "end": 0.833,
+   "beat": "hook"
+  },
+  {
+   "text": "ship",
+   "start": 0.843,
+   "end": 1.066,
+   "beat": "hook"
+  },
+  {
+   "text": "unsinkable",
+   "start": 1.076,
+   "end": 1.691,
+   "beat": "hook"
+  },
+  {
+   "text": "It",
+   "start": 2.67,
+   "end": 2.839,
+   "beat": "sank"
+  },
+  {
+   "text": "sank",
+   "start": 2.85,
+   "end": 3.062,
+   "beat": "sank"
+  },
+  {
+   "text": "on",
+   "start": 3.073,
+   "end": 3.178,
+   "beat": "sank"
+  },
+  {
+   "text": "its",
+   "start": 3.189,
+   "end": 3.284,
+   "beat": "sank"
+  },
+  {
+   "text": "very",
+   "start": 3.295,
+   "end": 3.549,
+   "beat": "sank"
+  },
+  {
+   "text": "first",
+   "start": 3.56,
+   "end": 3.899,
+   "beat": "sank"
+  },
+  {
+   "text": "voyage",
+   "start": 3.909,
+   "end": 4.344,
+   "beat": "sank"
+  },
+  {
+   "text": "April 1912",
+   "start": 5.306,
+   "end": 6.62,
+   "beat": "voyage"
+  },
+  {
+   "text": "The",
+   "start": 7.343,
+   "end": 7.491,
+   "beat": "voyage"
+  },
+  {
+   "text": "Titanic",
+   "start": 7.502,
+   "end": 7.989,
+   "beat": "voyage"
+  },
+  {
+   "text": "sails",
+   "start": 8.0,
+   "end": 8.349,
+   "beat": "voyage"
+  },
+  {
+   "text": "from",
+   "start": 8.36,
+   "end": 8.508,
+   "beat": "voyage"
+  },
+  {
+   "text": "Southampton",
+   "start": 8.519,
+   "end": 9.144,
+   "beat": "voyage"
+  },
+  {
+   "text": "for",
+   "start": 9.303,
+   "end": 9.377,
+   "beat": "voyage"
+  },
+  {
+   "text": "New",
+   "start": 9.387,
+   "end": 9.578,
+   "beat": "voyage"
+  },
+  {
+   "text": "York",
+   "start": 9.589,
+   "end": 9.991,
+   "beat": "voyage"
+  },
+  {
+   "text": "Its",
+   "start": 10.966,
+   "end": 11.167,
+   "beat": "compart"
+  },
+  {
+   "text": "hull",
+   "start": 11.178,
+   "end": 11.4,
+   "beat": "compart"
+  },
+  {
+   "text": "is",
+   "start": 11.411,
+   "end": 11.517,
+   "beat": "compart"
+  },
+  {
+   "text": "split",
+   "start": 11.527,
+   "end": 11.824,
+   "beat": "compart"
+  },
+  {
+   "text": "into",
+   "start": 11.835,
+   "end": 12.025,
+   "beat": "compart"
+  },
+  {
+   "text": "sixteen",
+   "start": 12.036,
+   "end": 12.534,
+   "beat": "compart"
+  },
+  {
+   "text": "watertight",
+   "start": 12.544,
+   "end": 13.042,
+   "beat": "compart"
+  },
+  {
+   "text": "compartments",
+   "start": 13.053,
+   "end": 13.731,
+   "beat": "compart"
+  },
+  {
+   "text": "It",
+   "start": 14.706,
+   "end": 14.844,
+   "beat": "four"
+  },
+  {
+   "text": "could",
+   "start": 14.854,
+   "end": 14.981,
+   "beat": "four"
+  },
+  {
+   "text": "stay",
+   "start": 14.992,
+   "end": 15.162,
+   "beat": "four"
+  },
+  {
+   "text": "afloat",
+   "start": 15.172,
+   "end": 15.522,
+   "beat": "four"
+  },
+  {
+   "text": "with",
+   "start": 15.532,
+   "end": 15.628,
+   "beat": "four"
+  },
+  {
+   "text": "the",
+   "start": 15.638,
+   "end": 15.702,
+   "beat": "four"
+  },
+  {
+   "text": "first",
+   "start": 15.712,
+   "end": 16.03,
+   "beat": "four"
+  },
+  {
+   "text": "four",
+   "start": 16.041,
+   "end": 16.115,
+   "beat": "four"
+  },
+  {
+   "text": "flooded",
+   "start": 16.125,
+   "end": 16.549,
+   "beat": "four"
+  },
+  {
+   "text": "But",
+   "start": 17.534,
+   "end": 17.693,
+   "beat": "iceberg"
+  },
+  {
+   "text": "late",
+   "start": 17.704,
+   "end": 17.926,
+   "beat": "iceberg"
+  },
+  {
+   "text": "on",
+   "start": 17.937,
+   "end": 18.064,
+   "beat": "iceberg"
+  },
+  {
+   "text": "April",
+   "start": 18.074,
+   "end": 18.297,
+   "beat": "iceberg"
+  },
+  {
+   "text": "the",
+   "start": 18.307,
+   "end": 18.381,
+   "beat": "iceberg"
+  },
+  {
+   "text": "fourteenth",
+   "start": 18.392,
+   "end": 18.932,
+   "beat": "iceberg"
+  },
+  {
+   "text": "it",
+   "start": 19.102,
+   "end": 19.197,
+   "beat": "iceberg"
+  },
+  {
+   "text": "scrapes",
+   "start": 19.208,
+   "end": 19.557,
+   "beat": "iceberg"
+  },
+  {
+   "text": "an",
+   "start": 19.568,
+   "end": 19.663,
+   "beat": "iceberg"
+  },
+  {
+   "text": "iceberg",
+   "start": 19.674,
+   "end": 20.151,
+   "beat": "iceberg"
+  },
+  {
+   "text": "along",
+   "start": 20.341,
+   "end": 20.564,
+   "beat": "iceberg"
+  },
+  {
+   "text": "its",
+   "start": 20.574,
+   "end": 20.68,
+   "beat": "iceberg"
+  },
+  {
+   "text": "right",
+   "start": 20.691,
+   "end": 20.977,
+   "beat": "iceberg"
+  },
+  {
+   "text": "side",
+   "start": 20.987,
+   "end": 21.443,
+   "beat": "iceberg"
+  },
+  {
+   "text": "The",
+   "start": 22.426,
+   "end": 22.543,
+   "beat": "five"
+  },
+  {
+   "text": "first",
+   "start": 22.553,
+   "end": 22.839,
+   "beat": "five"
+  },
+  {
+   "text": "five",
+   "start": 22.85,
+   "end": 23.146,
+   "beat": "five"
+  },
+  {
+   "text": "or",
+   "start": 23.157,
+   "end": 23.252,
+   "beat": "five"
+  },
+  {
+   "text": "six",
+   "start": 23.263,
+   "end": 23.496,
+   "beat": "five"
+  },
+  {
+   "text": "compartments",
+   "start": 23.506,
+   "end": 24.004,
+   "beat": "five"
+  },
+  {
+   "text": "are",
+   "start": 24.015,
+   "end": 24.195,
+   "beat": "five"
+  },
+  {
+   "text": "opened",
+   "start": 24.206,
+   "end": 24.481,
+   "beat": "five"
+  },
+  {
+   "text": "to",
+   "start": 24.492,
+   "end": 24.555,
+   "beat": "five"
+  },
+  {
+   "text": "the",
+   "start": 24.566,
+   "end": 24.64,
+   "beat": "five"
+  },
+  {
+   "text": "sea",
+   "start": 24.651,
+   "end": 25.021,
+   "beat": "five"
+  },
+  {
+   "text": "And",
+   "start": 25.998,
+   "end": 26.157,
+   "beat": "walls"
+  },
+  {
+   "text": "the",
+   "start": 26.168,
+   "end": 26.22,
+   "beat": "walls"
+  },
+  {
+   "text": "walls",
+   "start": 26.231,
+   "end": 26.506,
+   "beat": "walls"
+  },
+  {
+   "text": "between",
+   "start": 26.517,
+   "end": 26.835,
+   "beat": "walls"
+  },
+  {
+   "text": "them",
+   "start": 26.845,
+   "end": 26.951,
+   "beat": "walls"
+  },
+  {
+   "text": "did",
+   "start": 26.962,
+   "end": 27.079,
+   "beat": "walls"
+  },
+  {
+   "text": "not",
+   "start": 27.089,
+   "end": 27.248,
+   "beat": "walls"
+  },
+  {
+   "text": "go",
+   "start": 27.259,
+   "end": 27.417,
+   "beat": "walls"
+  },
+  {
+   "text": "all",
+   "start": 27.428,
+   "end": 27.576,
+   "beat": "walls"
+  },
+  {
+   "text": "the",
+   "start": 27.587,
+   "end": 27.651,
+   "beat": "walls"
+  },
+  {
+   "text": "way",
+   "start": 27.661,
+   "end": 27.852,
+   "beat": "walls"
+  },
+  {
+   "text": "up",
+   "start": 27.862,
+   "end": 28.106,
+   "beat": "walls"
+  },
+  {
+   "text": "Like",
+   "start": 29.066,
+   "end": 29.299,
+   "beat": "tray"
+  },
+  {
+   "text": "an",
+   "start": 29.31,
+   "end": 29.394,
+   "beat": "tray"
+  },
+  {
+   "text": "ice",
+   "start": 29.405,
+   "end": 29.585,
+   "beat": "tray"
+  },
+  {
+   "text": "cube",
+   "start": 29.596,
+   "end": 29.871,
+   "beat": "tray"
+  },
+  {
+   "text": "tray",
+   "start": 29.882,
+   "end": 30.242,
+   "beat": "tray"
+  },
+  {
+   "text": "As",
+   "start": 30.965,
+   "end": 31.156,
+   "beat": "tray"
+  },
+  {
+   "text": "the",
+   "start": 31.166,
+   "end": 31.251,
+   "beat": "tray"
+  },
+  {
+   "text": "bow",
+   "start": 31.262,
+   "end": 31.431,
+   "beat": "tray"
+  },
+  {
+   "text": "sinks",
+   "start": 31.442,
+   "end": 31.823,
+   "beat": "tray"
+  },
+  {
+   "text": "water",
+   "start": 31.961,
+   "end": 32.268,
+   "beat": "tray"
+  },
+  {
+   "text": "spills",
+   "start": 32.279,
+   "end": 32.649,
+   "beat": "tray"
+  },
+  {
+   "text": "over",
+   "start": 32.66,
+   "end": 32.84,
+   "beat": "tray"
+  },
+  {
+   "text": "the",
+   "start": 32.851,
+   "end": 32.925,
+   "beat": "tray"
+  },
+  {
+   "text": "top",
+   "start": 32.936,
+   "end": 33.211,
+   "beat": "tray"
+  },
+  {
+   "text": "into",
+   "start": 33.402,
+   "end": 33.582,
+   "beat": "tray"
+  },
+  {
+   "text": "the",
+   "start": 33.592,
+   "end": 33.656,
+   "beat": "tray"
+  },
+  {
+   "text": "next",
+   "start": 33.666,
+   "end": 33.921,
+   "beat": "tray"
+  },
+  {
+   "text": "one",
+   "start": 33.931,
+   "end": 34.196,
+   "beat": "tray"
+  },
+  {
+   "text": "and",
+   "start": 34.366,
+   "end": 34.461,
+   "beat": "tray"
+  },
+  {
+   "text": "the",
+   "start": 34.471,
+   "end": 34.535,
+   "beat": "tray"
+  },
+  {
+   "text": "next",
+   "start": 34.546,
+   "end": 34.959,
+   "beat": "tray"
+  },
+  {
+   "text": "Two",
+   "start": 35.95,
+   "end": 36.194,
+   "beat": "gone"
+  },
+  {
+   "text": "hours",
+   "start": 36.204,
+   "end": 36.49,
+   "beat": "gone"
+  },
+  {
+   "text": "and",
+   "start": 36.501,
+   "end": 36.575,
+   "beat": "gone"
+  },
+  {
+   "text": "forty",
+   "start": 36.586,
+   "end": 36.914,
+   "beat": "gone"
+  },
+  {
+   "text": "minutes",
+   "start": 36.925,
+   "end": 37.179,
+   "beat": "gone"
+  },
+  {
+   "text": "later",
+   "start": 37.189,
+   "end": 37.507,
+   "beat": "gone"
+  },
+  {
+   "text": "it",
+   "start": 37.698,
+   "end": 37.793,
+   "beat": "gone"
+  },
+  {
+   "text": "was",
+   "start": 37.804,
+   "end": 37.931,
+   "beat": "gone"
+  },
+  {
+   "text": "gone",
+   "start": 37.942,
+   "end": 38.344,
+   "beat": "gone"
+  },
+  {
+   "text": "There",
+   "start": 39.306,
+   "end": 39.444,
+   "beat": "boats"
+  },
+  {
+   "text": "were",
+   "start": 39.454,
+   "end": 39.571,
+   "beat": "boats"
+  },
+  {
+   "text": "lifeboats",
+   "start": 39.581,
+   "end": 40.037,
+   "beat": "boats"
+  },
+  {
+   "text": "for",
+   "start": 40.048,
+   "end": 40.175,
+   "beat": "boats"
+  },
+  {
+   "text": "only",
+   "start": 40.185,
+   "end": 40.408,
+   "beat": "boats"
+  },
+  {
+   "text": "about",
+   "start": 40.418,
+   "end": 40.63,
+   "beat": "boats"
+  },
+  {
+   "text": "half",
+   "start": 40.641,
+   "end": 40.884,
+   "beat": "boats"
+  },
+  {
+   "text": "of",
+   "start": 40.895,
+   "end": 40.959,
+   "beat": "boats"
+  },
+  {
+   "text": "the",
+   "start": 40.969,
+   "end": 41.043,
+   "beat": "boats"
+  },
+  {
+   "text": "people",
+   "start": 41.054,
+   "end": 41.308,
+   "beat": "boats"
+  },
+  {
+   "text": "on",
+   "start": 41.319,
+   "end": 41.414,
+   "beat": "boats"
+  },
+  {
+   "text": "board",
+   "start": 41.425,
+   "end": 41.848,
+   "beat": "boats"
+  },
+  {
+   "text": "More",
+   "start": 42.83,
+   "end": 43.021,
+   "beat": "died"
+  },
+  {
+   "text": "than",
+   "start": 43.031,
+   "end": 43.158,
+   "beat": "died"
+  },
+  {
+   "text": "fifteen",
+   "start": 43.169,
+   "end": 43.561,
+   "beat": "died"
+  },
+  {
+   "text": "hundred",
+   "start": 43.572,
+   "end": 43.836,
+   "beat": "died"
+  },
+  {
+   "text": "people",
+   "start": 43.847,
+   "end": 44.144,
+   "beat": "died"
+  },
+  {
+   "text": "died",
+   "start": 44.154,
+   "end": 44.567,
+   "beat": "died"
+  },
+  {
+   "text": "Would",
+   "start": 45.538,
+   "end": 45.708,
+   "beat": "cta"
+  },
+  {
+   "text": "taller",
+   "start": 45.718,
+   "end": 45.951,
+   "beat": "cta"
+  },
+  {
+   "text": "walls",
+   "start": 45.962,
+   "end": 46.205,
+   "beat": "cta"
+  },
+  {
+   "text": "have",
+   "start": 46.216,
+   "end": 46.311,
+   "beat": "cta"
+  },
+  {
+   "text": "saved",
+   "start": 46.322,
+   "end": 46.629,
+   "beat": "cta"
+  },
+  {
+   "text": "it",
+   "start": 46.64,
+   "end": 46.852,
+   "beat": "cta"
+  },
+  {
+   "text": "Tell",
+   "start": 47.575,
+   "end": 47.787,
+   "beat": "cta"
+  },
+  {
+   "text": "me",
+   "start": 47.797,
+   "end": 47.903,
+   "beat": "cta"
+  },
+  {
+   "text": "in",
+   "start": 47.914,
+   "end": 47.988,
+   "beat": "cta"
+  },
+  {
+   "text": "the",
+   "start": 47.999,
+   "end": 48.062,
+   "beat": "cta"
+  },
+  {
+   "text": "comments",
+   "start": 48.073,
+   "end": 48.549,
+   "beat": "cta"
+  }
+ ]
+}

@@ -1,0 +1,852 @@
+{
+ "duration": 49.766,
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.15,
+   "end": 2.694
+  },
+  {
+   "id": "inside",
+   "start": 2.834,
+   "end": 4.898
+  },
+  {
+   "id": "swamp",
+   "start": 5.038,
+   "end": 11.974
+  },
+  {
+   "id": "mud",
+   "start": 12.114,
+   "end": 16.026
+  },
+  {
+   "id": "raise",
+   "start": 16.166,
+   "end": 19.67
+  },
+  {
+   "id": "lift",
+   "start": 19.81,
+   "end": 23.074
+  },
+  {
+   "id": "jacks",
+   "start": 23.214,
+   "end": 25.926
+  },
+  {
+   "id": "turn",
+   "start": 26.066,
+   "end": 30.41
+  },
+  {
+   "id": "hotel",
+   "start": 30.55,
+   "end": 34.126
+  },
+  {
+   "id": "pullman",
+   "start": 34.266,
+   "end": 37.482
+  },
+  {
+   "id": "cars",
+   "start": 37.622,
+   "end": 40.982
+  },
+  {
+   "id": "sewers",
+   "start": 41.122,
+   "end": 44.794
+  },
+  {
+   "id": "cta",
+   "start": 44.934,
+   "end": 49.326
+  }
+ ],
+ "words": [
+  {
+   "text": "This",
+   "start": 0.25,
+   "end": 0.494,
+   "beat": "hook"
+  },
+  {
+   "text": "city",
+   "start": 0.504,
+   "end": 0.716,
+   "beat": "hook"
+  },
+  {
+   "text": "jacked",
+   "start": 0.727,
+   "end": 0.981,
+   "beat": "hook"
+  },
+  {
+   "text": "up",
+   "start": 0.992,
+   "end": 1.108,
+   "beat": "hook"
+  },
+  {
+   "text": "its",
+   "start": 1.119,
+   "end": 1.225,
+   "beat": "hook"
+  },
+  {
+   "text": "own",
+   "start": 1.235,
+   "end": 1.394,
+   "beat": "hook"
+  },
+  {
+   "text": "buildings",
+   "start": 1.405,
+   "end": 1.955,
+   "beat": "hook"
+  },
+  {
+   "text": "With",
+   "start": 2.934,
+   "end": 3.114,
+   "beat": "inside"
+  },
+  {
+   "text": "people",
+   "start": 3.125,
+   "end": 3.379,
+   "beat": "inside"
+  },
+  {
+   "text": "still",
+   "start": 3.389,
+   "end": 3.591,
+   "beat": "inside"
+  },
+  {
+   "text": "inside",
+   "start": 3.601,
+   "end": 4.163,
+   "beat": "inside"
+  },
+  {
+   "text": "Chicago",
+   "start": 5.138,
+   "end": 5.731,
+   "beat": "swamp"
+  },
+  {
+   "text": "the",
+   "start": 5.954,
+   "end": 6.081,
+   "beat": "swamp"
+  },
+  {
+   "text": "1850s",
+   "start": 6.091,
+   "end": 7.034,
+   "beat": "swamp"
+  },
+  {
+   "text": "The",
+   "start": 7.758,
+   "end": 7.895,
+   "beat": "swamp"
+  },
+  {
+   "text": "city",
+   "start": 7.906,
+   "end": 8.139,
+   "beat": "swamp"
+  },
+  {
+   "text": "sits",
+   "start": 8.149,
+   "end": 8.382,
+   "beat": "swamp"
+  },
+  {
+   "text": "on",
+   "start": 8.393,
+   "end": 8.51,
+   "beat": "swamp"
+  },
+  {
+   "text": "flat",
+   "start": 8.52,
+   "end": 8.87,
+   "beat": "swamp"
+  },
+  {
+   "text": "swampy",
+   "start": 9.029,
+   "end": 9.357,
+   "beat": "swamp"
+  },
+  {
+   "text": "ground",
+   "start": 9.368,
+   "end": 9.791,
+   "beat": "swamp"
+  },
+  {
+   "text": "barely",
+   "start": 9.961,
+   "end": 10.268,
+   "beat": "swamp"
+  },
+  {
+   "text": "above",
+   "start": 10.279,
+   "end": 10.533,
+   "beat": "swamp"
+  },
+  {
+   "text": "Lake",
+   "start": 10.543,
+   "end": 10.777,
+   "beat": "swamp"
+  },
+  {
+   "text": "Michigan",
+   "start": 10.787,
+   "end": 11.232,
+   "beat": "swamp"
+  },
+  {
+   "text": "The",
+   "start": 12.214,
+   "end": 12.341,
+   "beat": "mud"
+  },
+  {
+   "text": "streets",
+   "start": 12.352,
+   "end": 12.701,
+   "beat": "mud"
+  },
+  {
+   "text": "turn",
+   "start": 12.712,
+   "end": 12.924,
+   "beat": "mud"
+  },
+  {
+   "text": "into",
+   "start": 12.934,
+   "end": 13.136,
+   "beat": "mud"
+  },
+  {
+   "text": "deep",
+   "start": 13.146,
+   "end": 13.369,
+   "beat": "mud"
+  },
+  {
+   "text": "mud",
+   "start": 13.379,
+   "end": 13.634,
+   "beat": "mud"
+  },
+  {
+   "text": "and",
+   "start": 13.792,
+   "end": 13.877,
+   "beat": "mud"
+  },
+  {
+   "text": "there",
+   "start": 13.888,
+   "end": 13.994,
+   "beat": "mud"
+  },
+  {
+   "text": "is",
+   "start": 14.004,
+   "end": 14.153,
+   "beat": "mud"
+  },
+  {
+   "text": "no",
+   "start": 14.163,
+   "end": 14.364,
+   "beat": "mud"
+  },
+  {
+   "text": "slope",
+   "start": 14.375,
+   "end": 14.703,
+   "beat": "mud"
+  },
+  {
+   "text": "for",
+   "start": 14.714,
+   "end": 14.809,
+   "beat": "mud"
+  },
+  {
+   "text": "sewers",
+   "start": 14.82,
+   "end": 15.297,
+   "beat": "mud"
+  },
+  {
+   "text": "So",
+   "start": 16.266,
+   "end": 16.446,
+   "beat": "raise"
+  },
+  {
+   "text": "the",
+   "start": 16.457,
+   "end": 16.541,
+   "beat": "raise"
+  },
+  {
+   "text": "city",
+   "start": 16.552,
+   "end": 16.785,
+   "beat": "raise"
+  },
+  {
+   "text": "decided",
+   "start": 16.796,
+   "end": 17.241,
+   "beat": "raise"
+  },
+  {
+   "text": "to",
+   "start": 17.251,
+   "end": 17.315,
+   "beat": "raise"
+  },
+  {
+   "text": "raise",
+   "start": 17.325,
+   "end": 17.548,
+   "beat": "raise"
+  },
+  {
+   "text": "its",
+   "start": 17.558,
+   "end": 17.675,
+   "beat": "raise"
+  },
+  {
+   "text": "streets",
+   "start": 17.686,
+   "end": 18.024,
+   "beat": "raise"
+  },
+  {
+   "text": "by",
+   "start": 18.035,
+   "end": 18.183,
+   "beat": "raise"
+  },
+  {
+   "text": "several",
+   "start": 18.194,
+   "end": 18.554,
+   "beat": "raise"
+  },
+  {
+   "text": "feet",
+   "start": 18.565,
+   "end": 18.935,
+   "beat": "raise"
+  },
+  {
+   "text": "Instead",
+   "start": 19.91,
+   "end": 20.27,
+   "beat": "lift"
+  },
+  {
+   "text": "of",
+   "start": 20.281,
+   "end": 20.355,
+   "beat": "lift"
+  },
+  {
+   "text": "tearing",
+   "start": 20.366,
+   "end": 20.652,
+   "beat": "lift"
+  },
+  {
+   "text": "the",
+   "start": 20.662,
+   "end": 20.726,
+   "beat": "lift"
+  },
+  {
+   "text": "buildings",
+   "start": 20.736,
+   "end": 21.128,
+   "beat": "lift"
+  },
+  {
+   "text": "down",
+   "start": 21.139,
+   "end": 21.457,
+   "beat": "lift"
+  },
+  {
+   "text": "owners",
+   "start": 21.552,
+   "end": 21.817,
+   "beat": "lift"
+  },
+  {
+   "text": "lifted",
+   "start": 21.827,
+   "end": 22.113,
+   "beat": "lift"
+  },
+  {
+   "text": "them",
+   "start": 22.124,
+   "end": 22.346,
+   "beat": "lift"
+  },
+  {
+   "text": "Hundreds",
+   "start": 23.314,
+   "end": 23.685,
+   "beat": "jacks"
+  },
+  {
+   "text": "of",
+   "start": 23.695,
+   "end": 23.77,
+   "beat": "jacks"
+  },
+  {
+   "text": "jackscrews",
+   "start": 23.78,
+   "end": 24.32,
+   "beat": "jacks"
+  },
+  {
+   "text": "went",
+   "start": 24.331,
+   "end": 24.543,
+   "beat": "jacks"
+  },
+  {
+   "text": "in",
+   "start": 24.553,
+   "end": 24.638,
+   "beat": "jacks"
+  },
+  {
+   "text": "underneath",
+   "start": 24.649,
+   "end": 25.2,
+   "beat": "jacks"
+  },
+  {
+   "text": "On",
+   "start": 26.166,
+   "end": 26.346,
+   "beat": "turn"
+  },
+  {
+   "text": "a",
+   "start": 26.357,
+   "end": 26.41,
+   "beat": "turn"
+  },
+  {
+   "text": "signal",
+   "start": 26.42,
+   "end": 26.77,
+   "beat": "turn"
+  },
+  {
+   "text": "the",
+   "start": 26.929,
+   "end": 27.003,
+   "beat": "turn"
+  },
+  {
+   "text": "workers",
+   "start": 27.013,
+   "end": 27.352,
+   "beat": "turn"
+  },
+  {
+   "text": "turned",
+   "start": 27.363,
+   "end": 27.575,
+   "beat": "turn"
+  },
+  {
+   "text": "them",
+   "start": 27.586,
+   "end": 27.691,
+   "beat": "turn"
+  },
+  {
+   "text": "all",
+   "start": 27.702,
+   "end": 27.872,
+   "beat": "turn"
+  },
+  {
+   "text": "at",
+   "start": 27.882,
+   "end": 27.977,
+   "beat": "turn"
+  },
+  {
+   "text": "once",
+   "start": 27.988,
+   "end": 28.338,
+   "beat": "turn"
+  },
+  {
+   "text": "a",
+   "start": 28.507,
+   "end": 28.56,
+   "beat": "turn"
+  },
+  {
+   "text": "tiny",
+   "start": 28.571,
+   "end": 28.899,
+   "beat": "turn"
+  },
+  {
+   "text": "bit",
+   "start": 28.91,
+   "end": 29.1,
+   "beat": "turn"
+  },
+  {
+   "text": "at",
+   "start": 29.111,
+   "end": 29.185,
+   "beat": "turn"
+  },
+  {
+   "text": "a",
+   "start": 29.196,
+   "end": 29.249,
+   "beat": "turn"
+  },
+  {
+   "text": "time",
+   "start": 29.259,
+   "end": 29.683,
+   "beat": "turn"
+  },
+  {
+   "text": "They",
+   "start": 30.65,
+   "end": 30.809,
+   "beat": "hotel"
+  },
+  {
+   "text": "raised",
+   "start": 30.82,
+   "end": 31.137,
+   "beat": "hotel"
+  },
+  {
+   "text": "big",
+   "start": 31.148,
+   "end": 31.328,
+   "beat": "hotel"
+  },
+  {
+   "text": "brick",
+   "start": 31.339,
+   "end": 31.529,
+   "beat": "hotel"
+  },
+  {
+   "text": "hotels",
+   "start": 31.54,
+   "end": 31.953,
+   "beat": "hotel"
+  },
+  {
+   "text": "while",
+   "start": 31.964,
+   "end": 32.175,
+   "beat": "hotel"
+  },
+  {
+   "text": "guests",
+   "start": 32.186,
+   "end": 32.472,
+   "beat": "hotel"
+  },
+  {
+   "text": "were",
+   "start": 32.483,
+   "end": 32.578,
+   "beat": "hotel"
+  },
+  {
+   "text": "still",
+   "start": 32.589,
+   "end": 32.853,
+   "beat": "hotel"
+  },
+  {
+   "text": "inside",
+   "start": 32.864,
+   "end": 33.394,
+   "beat": "hotel"
+  },
+  {
+   "text": "A",
+   "start": 34.366,
+   "end": 34.472,
+   "beat": "pullman"
+  },
+  {
+   "text": "young",
+   "start": 34.483,
+   "end": 34.747,
+   "beat": "pullman"
+  },
+  {
+   "text": "George",
+   "start": 34.758,
+   "end": 35.065,
+   "beat": "pullman"
+  },
+  {
+   "text": "Pullman",
+   "start": 35.076,
+   "end": 35.383,
+   "beat": "pullman"
+  },
+  {
+   "text": "made",
+   "start": 35.394,
+   "end": 35.574,
+   "beat": "pullman"
+  },
+  {
+   "text": "his",
+   "start": 35.584,
+   "end": 35.711,
+   "beat": "pullman"
+  },
+  {
+   "text": "name",
+   "start": 35.722,
+   "end": 35.955,
+   "beat": "pullman"
+  },
+  {
+   "text": "doing",
+   "start": 35.966,
+   "end": 36.199,
+   "beat": "pullman"
+  },
+  {
+   "text": "this",
+   "start": 36.209,
+   "end": 36.368,
+   "beat": "pullman"
+  },
+  {
+   "text": "work",
+   "start": 36.379,
+   "end": 36.749,
+   "beat": "pullman"
+  },
+  {
+   "text": "He",
+   "start": 37.722,
+   "end": 37.87,
+   "beat": "cars"
+  },
+  {
+   "text": "later",
+   "start": 37.881,
+   "end": 38.135,
+   "beat": "cars"
+  },
+  {
+   "text": "became",
+   "start": 38.146,
+   "end": 38.432,
+   "beat": "cars"
+  },
+  {
+   "text": "famous",
+   "start": 38.442,
+   "end": 38.792,
+   "beat": "cars"
+  },
+  {
+   "text": "for",
+   "start": 38.803,
+   "end": 38.877,
+   "beat": "cars"
+  },
+  {
+   "text": "railway",
+   "start": 38.887,
+   "end": 39.311,
+   "beat": "cars"
+  },
+  {
+   "text": "sleeping",
+   "start": 39.322,
+   "end": 39.724,
+   "beat": "cars"
+  },
+  {
+   "text": "cars",
+   "start": 39.735,
+   "end": 40.254,
+   "beat": "cars"
+  },
+  {
+   "text": "And",
+   "start": 41.222,
+   "end": 41.402,
+   "beat": "sewers"
+  },
+  {
+   "text": "under",
+   "start": 41.413,
+   "end": 41.603,
+   "beat": "sewers"
+  },
+  {
+   "text": "the",
+   "start": 41.614,
+   "end": 41.688,
+   "beat": "sewers"
+  },
+  {
+   "text": "new",
+   "start": 41.699,
+   "end": 41.879,
+   "beat": "sewers"
+  },
+  {
+   "text": "streets",
+   "start": 41.889,
+   "end": 42.271,
+   "beat": "sewers"
+  },
+  {
+   "text": "Chicago",
+   "start": 42.408,
+   "end": 42.875,
+   "beat": "sewers"
+  },
+  {
+   "text": "finally",
+   "start": 42.885,
+   "end": 43.277,
+   "beat": "sewers"
+  },
+  {
+   "text": "got",
+   "start": 43.288,
+   "end": 43.478,
+   "beat": "sewers"
+  },
+  {
+   "text": "its",
+   "start": 43.489,
+   "end": 43.627,
+   "beat": "sewers"
+  },
+  {
+   "text": "sewers",
+   "start": 43.637,
+   "end": 44.072,
+   "beat": "sewers"
+  },
+  {
+   "text": "Would",
+   "start": 45.034,
+   "end": 45.182,
+   "beat": "cta"
+  },
+  {
+   "text": "you",
+   "start": 45.193,
+   "end": 45.267,
+   "beat": "cta"
+  },
+  {
+   "text": "stay",
+   "start": 45.278,
+   "end": 45.458,
+   "beat": "cta"
+  },
+  {
+   "text": "inside",
+   "start": 45.468,
+   "end": 45.871,
+   "beat": "cta"
+  },
+  {
+   "text": "while",
+   "start": 45.881,
+   "end": 46.04,
+   "beat": "cta"
+  },
+  {
+   "text": "they",
+   "start": 46.051,
+   "end": 46.136,
+   "beat": "cta"
+  },
+  {
+   "text": "lifted",
+   "start": 46.146,
+   "end": 46.453,
+   "beat": "cta"
+  },
+  {
+   "text": "your",
+   "start": 46.464,
+   "end": 46.549,
+   "beat": "cta"
+  },
+  {
+   "text": "hotel",
+   "start": 46.559,
+   "end": 47.1,
+   "beat": "cta"
+  },
+  {
+   "text": "Yes",
+   "start": 47.823,
+   "end": 48.088,
+   "beat": "cta"
+  },
+  {
+   "text": "or",
+   "start": 48.098,
+   "end": 48.194,
+   "beat": "cta"
+  },
+  {
+   "text": "no",
+   "start": 48.204,
+   "end": 48.575,
+   "beat": "cta"
+  }
+ ]
+}

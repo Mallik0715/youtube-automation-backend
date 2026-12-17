@@ -1,0 +1,14 @@
+{ "voice": "en-GB-RyanNeural", "rate": "+18%", "gap": 0.14, "beats": [
+ { "id": "hook", "text": "Ships here climb a staircase made of water." },
+ { "id": "cross", "text": "To cross a whole continent." },
+ { "id": "oceans", "text": "The Panama Canal links the Atlantic and the Pacific." },
+ { "id": "french", "text": "France started digging in 1881." },
+ { "id": "gaveup", "text": "Disease and landslides killed thousands of workers, and they gave up." },
+ { "id": "usa", "text": "The United States took over, and first fought the mosquitoes spreading yellow fever and malaria." },
+ { "id": "opened", "text": "The canal opened in 1914." },
+ { "id": "locks", "text": "Ships sail into giant locks. The gates close, water flows in, and the ship rises." },
+ { "id": "lake", "text": "Step by step, they climb to a lake twenty-six metres above the sea." },
+ { "id": "down", "text": "Then they are lowered back down, on the other side." },
+ { "id": "saves", "text": "It saves ships a trip of about thirteen thousand kilometres, around South America." },
+ { "id": "cta", "text": "Would you ride a ship up the steps? Yes or no?" }
+]}

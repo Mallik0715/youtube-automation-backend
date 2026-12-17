@@ -1,0 +1,822 @@
+{
+ "duration": 46.382,
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.15,
+   "end": 2.958
+  },
+  {
+   "id": "millions",
+   "start": 3.098,
+   "end": 4.97
+  },
+  {
+   "id": "lagoon",
+   "start": 5.11,
+   "end": 8.11
+  },
+  {
+   "id": "poles",
+   "start": 8.25,
+   "end": 12.09
+  },
+  {
+   "id": "stone",
+   "start": 12.23,
+   "end": 16.046
+  },
+  {
+   "id": "rot",
+   "start": 16.186,
+   "end": 19.594
+  },
+  {
+   "id": "hard",
+   "start": 19.734,
+   "end": 23.262
+  },
+  {
+   "id": "sinks",
+   "start": 23.402,
+   "end": 26.618
+  },
+  {
+   "id": "flood",
+   "start": 26.758,
+   "end": 29.974
+  },
+  {
+   "id": "mose",
+   "start": 30.114,
+   "end": 34.962
+  },
+  {
+   "id": "gates",
+   "start": 35.102,
+   "end": 39.23
+  },
+  {
+   "id": "still",
+   "start": 39.37,
+   "end": 42.058
+  },
+  {
+   "id": "cta",
+   "start": 42.198,
+   "end": 45.942
+  }
+ ],
+ "words": [
+  {
+   "text": "This",
+   "start": 0.25,
+   "end": 0.462,
+   "beat": "hook"
+  },
+  {
+   "text": "whole",
+   "start": 0.472,
+   "end": 0.684,
+   "beat": "hook"
+  },
+  {
+   "text": "city",
+   "start": 0.695,
+   "end": 0.97,
+   "beat": "hook"
+  },
+  {
+   "text": "stands",
+   "start": 0.981,
+   "end": 1.33,
+   "beat": "hook"
+  },
+  {
+   "text": "on",
+   "start": 1.341,
+   "end": 1.458,
+   "beat": "hook"
+  },
+  {
+   "text": "wooden",
+   "start": 1.468,
+   "end": 1.722,
+   "beat": "hook"
+  },
+  {
+   "text": "poles",
+   "start": 1.733,
+   "end": 2.22,
+   "beat": "hook"
+  },
+  {
+   "text": "Millions",
+   "start": 3.198,
+   "end": 3.653,
+   "beat": "millions"
+  },
+  {
+   "text": "of",
+   "start": 3.664,
+   "end": 3.749,
+   "beat": "millions"
+  },
+  {
+   "text": "them",
+   "start": 3.759,
+   "end": 3.982,
+   "beat": "millions"
+  },
+  {
+   "text": "Venice",
+   "start": 5.21,
+   "end": 5.528,
+   "beat": "lagoon"
+  },
+  {
+   "text": "is",
+   "start": 5.538,
+   "end": 5.644,
+   "beat": "lagoon"
+  },
+  {
+   "text": "built",
+   "start": 5.655,
+   "end": 5.867,
+   "beat": "lagoon"
+  },
+  {
+   "text": "on",
+   "start": 5.877,
+   "end": 5.973,
+   "beat": "lagoon"
+  },
+  {
+   "text": "islands",
+   "start": 5.983,
+   "end": 6.407,
+   "beat": "lagoon"
+  },
+  {
+   "text": "in",
+   "start": 6.534,
+   "end": 6.619,
+   "beat": "lagoon"
+  },
+  {
+   "text": "a",
+   "start": 6.629,
+   "end": 6.661,
+   "beat": "lagoon"
+  },
+  {
+   "text": "muddy",
+   "start": 6.672,
+   "end": 6.905,
+   "beat": "lagoon"
+  },
+  {
+   "text": "lagoon",
+   "start": 6.915,
+   "end": 7.371,
+   "beat": "lagoon"
+  },
+  {
+   "text": "Hundreds",
+   "start": 8.35,
+   "end": 8.71,
+   "beat": "poles"
+  },
+  {
+   "text": "of",
+   "start": 8.721,
+   "end": 8.795,
+   "beat": "poles"
+  },
+  {
+   "text": "years",
+   "start": 8.806,
+   "end": 9.007,
+   "beat": "poles"
+  },
+  {
+   "text": "ago",
+   "start": 9.017,
+   "end": 9.25,
+   "beat": "poles"
+  },
+  {
+   "text": "builders",
+   "start": 9.378,
+   "end": 9.685,
+   "beat": "poles"
+  },
+  {
+   "text": "hammered",
+   "start": 9.695,
+   "end": 9.95,
+   "beat": "poles"
+  },
+  {
+   "text": "wooden",
+   "start": 9.96,
+   "end": 10.183,
+   "beat": "poles"
+  },
+  {
+   "text": "poles",
+   "start": 10.193,
+   "end": 10.511,
+   "beat": "poles"
+  },
+  {
+   "text": "deep",
+   "start": 10.522,
+   "end": 10.733,
+   "beat": "poles"
+  },
+  {
+   "text": "into",
+   "start": 10.744,
+   "end": 10.956,
+   "beat": "poles"
+  },
+  {
+   "text": "the",
+   "start": 10.967,
+   "end": 11.03,
+   "beat": "poles"
+  },
+  {
+   "text": "mud",
+   "start": 11.041,
+   "end": 11.358,
+   "beat": "poles"
+  },
+  {
+   "text": "Then",
+   "start": 12.33,
+   "end": 12.531,
+   "beat": "stone"
+  },
+  {
+   "text": "they",
+   "start": 12.542,
+   "end": 12.627,
+   "beat": "stone"
+  },
+  {
+   "text": "laid",
+   "start": 12.637,
+   "end": 12.902,
+   "beat": "stone"
+  },
+  {
+   "text": "wood",
+   "start": 12.913,
+   "end": 13.019,
+   "beat": "stone"
+  },
+  {
+   "text": "and",
+   "start": 13.029,
+   "end": 13.103,
+   "beat": "stone"
+  },
+  {
+   "text": "stone",
+   "start": 13.114,
+   "end": 13.389,
+   "beat": "stone"
+  },
+  {
+   "text": "on",
+   "start": 13.4,
+   "end": 13.527,
+   "beat": "stone"
+  },
+  {
+   "text": "top",
+   "start": 13.538,
+   "end": 13.834,
+   "beat": "stone"
+  },
+  {
+   "text": "and",
+   "start": 14.014,
+   "end": 14.099,
+   "beat": "stone"
+  },
+  {
+   "text": "built",
+   "start": 14.11,
+   "end": 14.332,
+   "beat": "stone"
+  },
+  {
+   "text": "their",
+   "start": 14.343,
+   "end": 14.459,
+   "beat": "stone"
+  },
+  {
+   "text": "palaces",
+   "start": 14.47,
+   "end": 14.894,
+   "beat": "stone"
+  },
+  {
+   "text": "on",
+   "start": 14.904,
+   "end": 15.021,
+   "beat": "stone"
+  },
+  {
+   "text": "that",
+   "start": 15.031,
+   "end": 15.317,
+   "beat": "stone"
+  },
+  {
+   "text": "Underwater",
+   "start": 16.286,
+   "end": 16.816,
+   "beat": "rot"
+  },
+  {
+   "text": "with",
+   "start": 17.006,
+   "end": 17.133,
+   "beat": "rot"
+  },
+  {
+   "text": "no",
+   "start": 17.144,
+   "end": 17.303,
+   "beat": "rot"
+  },
+  {
+   "text": "oxygen",
+   "start": 17.314,
+   "end": 17.78,
+   "beat": "rot"
+  },
+  {
+   "text": "the",
+   "start": 17.939,
+   "end": 18.013,
+   "beat": "rot"
+  },
+  {
+   "text": "wood",
+   "start": 18.023,
+   "end": 18.172,
+   "beat": "rot"
+  },
+  {
+   "text": "does",
+   "start": 18.182,
+   "end": 18.33,
+   "beat": "rot"
+  },
+  {
+   "text": "not",
+   "start": 18.341,
+   "end": 18.553,
+   "beat": "rot"
+  },
+  {
+   "text": "rot",
+   "start": 18.564,
+   "end": 18.871,
+   "beat": "rot"
+  },
+  {
+   "text": "Over",
+   "start": 19.834,
+   "end": 20.056,
+   "beat": "hard"
+  },
+  {
+   "text": "the",
+   "start": 20.067,
+   "end": 20.141,
+   "beat": "hard"
+  },
+  {
+   "text": "centuries",
+   "start": 20.152,
+   "end": 20.639,
+   "beat": "hard"
+  },
+  {
+   "text": "it",
+   "start": 20.809,
+   "end": 20.883,
+   "beat": "hard"
+  },
+  {
+   "text": "has",
+   "start": 20.893,
+   "end": 21.02,
+   "beat": "hard"
+  },
+  {
+   "text": "hardened",
+   "start": 21.031,
+   "end": 21.444,
+   "beat": "hard"
+  },
+  {
+   "text": "almost",
+   "start": 21.592,
+   "end": 21.921,
+   "beat": "hard"
+  },
+  {
+   "text": "like",
+   "start": 21.931,
+   "end": 22.101,
+   "beat": "hard"
+  },
+  {
+   "text": "stone",
+   "start": 22.112,
+   "end": 22.535,
+   "beat": "hard"
+  },
+  {
+   "text": "But",
+   "start": 23.502,
+   "end": 23.65,
+   "beat": "sinks"
+  },
+  {
+   "text": "the",
+   "start": 23.661,
+   "end": 23.746,
+   "beat": "sinks"
+  },
+  {
+   "text": "city",
+   "start": 23.756,
+   "end": 24.011,
+   "beat": "sinks"
+  },
+  {
+   "text": "slowly",
+   "start": 24.021,
+   "end": 24.339,
+   "beat": "sinks"
+  },
+  {
+   "text": "sinks",
+   "start": 24.349,
+   "end": 24.731,
+   "beat": "sinks"
+  },
+  {
+   "text": "while",
+   "start": 24.837,
+   "end": 25.038,
+   "beat": "sinks"
+  },
+  {
+   "text": "the",
+   "start": 25.049,
+   "end": 25.123,
+   "beat": "sinks"
+  },
+  {
+   "text": "sea",
+   "start": 25.133,
+   "end": 25.324,
+   "beat": "sinks"
+  },
+  {
+   "text": "rises",
+   "start": 25.335,
+   "end": 25.896,
+   "beat": "sinks"
+  },
+  {
+   "text": "High",
+   "start": 26.858,
+   "end": 27.059,
+   "beat": "flood"
+  },
+  {
+   "text": "tides",
+   "start": 27.07,
+   "end": 27.419,
+   "beat": "flood"
+  },
+  {
+   "text": "flood St Mark's Square",
+   "start": 27.43,
+   "end": 28.415,
+   "beat": "flood"
+  },
+  {
+   "text": "again",
+   "start": 28.426,
+   "end": 28.765,
+   "beat": "flood"
+  },
+  {
+   "text": "and",
+   "start": 28.775,
+   "end": 28.881,
+   "beat": "flood"
+  },
+  {
+   "text": "again",
+   "start": 28.892,
+   "end": 29.241,
+   "beat": "flood"
+  },
+  {
+   "text": "So",
+   "start": 30.214,
+   "end": 30.436,
+   "beat": "mose"
+  },
+  {
+   "text": "in 2020",
+   "start": 30.447,
+   "end": 31.167,
+   "beat": "mose"
+  },
+  {
+   "text": "giant",
+   "start": 31.369,
+   "end": 31.697,
+   "beat": "mose"
+  },
+  {
+   "text": "barriers",
+   "start": 31.708,
+   "end": 32.036,
+   "beat": "mose"
+  },
+  {
+   "text": "called",
+   "start": 32.047,
+   "end": 32.269,
+   "beat": "mose"
+  },
+  {
+   "text": "MOSE",
+   "start": 32.28,
+   "end": 32.513,
+   "beat": "mose"
+  },
+  {
+   "text": "rose",
+   "start": 32.523,
+   "end": 32.809,
+   "beat": "mose"
+  },
+  {
+   "text": "from",
+   "start": 32.82,
+   "end": 32.936,
+   "beat": "mose"
+  },
+  {
+   "text": "the",
+   "start": 32.947,
+   "end": 33.011,
+   "beat": "mose"
+  },
+  {
+   "text": "seabed",
+   "start": 33.021,
+   "end": 33.36,
+   "beat": "mose"
+  },
+  {
+   "text": "for",
+   "start": 33.371,
+   "end": 33.434,
+   "beat": "mose"
+  },
+  {
+   "text": "the",
+   "start": 33.445,
+   "end": 33.508,
+   "beat": "mose"
+  },
+  {
+   "text": "first",
+   "start": 33.519,
+   "end": 33.847,
+   "beat": "mose"
+  },
+  {
+   "text": "time",
+   "start": 33.858,
+   "end": 34.229,
+   "beat": "mose"
+  },
+  {
+   "text": "Seventy-eight",
+   "start": 35.202,
+   "end": 35.795,
+   "beat": "gates"
+  },
+  {
+   "text": "yellow",
+   "start": 35.806,
+   "end": 36.028,
+   "beat": "gates"
+  },
+  {
+   "text": "gates",
+   "start": 36.039,
+   "end": 36.325,
+   "beat": "gates"
+  },
+  {
+   "text": "fill",
+   "start": 36.335,
+   "end": 36.537,
+   "beat": "gates"
+  },
+  {
+   "text": "with",
+   "start": 36.547,
+   "end": 36.664,
+   "beat": "gates"
+  },
+  {
+   "text": "air",
+   "start": 36.674,
+   "end": 36.844,
+   "beat": "gates"
+  },
+  {
+   "text": "swing",
+   "start": 37.013,
+   "end": 37.236,
+   "beat": "gates"
+  },
+  {
+   "text": "up",
+   "start": 37.247,
+   "end": 37.395,
+   "beat": "gates"
+  },
+  {
+   "text": "and",
+   "start": 37.575,
+   "end": 37.638,
+   "beat": "gates"
+  },
+  {
+   "text": "hold",
+   "start": 37.649,
+   "end": 37.893,
+   "beat": "gates"
+  },
+  {
+   "text": "back",
+   "start": 37.903,
+   "end": 38.062,
+   "beat": "gates"
+  },
+  {
+   "text": "the",
+   "start": 38.073,
+   "end": 38.136,
+   "beat": "gates"
+  },
+  {
+   "text": "sea",
+   "start": 38.147,
+   "end": 38.486,
+   "beat": "gates"
+  },
+  {
+   "text": "And",
+   "start": 39.47,
+   "end": 39.618,
+   "beat": "still"
+  },
+  {
+   "text": "the",
+   "start": 39.629,
+   "end": 39.735,
+   "beat": "still"
+  },
+  {
+   "text": "old",
+   "start": 39.745,
+   "end": 39.915,
+   "beat": "still"
+  },
+  {
+   "text": "poles",
+   "start": 39.926,
+   "end": 40.201,
+   "beat": "still"
+  },
+  {
+   "text": "keep",
+   "start": 40.212,
+   "end": 40.413,
+   "beat": "still"
+  },
+  {
+   "text": "holding",
+   "start": 40.423,
+   "end": 40.731,
+   "beat": "still"
+  },
+  {
+   "text": "the",
+   "start": 40.741,
+   "end": 40.805,
+   "beat": "still"
+  },
+  {
+   "text": "city",
+   "start": 40.815,
+   "end": 41.08,
+   "beat": "still"
+  },
+  {
+   "text": "up",
+   "start": 41.091,
+   "end": 41.324,
+   "beat": "still"
+  },
+  {
+   "text": "Would",
+   "start": 42.298,
+   "end": 42.457,
+   "beat": "cta"
+  },
+  {
+   "text": "you",
+   "start": 42.468,
+   "end": 42.542,
+   "beat": "cta"
+  },
+  {
+   "text": "live",
+   "start": 42.552,
+   "end": 42.669,
+   "beat": "cta"
+  },
+  {
+   "text": "in",
+   "start": 42.679,
+   "end": 42.754,
+   "beat": "cta"
+  },
+  {
+   "text": "a",
+   "start": 42.764,
+   "end": 42.817,
+   "beat": "cta"
+  },
+  {
+   "text": "city",
+   "start": 42.828,
+   "end": 43.082,
+   "beat": "cta"
+  },
+  {
+   "text": "on",
+   "start": 43.093,
+   "end": 43.23,
+   "beat": "cta"
+  },
+  {
+   "text": "poles",
+   "start": 43.241,
+   "end": 43.728,
+   "beat": "cta"
+  },
+  {
+   "text": "Yes",
+   "start": 44.451,
+   "end": 44.716,
+   "beat": "cta"
+  },
+  {
+   "text": "or",
+   "start": 44.727,
+   "end": 44.822,
+   "beat": "cta"
+  },
+  {
+   "text": "no",
+   "start": 44.833,
+   "end": 45.204,
+   "beat": "cta"
+  }
+ ]
+}

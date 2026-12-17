@@ -1,0 +1,15 @@
+{ "voice": "en-GB-RyanNeural", "rate": "+18%", "gap": 0.14, "beats": [
+ { "id": "hook", "text": "They called this ship unsinkable." },
+ { "id": "sank", "text": "It sank on its very first voyage." },
+ { "id": "voyage", "text": "April 1912. The Titanic sails from Southampton, for New York." },
+ { "id": "compart", "text": "Its hull is split into sixteen watertight compartments." },
+ { "id": "four", "text": "It could stay afloat with the first four flooded." },
+ { "id": "iceberg", "text": "But late on April the fourteenth, it scrapes an iceberg, along its right side." },
+ { "id": "five", "text": "The first five or six compartments are opened to the sea." },
+ { "id": "walls", "text": "And the walls between them did not go all the way up." },
+ { "id": "tray", "text": "Like an ice cube tray. As the bow sinks, water spills over the top, into the next one, and the next." },
+ { "id": "gone", "text": "Two hours and forty minutes later, it was gone." },
+ { "id": "boats", "text": "There were lifeboats for only about half of the people on board." },
+ { "id": "died", "text": "More than fifteen hundred people died." },
+ { "id": "cta", "text": "Would taller walls have saved it? Tell me in the comments." }
+]}

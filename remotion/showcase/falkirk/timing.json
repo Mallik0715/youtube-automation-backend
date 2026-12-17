@@ -1,0 +1,769 @@
+{
+ "duration": 45.882,
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.15,
+   "end": 3.174
+  },
+  {
+   "id": "kettles",
+   "start": 3.314,
+   "end": 6.722
+  },
+  {
+   "id": "scotland",
+   "start": 6.862,
+   "end": 11.326
+  },
+  {
+   "id": "gap",
+   "start": 11.466,
+   "end": 15.138
+  },
+  {
+   "id": "locks",
+   "start": 15.278,
+   "end": 18.686
+  },
+  {
+   "id": "only",
+   "start": 18.826,
+   "end": 21.802
+  },
+  {
+   "id": "gondola",
+   "start": 21.942,
+   "end": 24.63
+  },
+  {
+   "id": "turn",
+   "start": 24.77,
+   "end": 28.274
+  },
+  {
+   "id": "trick",
+   "start": 28.414,
+   "end": 33.382
+  },
+  {
+   "id": "same",
+   "start": 33.522,
+   "end": 38.778
+  },
+  {
+   "id": "energy",
+   "start": 38.918,
+   "end": 41.438
+  },
+  {
+   "id": "cta",
+   "start": 41.578,
+   "end": 45.442
+  }
+ ],
+ "words": [
+  {
+   "text": "This",
+   "start": 0.25,
+   "end": 0.483,
+   "beat": "hook"
+  },
+  {
+   "text": "giant",
+   "start": 0.494,
+   "end": 0.79,
+   "beat": "hook"
+  },
+  {
+   "text": "wheel",
+   "start": 0.801,
+   "end": 0.917,
+   "beat": "hook"
+  },
+  {
+   "text": "lifts",
+   "start": 0.928,
+   "end": 1.193,
+   "beat": "hook"
+  },
+  {
+   "text": "boats",
+   "start": 1.203,
+   "end": 1.458,
+   "beat": "hook"
+  },
+  {
+   "text": "twenty-four",
+   "start": 1.468,
+   "end": 1.955,
+   "beat": "hook"
+  },
+  {
+   "text": "metres",
+   "start": 1.966,
+   "end": 2.453,
+   "beat": "hook"
+  },
+  {
+   "text": "Using",
+   "start": 3.414,
+   "end": 3.764,
+   "beat": "kettles"
+  },
+  {
+   "text": "about",
+   "start": 3.774,
+   "end": 4.039,
+   "beat": "kettles"
+  },
+  {
+   "text": "as",
+   "start": 4.05,
+   "end": 4.124,
+   "beat": "kettles"
+  },
+  {
+   "text": "much",
+   "start": 4.134,
+   "end": 4.378,
+   "beat": "kettles"
+  },
+  {
+   "text": "energy",
+   "start": 4.389,
+   "end": 4.717,
+   "beat": "kettles"
+  },
+  {
+   "text": "as",
+   "start": 4.728,
+   "end": 4.833,
+   "beat": "kettles"
+  },
+  {
+   "text": "boiling",
+   "start": 4.844,
+   "end": 5.183,
+   "beat": "kettles"
+  },
+  {
+   "text": "a",
+   "start": 5.194,
+   "end": 5.225,
+   "beat": "kettles"
+  },
+  {
+   "text": "few",
+   "start": 5.236,
+   "end": 5.469,
+   "beat": "kettles"
+  },
+  {
+   "text": "kettles",
+   "start": 5.48,
+   "end": 5.988,
+   "beat": "kettles"
+  },
+  {
+   "text": "Scotland",
+   "start": 6.962,
+   "end": 7.47,
+   "beat": "scotland"
+  },
+  {
+   "text": "2002",
+   "start": 7.661,
+   "end": 8.604,
+   "beat": "scotland"
+  },
+  {
+   "text": "The",
+   "start": 9.327,
+   "end": 9.444,
+   "beat": "scotland"
+  },
+  {
+   "text": "Falkirk",
+   "start": 9.454,
+   "end": 9.878,
+   "beat": "scotland"
+  },
+  {
+   "text": "Wheel",
+   "start": 9.889,
+   "end": 10.037,
+   "beat": "scotland"
+  },
+  {
+   "text": "opens",
+   "start": 10.048,
+   "end": 10.577,
+   "beat": "scotland"
+  },
+  {
+   "text": "Two",
+   "start": 11.566,
+   "end": 11.736,
+   "beat": "gap"
+  },
+  {
+   "text": "canals",
+   "start": 11.746,
+   "end": 12.159,
+   "beat": "gap"
+  },
+  {
+   "text": "here",
+   "start": 12.17,
+   "end": 12.339,
+   "beat": "gap"
+  },
+  {
+   "text": "sit",
+   "start": 12.35,
+   "end": 12.509,
+   "beat": "gap"
+  },
+  {
+   "text": "about",
+   "start": 12.519,
+   "end": 12.763,
+   "beat": "gap"
+  },
+  {
+   "text": "twenty-four",
+   "start": 12.774,
+   "end": 13.24,
+   "beat": "gap"
+  },
+  {
+   "text": "metres",
+   "start": 13.25,
+   "end": 13.558,
+   "beat": "gap"
+  },
+  {
+   "text": "apart",
+   "start": 13.568,
+   "end": 13.897,
+   "beat": "gap"
+  },
+  {
+   "text": "in",
+   "start": 13.907,
+   "end": 13.992,
+   "beat": "gap"
+  },
+  {
+   "text": "height",
+   "start": 14.002,
+   "end": 14.394,
+   "beat": "gap"
+  },
+  {
+   "text": "The",
+   "start": 15.378,
+   "end": 15.548,
+   "beat": "locks"
+  },
+  {
+   "text": "old",
+   "start": 15.558,
+   "end": 15.728,
+   "beat": "locks"
+  },
+  {
+   "text": "flight",
+   "start": 15.738,
+   "end": 15.961,
+   "beat": "locks"
+  },
+  {
+   "text": "of",
+   "start": 15.971,
+   "end": 16.045,
+   "beat": "locks"
+  },
+  {
+   "text": "locks",
+   "start": 16.056,
+   "end": 16.3,
+   "beat": "locks"
+  },
+  {
+   "text": "had",
+   "start": 16.31,
+   "end": 16.416,
+   "beat": "locks"
+  },
+  {
+   "text": "been",
+   "start": 16.427,
+   "end": 16.564,
+   "beat": "locks"
+  },
+  {
+   "text": "filled",
+   "start": 16.575,
+   "end": 16.861,
+   "beat": "locks"
+  },
+  {
+   "text": "in",
+   "start": 16.872,
+   "end": 17.041,
+   "beat": "locks"
+  },
+  {
+   "text": "decades",
+   "start": 17.147,
+   "end": 17.518,
+   "beat": "locks"
+  },
+  {
+   "text": "before",
+   "start": 17.528,
+   "end": 17.963,
+   "beat": "locks"
+  },
+  {
+   "text": "So",
+   "start": 18.926,
+   "end": 19.096,
+   "beat": "only"
+  },
+  {
+   "text": "they",
+   "start": 19.106,
+   "end": 19.212,
+   "beat": "only"
+  },
+  {
+   "text": "built",
+   "start": 19.223,
+   "end": 19.434,
+   "beat": "only"
+  },
+  {
+   "text": "the",
+   "start": 19.445,
+   "end": 19.509,
+   "beat": "only"
+  },
+  {
+   "text": "world's",
+   "start": 19.519,
+   "end": 19.816,
+   "beat": "only"
+  },
+  {
+   "text": "only",
+   "start": 19.826,
+   "end": 20.028,
+   "beat": "only"
+  },
+  {
+   "text": "rotating",
+   "start": 20.038,
+   "end": 20.494,
+   "beat": "only"
+  },
+  {
+   "text": "boat",
+   "start": 20.504,
+   "end": 20.706,
+   "beat": "only"
+  },
+  {
+   "text": "lift",
+   "start": 20.716,
+   "end": 21.076,
+   "beat": "only"
+  },
+  {
+   "text": "Boats",
+   "start": 22.042,
+   "end": 22.328,
+   "beat": "gondola"
+  },
+  {
+   "text": "float",
+   "start": 22.339,
+   "end": 22.582,
+   "beat": "gondola"
+  },
+  {
+   "text": "into",
+   "start": 22.593,
+   "end": 22.815,
+   "beat": "gondola"
+  },
+  {
+   "text": "a",
+   "start": 22.826,
+   "end": 22.879,
+   "beat": "gondola"
+  },
+  {
+   "text": "water-filled",
+   "start": 22.889,
+   "end": 23.44,
+   "beat": "gondola"
+  },
+  {
+   "text": "gondola",
+   "start": 23.451,
+   "end": 23.885,
+   "beat": "gondola"
+  },
+  {
+   "text": "And",
+   "start": 24.87,
+   "end": 25.029,
+   "beat": "turn"
+  },
+  {
+   "text": "the",
+   "start": 25.04,
+   "end": 25.092,
+   "beat": "turn"
+  },
+  {
+   "text": "whole",
+   "start": 25.103,
+   "end": 25.336,
+   "beat": "turn"
+  },
+  {
+   "text": "wheel",
+   "start": 25.347,
+   "end": 25.527,
+   "beat": "turn"
+  },
+  {
+   "text": "turns",
+   "start": 25.537,
+   "end": 25.95,
+   "beat": "turn"
+  },
+  {
+   "text": "carrying",
+   "start": 26.12,
+   "end": 26.48,
+   "beat": "turn"
+  },
+  {
+   "text": "them",
+   "start": 26.491,
+   "end": 26.586,
+   "beat": "turn"
+  },
+  {
+   "text": "up",
+   "start": 26.597,
+   "end": 26.787,
+   "beat": "turn"
+  },
+  {
+   "text": "or",
+   "start": 26.978,
+   "end": 27.116,
+   "beat": "turn"
+  },
+  {
+   "text": "down",
+   "start": 27.126,
+   "end": 27.55,
+   "beat": "turn"
+  },
+  {
+   "text": "Here",
+   "start": 28.514,
+   "end": 28.747,
+   "beat": "trick"
+  },
+  {
+   "text": "is",
+   "start": 28.758,
+   "end": 28.874,
+   "beat": "trick"
+  },
+  {
+   "text": "the",
+   "start": 28.885,
+   "end": 28.97,
+   "beat": "trick"
+  },
+  {
+   "text": "trick",
+   "start": 28.98,
+   "end": 29.34,
+   "beat": "trick"
+  },
+  {
+   "text": "A",
+   "start": 30.064,
+   "end": 30.169,
+   "beat": "trick"
+  },
+  {
+   "text": "floating",
+   "start": 30.18,
+   "end": 30.53,
+   "beat": "trick"
+  },
+  {
+   "text": "boat",
+   "start": 30.54,
+   "end": 30.742,
+   "beat": "trick"
+  },
+  {
+   "text": "pushes",
+   "start": 30.752,
+   "end": 31.017,
+   "beat": "trick"
+  },
+  {
+   "text": "out",
+   "start": 31.028,
+   "end": 31.186,
+   "beat": "trick"
+  },
+  {
+   "text": "exactly",
+   "start": 31.197,
+   "end": 31.589,
+   "beat": "trick"
+  },
+  {
+   "text": "its",
+   "start": 31.6,
+   "end": 31.716,
+   "beat": "trick"
+  },
+  {
+   "text": "own",
+   "start": 31.727,
+   "end": 31.939,
+   "beat": "trick"
+  },
+  {
+   "text": "weight",
+   "start": 31.949,
+   "end": 32.119,
+   "beat": "trick"
+  },
+  {
+   "text": "of",
+   "start": 32.129,
+   "end": 32.214,
+   "beat": "trick"
+  },
+  {
+   "text": "water",
+   "start": 32.225,
+   "end": 32.638,
+   "beat": "trick"
+  },
+  {
+   "text": "So",
+   "start": 33.622,
+   "end": 33.813,
+   "beat": "same"
+  },
+  {
+   "text": "both",
+   "start": 33.823,
+   "end": 34.046,
+   "beat": "same"
+  },
+  {
+   "text": "gondolas",
+   "start": 34.056,
+   "end": 34.438,
+   "beat": "same"
+  },
+  {
+   "text": "always",
+   "start": 34.448,
+   "end": 34.787,
+   "beat": "same"
+  },
+  {
+   "text": "weigh",
+   "start": 34.798,
+   "end": 34.978,
+   "beat": "same"
+  },
+  {
+   "text": "the",
+   "start": 34.989,
+   "end": 35.063,
+   "beat": "same"
+  },
+  {
+   "text": "same",
+   "start": 35.073,
+   "end": 35.391,
+   "beat": "same"
+  },
+  {
+   "text": "with",
+   "start": 35.55,
+   "end": 35.645,
+   "beat": "same"
+  },
+  {
+   "text": "or",
+   "start": 35.656,
+   "end": 35.719,
+   "beat": "same"
+  },
+  {
+   "text": "without",
+   "start": 35.73,
+   "end": 36.058,
+   "beat": "same"
+  },
+  {
+   "text": "boats",
+   "start": 36.069,
+   "end": 36.397,
+   "beat": "same"
+  },
+  {
+   "text": "like",
+   "start": 36.535,
+   "end": 36.694,
+   "beat": "same"
+  },
+  {
+   "text": "a",
+   "start": 36.705,
+   "end": 36.747,
+   "beat": "same"
+  },
+  {
+   "text": "perfectly",
+   "start": 36.758,
+   "end": 37.213,
+   "beat": "same"
+  },
+  {
+   "text": "balanced",
+   "start": 37.224,
+   "end": 37.573,
+   "beat": "same"
+  },
+  {
+   "text": "seesaw",
+   "start": 37.584,
+   "end": 38.05,
+   "beat": "same"
+  },
+  {
+   "text": "So",
+   "start": 39.018,
+   "end": 39.23,
+   "beat": "energy"
+  },
+  {
+   "text": "turning",
+   "start": 39.24,
+   "end": 39.526,
+   "beat": "energy"
+  },
+  {
+   "text": "it",
+   "start": 39.537,
+   "end": 39.611,
+   "beat": "energy"
+  },
+  {
+   "text": "takes",
+   "start": 39.622,
+   "end": 39.834,
+   "beat": "energy"
+  },
+  {
+   "text": "very",
+   "start": 39.844,
+   "end": 40.088,
+   "beat": "energy"
+  },
+  {
+   "text": "little",
+   "start": 40.099,
+   "end": 40.363,
+   "beat": "energy"
+  },
+  {
+   "text": "energy",
+   "start": 40.374,
+   "end": 40.713,
+   "beat": "energy"
+  },
+  {
+   "text": "Would",
+   "start": 41.674,
+   "end": 41.812,
+   "beat": "cta"
+  },
+  {
+   "text": "you",
+   "start": 41.823,
+   "end": 41.907,
+   "beat": "cta"
+  },
+  {
+   "text": "ride",
+   "start": 41.918,
+   "end": 42.151,
+   "beat": "cta"
+  },
+  {
+   "text": "it",
+   "start": 42.161,
+   "end": 42.373,
+   "beat": "cta"
+  },
+  {
+   "text": "Yes",
+   "start": 43.1,
+   "end": 43.397,
+   "beat": "cta"
+  },
+  {
+   "text": "or",
+   "start": 43.408,
+   "end": 43.503,
+   "beat": "cta"
+  },
+  {
+   "text": "no",
+   "start": 43.514,
+   "end": 43.8,
+   "beat": "cta"
+  },
+  {
+   "text": "in",
+   "start": 44.033,
+   "end": 44.107,
+   "beat": "cta"
+  },
+  {
+   "text": "the",
+   "start": 44.117,
+   "end": 44.17,
+   "beat": "cta"
+  },
+  {
+   "text": "comments",
+   "start": 44.181,
+   "end": 44.7,
+   "beat": "cta"
+  }
+ ]
+}

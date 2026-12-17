@@ -1,0 +1,960 @@
+{
+ "duration": 54.542,
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.15,
+   "end": 3.294
+  },
+  {
+   "id": "secret",
+   "start": 3.434,
+   "end": 5.474
+  },
+  {
+   "id": "city",
+   "start": 5.614,
+   "end": 11.926
+  },
+  {
+   "id": "church",
+   "start": 12.066,
+   "end": 14.514
+  },
+  {
+   "id": "stilts",
+   "start": 14.654,
+   "end": 19.766
+  },
+  {
+   "id": "student",
+   "start": 19.906,
+   "end": 25.666
+  },
+  {
+   "id": "wind",
+   "start": 25.806,
+   "end": 29.358
+  },
+  {
+   "id": "bolts",
+   "start": 29.498,
+   "end": 33.266
+  },
+  {
+   "id": "storm",
+   "start": 33.406,
+   "end": 36.526
+  },
+  {
+   "id": "night",
+   "start": 36.666,
+   "end": 42.666
+  },
+  {
+   "id": "ella",
+   "start": 42.806,
+   "end": 46.43
+  },
+  {
+   "id": "kept",
+   "start": 46.57,
+   "end": 49.666
+  },
+  {
+   "id": "cta",
+   "start": 49.806,
+   "end": 54.102
+  }
+ ],
+ "words": [
+  {
+   "text": "This",
+   "start": 0.25,
+   "end": 0.441,
+   "beat": "hook"
+  },
+  {
+   "text": "skyscraper",
+   "start": 0.451,
+   "end": 1.023,
+   "beat": "hook"
+  },
+  {
+   "text": "was",
+   "start": 1.034,
+   "end": 1.172,
+   "beat": "hook"
+  },
+  {
+   "text": "one",
+   "start": 1.182,
+   "end": 1.426,
+   "beat": "hook"
+  },
+  {
+   "text": "storm",
+   "start": 1.436,
+   "end": 1.691,
+   "beat": "hook"
+  },
+  {
+   "text": "away",
+   "start": 1.701,
+   "end": 1.913,
+   "beat": "hook"
+  },
+  {
+   "text": "from",
+   "start": 1.924,
+   "end": 2.114,
+   "beat": "hook"
+  },
+  {
+   "text": "falling",
+   "start": 2.125,
+   "end": 2.57,
+   "beat": "hook"
+  },
+  {
+   "text": "And",
+   "start": 3.534,
+   "end": 3.714,
+   "beat": "secret"
+  },
+  {
+   "text": "almost",
+   "start": 3.725,
+   "end": 4.032,
+   "beat": "secret"
+  },
+  {
+   "text": "nobody",
+   "start": 4.042,
+   "end": 4.392,
+   "beat": "secret"
+  },
+  {
+   "text": "knew",
+   "start": 4.403,
+   "end": 4.731,
+   "beat": "secret"
+  },
+  {
+   "text": "New",
+   "start": 5.714,
+   "end": 5.968,
+   "beat": "city"
+  },
+  {
+   "text": "York",
+   "start": 5.979,
+   "end": 6.297,
+   "beat": "city"
+  },
+  {
+   "text": "1977",
+   "start": 6.509,
+   "end": 7.663,
+   "beat": "city"
+  },
+  {
+   "text": "The",
+   "start": 8.386,
+   "end": 8.545,
+   "beat": "city"
+  },
+  {
+   "text": "brand",
+   "start": 8.556,
+   "end": 8.81,
+   "beat": "city"
+  },
+  {
+   "text": "new",
+   "start": 8.821,
+   "end": 8.98,
+   "beat": "city"
+  },
+  {
+   "text": "Citicorp",
+   "start": 8.99,
+   "end": 9.446,
+   "beat": "city"
+  },
+  {
+   "text": "Center",
+   "start": 9.456,
+   "end": 9.711,
+   "beat": "city"
+  },
+  {
+   "text": "rises",
+   "start": 9.721,
+   "end": 10.092,
+   "beat": "city"
+  },
+  {
+   "text": "fifty-nine",
+   "start": 10.103,
+   "end": 10.643,
+   "beat": "city"
+  },
+  {
+   "text": "storeys",
+   "start": 10.653,
+   "end": 11.183,
+   "beat": "city"
+  },
+  {
+   "text": "But",
+   "start": 12.166,
+   "end": 12.304,
+   "beat": "church"
+  },
+  {
+   "text": "a",
+   "start": 12.314,
+   "end": 12.367,
+   "beat": "church"
+  },
+  {
+   "text": "church",
+   "start": 12.378,
+   "end": 12.664,
+   "beat": "church"
+  },
+  {
+   "text": "owned",
+   "start": 12.674,
+   "end": 12.855,
+   "beat": "church"
+  },
+  {
+   "text": "the",
+   "start": 12.865,
+   "end": 12.918,
+   "beat": "church"
+  },
+  {
+   "text": "corner",
+   "start": 12.929,
+   "end": 13.246,
+   "beat": "church"
+  },
+  {
+   "text": "of",
+   "start": 13.257,
+   "end": 13.321,
+   "beat": "church"
+  },
+  {
+   "text": "the",
+   "start": 13.331,
+   "end": 13.405,
+   "beat": "church"
+  },
+  {
+   "text": "block",
+   "start": 13.416,
+   "end": 13.776,
+   "beat": "church"
+  },
+  {
+   "text": "So",
+   "start": 14.754,
+   "end": 14.934,
+   "beat": "stilts"
+  },
+  {
+   "text": "the",
+   "start": 14.945,
+   "end": 15.029,
+   "beat": "stilts"
+  },
+  {
+   "text": "tower",
+   "start": 15.04,
+   "end": 15.305,
+   "beat": "stilts"
+  },
+  {
+   "text": "stands",
+   "start": 15.315,
+   "end": 15.644,
+   "beat": "stilts"
+  },
+  {
+   "text": "on",
+   "start": 15.654,
+   "end": 15.76,
+   "beat": "stilts"
+  },
+  {
+   "text": "four",
+   "start": 15.771,
+   "end": 15.951,
+   "beat": "stilts"
+  },
+  {
+   "text": "giant",
+   "start": 15.962,
+   "end": 16.301,
+   "beat": "stilts"
+  },
+  {
+   "text": "columns",
+   "start": 16.311,
+   "end": 16.703,
+   "beat": "stilts"
+  },
+  {
+   "text": "in",
+   "start": 16.873,
+   "end": 16.947,
+   "beat": "stilts"
+  },
+  {
+   "text": "the",
+   "start": 16.957,
+   "end": 17.01,
+   "beat": "stilts"
+  },
+  {
+   "text": "middle",
+   "start": 17.021,
+   "end": 17.243,
+   "beat": "stilts"
+  },
+  {
+   "text": "of",
+   "start": 17.254,
+   "end": 17.318,
+   "beat": "stilts"
+  },
+  {
+   "text": "each",
+   "start": 17.328,
+   "end": 17.529,
+   "beat": "stilts"
+  },
+  {
+   "text": "side",
+   "start": 17.54,
+   "end": 17.847,
+   "beat": "stilts"
+  },
+  {
+   "text": "high",
+   "start": 18.038,
+   "end": 18.207,
+   "beat": "stilts"
+  },
+  {
+   "text": "above",
+   "start": 18.218,
+   "end": 18.483,
+   "beat": "stilts"
+  },
+  {
+   "text": "the",
+   "start": 18.493,
+   "end": 18.568,
+   "beat": "stilts"
+  },
+  {
+   "text": "church",
+   "start": 18.578,
+   "end": 19.023,
+   "beat": "stilts"
+  },
+  {
+   "text": "In 1978",
+   "start": 20.006,
+   "end": 21.097,
+   "beat": "student"
+  },
+  {
+   "text": "a",
+   "start": 21.277,
+   "end": 21.32,
+   "beat": "student"
+  },
+  {
+   "text": "student's",
+   "start": 21.33,
+   "end": 21.68,
+   "beat": "student"
+  },
+  {
+   "text": "question",
+   "start": 21.69,
+   "end": 22.04,
+   "beat": "student"
+  },
+  {
+   "text": "made",
+   "start": 22.05,
+   "end": 22.231,
+   "beat": "student"
+  },
+  {
+   "text": "its",
+   "start": 22.241,
+   "end": 22.336,
+   "beat": "student"
+  },
+  {
+   "text": "engineer",
+   "start": 22.347,
+   "end": 22.813,
+   "beat": "student"
+  },
+  {
+   "text": "William",
+   "start": 23.014,
+   "end": 23.3,
+   "beat": "student"
+  },
+  {
+   "text": "LeMessurier",
+   "start": 23.311,
+   "end": 24.0,
+   "beat": "student"
+  },
+  {
+   "text": "check",
+   "start": 24.116,
+   "end": 24.328,
+   "beat": "student"
+  },
+  {
+   "text": "his",
+   "start": 24.339,
+   "end": 24.455,
+   "beat": "student"
+  },
+  {
+   "text": "maths",
+   "start": 24.466,
+   "end": 24.942,
+   "beat": "student"
+  },
+  {
+   "text": "Winds",
+   "start": 25.906,
+   "end": 26.203,
+   "beat": "wind"
+  },
+  {
+   "text": "hitting",
+   "start": 26.213,
+   "end": 26.425,
+   "beat": "wind"
+  },
+  {
+   "text": "the",
+   "start": 26.436,
+   "end": 26.499,
+   "beat": "wind"
+  },
+  {
+   "text": "corners",
+   "start": 26.51,
+   "end": 26.806,
+   "beat": "wind"
+  },
+  {
+   "text": "strained",
+   "start": 26.817,
+   "end": 27.103,
+   "beat": "wind"
+  },
+  {
+   "text": "the",
+   "start": 27.114,
+   "end": 27.167,
+   "beat": "wind"
+  },
+  {
+   "text": "joints",
+   "start": 27.177,
+   "end": 27.463,
+   "beat": "wind"
+  },
+  {
+   "text": "far",
+   "start": 27.474,
+   "end": 27.633,
+   "beat": "wind"
+  },
+  {
+   "text": "more",
+   "start": 27.643,
+   "end": 27.813,
+   "beat": "wind"
+  },
+  {
+   "text": "than",
+   "start": 27.823,
+   "end": 27.929,
+   "beat": "wind"
+  },
+  {
+   "text": "he",
+   "start": 27.94,
+   "end": 28.056,
+   "beat": "wind"
+  },
+  {
+   "text": "had",
+   "start": 28.067,
+   "end": 28.215,
+   "beat": "wind"
+  },
+  {
+   "text": "planned",
+   "start": 28.226,
+   "end": 28.618,
+   "beat": "wind"
+  },
+  {
+   "text": "And",
+   "start": 29.598,
+   "end": 29.746,
+   "beat": "bolts"
+  },
+  {
+   "text": "to",
+   "start": 29.757,
+   "end": 29.842,
+   "beat": "bolts"
+  },
+  {
+   "text": "save",
+   "start": 29.852,
+   "end": 30.106,
+   "beat": "bolts"
+  },
+  {
+   "text": "money",
+   "start": 30.117,
+   "end": 30.382,
+   "beat": "bolts"
+  },
+  {
+   "text": "those",
+   "start": 30.509,
+   "end": 30.7,
+   "beat": "bolts"
+  },
+  {
+   "text": "joints",
+   "start": 30.71,
+   "end": 31.028,
+   "beat": "bolts"
+  },
+  {
+   "text": "had",
+   "start": 31.039,
+   "end": 31.145,
+   "beat": "bolts"
+  },
+  {
+   "text": "been",
+   "start": 31.155,
+   "end": 31.282,
+   "beat": "bolts"
+  },
+  {
+   "text": "bolted",
+   "start": 31.293,
+   "end": 31.674,
+   "beat": "bolts"
+  },
+  {
+   "text": "not",
+   "start": 31.854,
+   "end": 32.066,
+   "beat": "bolts"
+  },
+  {
+   "text": "welded",
+   "start": 32.077,
+   "end": 32.522,
+   "beat": "bolts"
+  },
+  {
+   "text": "A",
+   "start": 33.506,
+   "end": 33.633,
+   "beat": "storm"
+  },
+  {
+   "text": "bad",
+   "start": 33.644,
+   "end": 33.856,
+   "beat": "storm"
+  },
+  {
+   "text": "enough",
+   "start": 33.866,
+   "end": 34.078,
+   "beat": "storm"
+  },
+  {
+   "text": "storm",
+   "start": 34.089,
+   "end": 34.375,
+   "beat": "storm"
+  },
+  {
+   "text": "could",
+   "start": 34.385,
+   "end": 34.512,
+   "beat": "storm"
+  },
+  {
+   "text": "have",
+   "start": 34.523,
+   "end": 34.629,
+   "beat": "storm"
+  },
+  {
+   "text": "knocked",
+   "start": 34.639,
+   "end": 34.851,
+   "beat": "storm"
+  },
+  {
+   "text": "the",
+   "start": 34.862,
+   "end": 34.915,
+   "beat": "storm"
+  },
+  {
+   "text": "whole",
+   "start": 34.925,
+   "end": 35.169,
+   "beat": "storm"
+  },
+  {
+   "text": "tower",
+   "start": 35.18,
+   "end": 35.413,
+   "beat": "storm"
+  },
+  {
+   "text": "down",
+   "start": 35.423,
+   "end": 35.805,
+   "beat": "storm"
+  },
+  {
+   "text": "So",
+   "start": 36.766,
+   "end": 36.988,
+   "beat": "night"
+  },
+  {
+   "text": "every",
+   "start": 36.999,
+   "end": 37.2,
+   "beat": "night"
+  },
+  {
+   "text": "night",
+   "start": 37.211,
+   "end": 37.518,
+   "beat": "night"
+  },
+  {
+   "text": "welders",
+   "start": 37.613,
+   "end": 37.91,
+   "beat": "night"
+  },
+  {
+   "text": "secretly",
+   "start": 37.921,
+   "end": 38.313,
+   "beat": "night"
+  },
+  {
+   "text": "fixed",
+   "start": 38.323,
+   "end": 38.588,
+   "beat": "night"
+  },
+  {
+   "text": "thick",
+   "start": 38.599,
+   "end": 38.758,
+   "beat": "night"
+  },
+  {
+   "text": "steel",
+   "start": 38.768,
+   "end": 39.033,
+   "beat": "night"
+  },
+  {
+   "text": "plates",
+   "start": 39.044,
+   "end": 39.33,
+   "beat": "night"
+  },
+  {
+   "text": "over",
+   "start": 39.34,
+   "end": 39.488,
+   "beat": "night"
+  },
+  {
+   "text": "the",
+   "start": 39.499,
+   "end": 39.573,
+   "beat": "night"
+  },
+  {
+   "text": "joints",
+   "start": 39.584,
+   "end": 39.997,
+   "beat": "night"
+  },
+  {
+   "text": "while",
+   "start": 40.156,
+   "end": 40.315,
+   "beat": "night"
+  },
+  {
+   "text": "the",
+   "start": 40.325,
+   "end": 40.421,
+   "beat": "night"
+  },
+  {
+   "text": "offices",
+   "start": 40.431,
+   "end": 40.813,
+   "beat": "night"
+  },
+  {
+   "text": "stayed",
+   "start": 40.823,
+   "end": 41.099,
+   "beat": "night"
+  },
+  {
+   "text": "open",
+   "start": 41.109,
+   "end": 41.353,
+   "beat": "night"
+  },
+  {
+   "text": "by",
+   "start": 41.363,
+   "end": 41.554,
+   "beat": "night"
+  },
+  {
+   "text": "day",
+   "start": 41.565,
+   "end": 41.925,
+   "beat": "night"
+  },
+  {
+   "text": "Then",
+   "start": 42.906,
+   "end": 43.128,
+   "beat": "ella"
+  },
+  {
+   "text": "Hurricane",
+   "start": 43.139,
+   "end": 43.51,
+   "beat": "ella"
+  },
+  {
+   "text": "Ella",
+   "start": 43.52,
+   "end": 43.69,
+   "beat": "ella"
+  },
+  {
+   "text": "headed",
+   "start": 43.7,
+   "end": 43.955,
+   "beat": "ella"
+  },
+  {
+   "text": "for",
+   "start": 43.965,
+   "end": 44.05,
+   "beat": "ella"
+  },
+  {
+   "text": "New",
+   "start": 44.061,
+   "end": 44.251,
+   "beat": "ella"
+  },
+  {
+   "text": "York",
+   "start": 44.262,
+   "end": 44.569,
+   "beat": "ella"
+  },
+  {
+   "text": "and",
+   "start": 44.717,
+   "end": 44.802,
+   "beat": "ella"
+  },
+  {
+   "text": "turned",
+   "start": 44.813,
+   "end": 45.078,
+   "beat": "ella"
+  },
+  {
+   "text": "out",
+   "start": 45.088,
+   "end": 45.236,
+   "beat": "ella"
+  },
+  {
+   "text": "to",
+   "start": 45.247,
+   "end": 45.321,
+   "beat": "ella"
+  },
+  {
+   "text": "sea",
+   "start": 45.332,
+   "end": 45.703,
+   "beat": "ella"
+  },
+  {
+   "text": "The",
+   "start": 46.67,
+   "end": 46.787,
+   "beat": "kept"
+  },
+  {
+   "text": "repair",
+   "start": 46.797,
+   "end": 47.126,
+   "beat": "kept"
+  },
+  {
+   "text": "stayed",
+   "start": 47.136,
+   "end": 47.422,
+   "beat": "kept"
+  },
+  {
+   "text": "secret",
+   "start": 47.433,
+   "end": 47.782,
+   "beat": "kept"
+  },
+  {
+   "text": "for",
+   "start": 47.793,
+   "end": 47.878,
+   "beat": "kept"
+  },
+  {
+   "text": "nearly",
+   "start": 47.888,
+   "end": 48.164,
+   "beat": "kept"
+  },
+  {
+   "text": "twenty",
+   "start": 48.174,
+   "end": 48.45,
+   "beat": "kept"
+  },
+  {
+   "text": "years",
+   "start": 48.46,
+   "end": 48.937,
+   "beat": "kept"
+  },
+  {
+   "text": "Would",
+   "start": 49.906,
+   "end": 50.065,
+   "beat": "cta"
+  },
+  {
+   "text": "you",
+   "start": 50.075,
+   "end": 50.16,
+   "beat": "cta"
+  },
+  {
+   "text": "have",
+   "start": 50.171,
+   "end": 50.309,
+   "beat": "cta"
+  },
+  {
+   "text": "told",
+   "start": 50.319,
+   "end": 50.51,
+   "beat": "cta"
+  },
+  {
+   "text": "the",
+   "start": 50.52,
+   "end": 50.573,
+   "beat": "cta"
+  },
+  {
+   "text": "public",
+   "start": 50.584,
+   "end": 51.039,
+   "beat": "cta"
+  },
+  {
+   "text": "Yes",
+   "start": 51.763,
+   "end": 52.059,
+   "beat": "cta"
+  },
+  {
+   "text": "or",
+   "start": 52.07,
+   "end": 52.165,
+   "beat": "cta"
+  },
+  {
+   "text": "no",
+   "start": 52.176,
+   "end": 52.462,
+   "beat": "cta"
+  },
+  {
+   "text": "in",
+   "start": 52.695,
+   "end": 52.769,
+   "beat": "cta"
+  },
+  {
+   "text": "the",
+   "start": 52.78,
+   "end": 52.833,
+   "beat": "cta"
+  },
+  {
+   "text": "comments",
+   "start": 52.843,
+   "end": 53.362,
+   "beat": "cta"
+  }
+ ]
+}

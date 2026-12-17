@@ -1,0 +1,15 @@
+{ "voice": "en-GB-RyanNeural", "rate": "+18%", "gap": 0.14, "beats": [
+ { "id": "hook", "text": "This city jacked up its own buildings." },
+ { "id": "inside", "text": "With people still inside." },
+ { "id": "swamp", "text": "Chicago, the 1850s. The city sits on flat, swampy ground, barely above Lake Michigan." },
+ { "id": "mud", "text": "The streets turn into deep mud, and there is no slope for sewers." },
+ { "id": "raise", "text": "So the city decided to raise its streets by several feet." },
+ { "id": "lift", "text": "Instead of tearing the buildings down, owners lifted them." },
+ { "id": "jacks", "text": "Hundreds of jackscrews went in underneath." },
+ { "id": "turn", "text": "On a signal, the workers turned them all at once, a tiny bit at a time." },
+ { "id": "hotel", "text": "They raised big brick hotels while guests were still inside." },
+ { "id": "pullman", "text": "A young George Pullman made his name doing this work." },
+ { "id": "cars", "text": "He later became famous for railway sleeping cars." },
+ { "id": "sewers", "text": "And under the new streets, Chicago finally got its sewers." },
+ { "id": "cta", "text": "Would you stay inside while they lifted your hotel? Yes or no?" }
+]}

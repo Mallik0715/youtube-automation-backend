@@ -1,0 +1,823 @@
+{
+ "duration": 48.522,
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.15,
+   "end": 3.15
+  },
+  {
+   "id": "weight",
+   "start": 3.29,
+   "end": 5.954
+  },
+  {
+   "id": "tower",
+   "start": 6.094,
+   "end": 11.734
+  },
+  {
+   "id": "tallest",
+   "start": 11.874,
+   "end": 15.186
+  },
+  {
+   "id": "danger",
+   "start": 15.326,
+   "end": 18.398
+  },
+  {
+   "id": "ball",
+   "start": 18.538,
+   "end": 23.482
+  },
+  {
+   "id": "damper",
+   "start": 23.622,
+   "end": 25.974
+  },
+  {
+   "id": "swing",
+   "start": 26.114,
+   "end": 31.13
+  },
+  {
+   "id": "cup",
+   "start": 31.27,
+   "end": 34.174
+  },
+  {
+   "id": "soudelor",
+   "start": 34.314,
+   "end": 38.874
+  },
+  {
+   "id": "babies",
+   "start": 39.014,
+   "end": 43.958
+  },
+  {
+   "id": "cta",
+   "start": 44.098,
+   "end": 48.082
+  }
+ ],
+ "words": [
+  {
+   "text": "Inside",
+   "start": 0.25,
+   "end": 0.706,
+   "beat": "hook"
+  },
+  {
+   "text": "this",
+   "start": 0.716,
+   "end": 0.854,
+   "beat": "hook"
+  },
+  {
+   "text": "skyscraper",
+   "start": 0.864,
+   "end": 1.415,
+   "beat": "hook"
+  },
+  {
+   "text": "hangs",
+   "start": 1.426,
+   "end": 1.68,
+   "beat": "hook"
+  },
+  {
+   "text": "a",
+   "start": 1.691,
+   "end": 1.754,
+   "beat": "hook"
+  },
+  {
+   "text": "giant",
+   "start": 1.765,
+   "end": 2.104,
+   "beat": "hook"
+  },
+  {
+   "text": "ball",
+   "start": 2.114,
+   "end": 2.411,
+   "beat": "hook"
+  },
+  {
+   "text": "It",
+   "start": 3.39,
+   "end": 3.559,
+   "beat": "weight"
+  },
+  {
+   "text": "weighs",
+   "start": 3.57,
+   "end": 3.835,
+   "beat": "weight"
+  },
+  {
+   "text": "six",
+   "start": 3.845,
+   "end": 4.047,
+   "beat": "weight"
+  },
+  {
+   "text": "hundred",
+   "start": 4.057,
+   "end": 4.301,
+   "beat": "weight"
+  },
+  {
+   "text": "and",
+   "start": 4.312,
+   "end": 4.386,
+   "beat": "weight"
+  },
+  {
+   "text": "sixty",
+   "start": 4.396,
+   "end": 4.714,
+   "beat": "weight"
+  },
+  {
+   "text": "tonnes",
+   "start": 4.725,
+   "end": 5.212,
+   "beat": "weight"
+  },
+  {
+   "text": "Taipei",
+   "start": 6.194,
+   "end": 6.618,
+   "beat": "tower"
+  },
+  {
+   "text": "101",
+   "start": 6.628,
+   "end": 7.317,
+   "beat": "tower"
+  },
+  {
+   "text": "opened",
+   "start": 7.327,
+   "end": 7.571,
+   "beat": "tower"
+  },
+  {
+   "text": "in",
+   "start": 7.582,
+   "end": 7.677,
+   "beat": "tower"
+  },
+  {
+   "text": "Taiwan",
+   "start": 7.688,
+   "end": 8.048,
+   "beat": "tower"
+  },
+  {
+   "text": "in 2004",
+   "start": 8.058,
+   "end": 9.128,
+   "beat": "tower"
+  },
+  {
+   "text": "five",
+   "start": 9.446,
+   "end": 9.679,
+   "beat": "tower"
+  },
+  {
+   "text": "hundred",
+   "start": 9.69,
+   "end": 9.976,
+   "beat": "tower"
+  },
+  {
+   "text": "and",
+   "start": 10.061,
+   "end": 10.188,
+   "beat": "tower"
+  },
+  {
+   "text": "eight",
+   "start": 10.198,
+   "end": 10.347,
+   "beat": "tower"
+  },
+  {
+   "text": "metres",
+   "start": 10.357,
+   "end": 10.654,
+   "beat": "tower"
+  },
+  {
+   "text": "tall",
+   "start": 10.664,
+   "end": 11.003,
+   "beat": "tower"
+  },
+  {
+   "text": "For",
+   "start": 11.974,
+   "end": 12.143,
+   "beat": "tallest"
+  },
+  {
+   "text": "six",
+   "start": 12.154,
+   "end": 12.408,
+   "beat": "tallest"
+  },
+  {
+   "text": "years",
+   "start": 12.419,
+   "end": 12.747,
+   "beat": "tallest"
+  },
+  {
+   "text": "it",
+   "start": 12.896,
+   "end": 12.949,
+   "beat": "tallest"
+  },
+  {
+   "text": "was",
+   "start": 12.959,
+   "end": 13.076,
+   "beat": "tallest"
+  },
+  {
+   "text": "the",
+   "start": 13.086,
+   "end": 13.16,
+   "beat": "tallest"
+  },
+  {
+   "text": "tallest",
+   "start": 13.171,
+   "end": 13.531,
+   "beat": "tallest"
+  },
+  {
+   "text": "building",
+   "start": 13.542,
+   "end": 13.849,
+   "beat": "tallest"
+  },
+  {
+   "text": "in",
+   "start": 13.86,
+   "end": 13.923,
+   "beat": "tallest"
+  },
+  {
+   "text": "the",
+   "start": 13.934,
+   "end": 13.987,
+   "beat": "tallest"
+  },
+  {
+   "text": "world",
+   "start": 13.997,
+   "end": 14.463,
+   "beat": "tallest"
+  },
+  {
+   "text": "But",
+   "start": 15.426,
+   "end": 15.585,
+   "beat": "danger"
+  },
+  {
+   "text": "Taiwan",
+   "start": 15.595,
+   "end": 15.924,
+   "beat": "danger"
+  },
+  {
+   "text": "gets",
+   "start": 15.934,
+   "end": 16.167,
+   "beat": "danger"
+  },
+  {
+   "text": "typhoons",
+   "start": 16.178,
+   "end": 16.814,
+   "beat": "danger"
+  },
+  {
+   "text": "and",
+   "start": 16.898,
+   "end": 17.004,
+   "beat": "danger"
+  },
+  {
+   "text": "earthquakes",
+   "start": 17.015,
+   "end": 17.661,
+   "beat": "danger"
+  },
+  {
+   "text": "So",
+   "start": 18.638,
+   "end": 18.829,
+   "beat": "ball"
+  },
+  {
+   "text": "between",
+   "start": 18.839,
+   "end": 19.157,
+   "beat": "ball"
+  },
+  {
+   "text": "the",
+   "start": 19.168,
+   "end": 19.263,
+   "beat": "ball"
+  },
+  {
+   "text": "eighty-seventh",
+   "start": 19.274,
+   "end": 19.793,
+   "beat": "ball"
+  },
+  {
+   "text": "and",
+   "start": 19.803,
+   "end": 19.92,
+   "beat": "ball"
+  },
+  {
+   "text": "ninety-second",
+   "start": 19.93,
+   "end": 20.513,
+   "beat": "ball"
+  },
+  {
+   "text": "floors",
+   "start": 20.524,
+   "end": 20.947,
+   "beat": "ball"
+  },
+  {
+   "text": "engineers",
+   "start": 21.127,
+   "end": 21.572,
+   "beat": "ball"
+  },
+  {
+   "text": "hung",
+   "start": 21.583,
+   "end": 21.763,
+   "beat": "ball"
+  },
+  {
+   "text": "a",
+   "start": 21.774,
+   "end": 21.805,
+   "beat": "ball"
+  },
+  {
+   "text": "massive",
+   "start": 21.816,
+   "end": 22.134,
+   "beat": "ball"
+  },
+  {
+   "text": "steel",
+   "start": 22.144,
+   "end": 22.452,
+   "beat": "ball"
+  },
+  {
+   "text": "ball",
+   "start": 22.462,
+   "end": 22.738,
+   "beat": "ball"
+  },
+  {
+   "text": "It",
+   "start": 23.722,
+   "end": 23.881,
+   "beat": "damper"
+  },
+  {
+   "text": "is",
+   "start": 23.892,
+   "end": 23.976,
+   "beat": "damper"
+  },
+  {
+   "text": "called",
+   "start": 23.987,
+   "end": 24.199,
+   "beat": "damper"
+  },
+  {
+   "text": "a",
+   "start": 24.209,
+   "end": 24.252,
+   "beat": "damper"
+  },
+  {
+   "text": "tuned",
+   "start": 24.262,
+   "end": 24.527,
+   "beat": "damper"
+  },
+  {
+   "text": "mass",
+   "start": 24.538,
+   "end": 24.781,
+   "beat": "damper"
+  },
+  {
+   "text": "damper",
+   "start": 24.792,
+   "end": 25.237,
+   "beat": "damper"
+  },
+  {
+   "text": "When",
+   "start": 26.214,
+   "end": 26.436,
+   "beat": "swing"
+  },
+  {
+   "text": "the",
+   "start": 26.447,
+   "end": 26.5,
+   "beat": "swing"
+  },
+  {
+   "text": "wind",
+   "start": 26.511,
+   "end": 26.733,
+   "beat": "swing"
+  },
+  {
+   "text": "pushes",
+   "start": 26.744,
+   "end": 27.008,
+   "beat": "swing"
+  },
+  {
+   "text": "the",
+   "start": 27.019,
+   "end": 27.104,
+   "beat": "swing"
+  },
+  {
+   "text": "tower",
+   "start": 27.114,
+   "end": 27.369,
+   "beat": "swing"
+  },
+  {
+   "text": "one",
+   "start": 27.379,
+   "end": 27.612,
+   "beat": "swing"
+  },
+  {
+   "text": "way",
+   "start": 27.623,
+   "end": 27.856,
+   "beat": "swing"
+  },
+  {
+   "text": "the",
+   "start": 28.057,
+   "end": 28.142,
+   "beat": "swing"
+  },
+  {
+   "text": "ball",
+   "start": 28.153,
+   "end": 28.354,
+   "beat": "swing"
+  },
+  {
+   "text": "swings",
+   "start": 28.364,
+   "end": 28.672,
+   "beat": "swing"
+  },
+  {
+   "text": "the",
+   "start": 28.682,
+   "end": 28.767,
+   "beat": "swing"
+  },
+  {
+   "text": "other",
+   "start": 28.778,
+   "end": 28.947,
+   "beat": "swing"
+  },
+  {
+   "text": "way",
+   "start": 28.958,
+   "end": 29.233,
+   "beat": "swing"
+  },
+  {
+   "text": "and",
+   "start": 29.466,
+   "end": 29.561,
+   "beat": "swing"
+  },
+  {
+   "text": "calms",
+   "start": 29.572,
+   "end": 29.89,
+   "beat": "swing"
+  },
+  {
+   "text": "the",
+   "start": 29.9,
+   "end": 29.975,
+   "beat": "swing"
+  },
+  {
+   "text": "sway",
+   "start": 29.985,
+   "end": 30.388,
+   "beat": "swing"
+  },
+  {
+   "text": "Like",
+   "start": 31.37,
+   "end": 31.645,
+   "beat": "cup"
+  },
+  {
+   "text": "steadying",
+   "start": 31.656,
+   "end": 32.006,
+   "beat": "cup"
+  },
+  {
+   "text": "a",
+   "start": 32.016,
+   "end": 32.048,
+   "beat": "cup"
+  },
+  {
+   "text": "full",
+   "start": 32.059,
+   "end": 32.281,
+   "beat": "cup"
+  },
+  {
+   "text": "cup",
+   "start": 32.292,
+   "end": 32.504,
+   "beat": "cup"
+  },
+  {
+   "text": "on",
+   "start": 32.514,
+   "end": 32.599,
+   "beat": "cup"
+  },
+  {
+   "text": "a",
+   "start": 32.609,
+   "end": 32.662,
+   "beat": "cup"
+  },
+  {
+   "text": "bumpy",
+   "start": 32.673,
+   "end": 32.991,
+   "beat": "cup"
+  },
+  {
+   "text": "bus",
+   "start": 33.001,
+   "end": 33.436,
+   "beat": "cup"
+  },
+  {
+   "text": "In 2015",
+   "start": 34.414,
+   "end": 35.325,
+   "beat": "soudelor"
+  },
+  {
+   "text": "during",
+   "start": 35.463,
+   "end": 35.728,
+   "beat": "soudelor"
+  },
+  {
+   "text": "Typhoon",
+   "start": 35.738,
+   "end": 36.151,
+   "beat": "soudelor"
+  },
+  {
+   "text": "Soudelor",
+   "start": 36.162,
+   "end": 36.554,
+   "beat": "soudelor"
+  },
+  {
+   "text": "the",
+   "start": 36.734,
+   "end": 36.819,
+   "beat": "soudelor"
+  },
+  {
+   "text": "ball",
+   "start": 36.829,
+   "end": 37.041,
+   "beat": "soudelor"
+  },
+  {
+   "text": "swung",
+   "start": 37.052,
+   "end": 37.306,
+   "beat": "soudelor"
+  },
+  {
+   "text": "about",
+   "start": 37.317,
+   "end": 37.571,
+   "beat": "soudelor"
+  },
+  {
+   "text": "one",
+   "start": 37.581,
+   "end": 37.761,
+   "beat": "soudelor"
+  },
+  {
+   "text": "metre",
+   "start": 37.772,
+   "end": 38.132,
+   "beat": "soudelor"
+  },
+  {
+   "text": "Today",
+   "start": 39.114,
+   "end": 39.538,
+   "beat": "babies"
+  },
+  {
+   "text": "visitors",
+   "start": 39.654,
+   "end": 39.993,
+   "beat": "babies"
+  },
+  {
+   "text": "can",
+   "start": 40.004,
+   "end": 40.163,
+   "beat": "babies"
+  },
+  {
+   "text": "see",
+   "start": 40.173,
+   "end": 40.375,
+   "beat": "babies"
+  },
+  {
+   "text": "it",
+   "start": 40.385,
+   "end": 40.533,
+   "beat": "babies"
+  },
+  {
+   "text": "and",
+   "start": 40.714,
+   "end": 40.788,
+   "beat": "babies"
+  },
+  {
+   "text": "it",
+   "start": 40.798,
+   "end": 40.883,
+   "beat": "babies"
+  },
+  {
+   "text": "even",
+   "start": 40.894,
+   "end": 41.106,
+   "beat": "babies"
+  },
+  {
+   "text": "has",
+   "start": 41.116,
+   "end": 41.243,
+   "beat": "babies"
+  },
+  {
+   "text": "cartoon",
+   "start": 41.254,
+   "end": 41.699,
+   "beat": "babies"
+  },
+  {
+   "text": "mascots",
+   "start": 41.709,
+   "end": 42.154,
+   "beat": "babies"
+  },
+  {
+   "text": "the",
+   "start": 42.324,
+   "end": 42.398,
+   "beat": "babies"
+  },
+  {
+   "text": "Damper",
+   "start": 42.408,
+   "end": 42.716,
+   "beat": "babies"
+  },
+  {
+   "text": "Babies",
+   "start": 42.726,
+   "end": 43.235,
+   "beat": "babies"
+  },
+  {
+   "text": "Would",
+   "start": 44.198,
+   "end": 44.346,
+   "beat": "cta"
+  },
+  {
+   "text": "you",
+   "start": 44.357,
+   "end": 44.42,
+   "beat": "cta"
+  },
+  {
+   "text": "stand",
+   "start": 44.431,
+   "end": 44.675,
+   "beat": "cta"
+  },
+  {
+   "text": "next",
+   "start": 44.685,
+   "end": 44.887,
+   "beat": "cta"
+  },
+  {
+   "text": "to",
+   "start": 44.897,
+   "end": 44.992,
+   "beat": "cta"
+  },
+  {
+   "text": "it",
+   "start": 45.003,
+   "end": 45.088,
+   "beat": "cta"
+  },
+  {
+   "text": "in",
+   "start": 45.098,
+   "end": 45.162,
+   "beat": "cta"
+  },
+  {
+   "text": "a",
+   "start": 45.173,
+   "end": 45.226,
+   "beat": "cta"
+  },
+  {
+   "text": "typhoon",
+   "start": 45.236,
+   "end": 45.872,
+   "beat": "cta"
+  },
+  {
+   "text": "Yes",
+   "start": 46.595,
+   "end": 46.86,
+   "beat": "cta"
+  },
+  {
+   "text": "or",
+   "start": 46.87,
+   "end": 46.966,
+   "beat": "cta"
+  },
+  {
+   "text": "no",
+   "start": 46.976,
+   "end": 47.347,
+   "beat": "cta"
+  }
+ ]
+}

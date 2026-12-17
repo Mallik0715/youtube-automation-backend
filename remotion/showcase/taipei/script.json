@@ -1,0 +1,14 @@
+{ "voice": "en-GB-RyanNeural", "rate": "+18%", "gap": 0.14, "beats": [
+ { "id": "hook", "text": "Inside this skyscraper hangs a giant ball." },
+ { "id": "weight", "text": "It weighs six hundred and sixty tonnes." },
+ { "id": "tower", "text": "Taipei 101 opened in Taiwan in 2004, five hundred and eight metres tall." },
+ { "id": "tallest", "text": "For six years, it was the tallest building in the world." },
+ { "id": "danger", "text": "But Taiwan gets typhoons, and earthquakes." },
+ { "id": "ball", "text": "So between the eighty-seventh and ninety-second floors, engineers hung a massive steel ball." },
+ { "id": "damper", "text": "It is called a tuned mass damper." },
+ { "id": "swing", "text": "When the wind pushes the tower one way, the ball swings the other way, and calms the sway." },
+ { "id": "cup", "text": "Like steadying a full cup on a bumpy bus." },
+ { "id": "soudelor", "text": "In 2015, during Typhoon Soudelor, the ball swung about one metre." },
+ { "id": "babies", "text": "Today, visitors can see it, and it even has cartoon mascots: the Damper Babies." },
+ { "id": "cta", "text": "Would you stand next to it in a typhoon? Yes or no?" }
+]}

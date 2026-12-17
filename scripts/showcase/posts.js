@@ -107,6 +107,32 @@ const POSTS = {
       "#reels #lighthouse #capehatteras #engineering #history #outerbanks #facts #didyouknow",
     ].join("\n"),
   },
+  chicago: {
+    comp: "Chicago",
+    file: "storage/showcase_chicago.mp4",
+    title: "Chicago Jacked Up Its Buildings With People Still Inside #shorts",
+    description: [
+      "In the 1850s, Chicago was a swampy mud pit with no slope for sewers. So the city raised its streets, and owners lifted their buildings to match.",
+      "",
+      "1850s: flat, swampy ground, barely above Lake Michigan",
+      "The streets were raised by several feet to make room for sewers",
+      "Hundreds of jackscrews went under each building, turned all at once, a tiny bit at a time",
+      "Big brick hotels were lifted while guests were still inside",
+      "A young George Pullman made his name doing this work, before his famous railway sleeping cars",
+      "",
+      "Would you stay inside while they lifted your hotel? Yes or no 👇",
+      "",
+      "#shorts #chicago #history #engineering #georgepullman #facts",
+    ].join("\n"),
+    tags: ["chicago raising", "raising of chicago", "chicago history", "george pullman", "engineering", "history", "facts", "shorts"],
+    caption: [
+      "Chicago jacked up its own buildings... with people still inside 🏨 Hundreds of jackscrews, all turned at once, a tiny bit at a time.",
+      "",
+      "Would you stay inside? Yes or no 👇",
+      "",
+      "#reels #chicago #history #engineering #facts #didyouknow",
+    ].join("\n"),
+  },
 };
 
 // Posting order for the scheduled slots (Pisa is already on YouTube)

@@ -2,6 +2,7 @@
 //   node scripts/showcase/render.js                     -> full video  storage/showcase_pisa.mp4
 //   node scripts/showcase/render.js --stills 1.5,8,22   -> PNG stills at those seconds in storage/showcase_stills
 //   --comp=Pisa  picks the composition (default Pisa)
+//   --out=storage/new_showcase  writes <out>/<comp>.mp4 instead of storage/showcase_<comp>.mp4
 const path = require("path");
 const fs = require("fs");
 const { bundle } = require("@remotion/bundler");
@@ -36,7 +37,9 @@ const arg = (name) => {
     return;
   }
 
-  const output = path.join(ROOT, `storage/showcase_${id.toLowerCase()}.mp4`);
+  const outDir = arg("out");
+  if (outDir) fs.mkdirSync(path.join(ROOT, outDir), { recursive: true });
+  const output = outDir ? path.join(ROOT, outDir, `${id}.mp4`) : path.join(ROOT, `storage/showcase_${id.toLowerCase()}.mp4`);
   const t0 = Date.now();
   let last = -1;
   await renderMedia({

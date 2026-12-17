@@ -1,0 +1,805 @@
+{
+ "duration": 46.074,
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.15,
+   "end": 3.606
+  },
+  {
+   "id": "crack",
+   "start": 3.746,
+   "end": 5.618
+  },
+  {
+   "id": "river",
+   "start": 5.758,
+   "end": 11.47
+  },
+  {
+   "id": "heat",
+   "start": 11.61,
+   "end": 14.01
+  },
+  {
+   "id": "solid",
+   "start": 14.15,
+   "end": 19.742
+  },
+  {
+   "id": "shrink",
+   "start": 19.882,
+   "end": 22.93
+  },
+  {
+   "id": "blocks",
+   "start": 23.07,
+   "end": 27.942
+  },
+  {
+   "id": "pipes",
+   "start": 28.082,
+   "end": 32.282
+  },
+  {
+   "id": "cool",
+   "start": 32.422,
+   "end": 34.678
+  },
+  {
+   "id": "fill",
+   "start": 34.818,
+   "end": 37.506
+  },
+  {
+   "id": "done",
+   "start": 37.646,
+   "end": 41.414
+  },
+  {
+   "id": "cta",
+   "start": 41.554,
+   "end": 45.634
+  }
+ ],
+ "words": [
+  {
+   "text": "This",
+   "start": 0.25,
+   "end": 0.504,
+   "beat": "hook"
+  },
+  {
+   "text": "dam",
+   "start": 0.515,
+   "end": 0.758,
+   "beat": "hook"
+  },
+  {
+   "text": "would",
+   "start": 0.769,
+   "end": 0.854,
+   "beat": "hook"
+  },
+  {
+   "text": "have",
+   "start": 0.864,
+   "end": 0.96,
+   "beat": "hook"
+  },
+  {
+   "text": "taken",
+   "start": 0.97,
+   "end": 1.225,
+   "beat": "hook"
+  },
+  {
+   "text": "a",
+   "start": 1.235,
+   "end": 1.256,
+   "beat": "hook"
+  },
+  {
+   "text": "hundred",
+   "start": 1.267,
+   "end": 1.542,
+   "beat": "hook"
+  },
+  {
+   "text": "and",
+   "start": 1.553,
+   "end": 1.616,
+   "beat": "hook"
+  },
+  {
+   "text": "twenty-five",
+   "start": 1.627,
+   "end": 2.178,
+   "beat": "hook"
+  },
+  {
+   "text": "years",
+   "start": 2.189,
+   "end": 2.443,
+   "beat": "hook"
+  },
+  {
+   "text": "to",
+   "start": 2.453,
+   "end": 2.528,
+   "beat": "hook"
+  },
+  {
+   "text": "cool",
+   "start": 2.538,
+   "end": 2.866,
+   "beat": "hook"
+  },
+  {
+   "text": "And",
+   "start": 3.846,
+   "end": 4.005,
+   "beat": "crack"
+  },
+  {
+   "text": "it",
+   "start": 4.016,
+   "end": 4.09,
+   "beat": "crack"
+  },
+  {
+   "text": "would",
+   "start": 4.1,
+   "end": 4.206,
+   "beat": "crack"
+  },
+  {
+   "text": "have",
+   "start": 4.217,
+   "end": 4.344,
+   "beat": "crack"
+  },
+  {
+   "text": "cracked",
+   "start": 4.354,
+   "end": 4.789,
+   "beat": "crack"
+  },
+  {
+   "text": "The",
+   "start": 5.858,
+   "end": 5.985,
+   "beat": "river"
+  },
+  {
+   "text": "1930s",
+   "start": 5.996,
+   "end": 6.96,
+   "beat": "river"
+  },
+  {
+   "text": "America",
+   "start": 7.683,
+   "end": 8.16,
+   "beat": "river"
+  },
+  {
+   "text": "is",
+   "start": 8.17,
+   "end": 8.329,
+   "beat": "river"
+  },
+  {
+   "text": "building",
+   "start": 8.34,
+   "end": 8.668,
+   "beat": "river"
+  },
+  {
+   "text": "the",
+   "start": 8.679,
+   "end": 8.732,
+   "beat": "river"
+  },
+  {
+   "text": "Hoover",
+   "start": 8.742,
+   "end": 9.007,
+   "beat": "river"
+  },
+  {
+   "text": "Dam",
+   "start": 9.018,
+   "end": 9.283,
+   "beat": "river"
+  },
+  {
+   "text": "across",
+   "start": 9.452,
+   "end": 9.738,
+   "beat": "river"
+  },
+  {
+   "text": "the",
+   "start": 9.749,
+   "end": 9.823,
+   "beat": "river"
+  },
+  {
+   "text": "Colorado",
+   "start": 9.833,
+   "end": 10.374,
+   "beat": "river"
+  },
+  {
+   "text": "River",
+   "start": 10.384,
+   "end": 10.723,
+   "beat": "river"
+  },
+  {
+   "text": "But",
+   "start": 11.71,
+   "end": 11.858,
+   "beat": "heat"
+  },
+  {
+   "text": "concrete",
+   "start": 11.869,
+   "end": 12.24,
+   "beat": "heat"
+  },
+  {
+   "text": "gets",
+   "start": 12.25,
+   "end": 12.43,
+   "beat": "heat"
+  },
+  {
+   "text": "hot",
+   "start": 12.441,
+   "end": 12.653,
+   "beat": "heat"
+  },
+  {
+   "text": "as",
+   "start": 12.663,
+   "end": 12.727,
+   "beat": "heat"
+  },
+  {
+   "text": "it",
+   "start": 12.738,
+   "end": 12.854,
+   "beat": "heat"
+  },
+  {
+   "text": "sets",
+   "start": 12.865,
+   "end": 13.288,
+   "beat": "heat"
+  },
+  {
+   "text": "Poured",
+   "start": 14.25,
+   "end": 14.525,
+   "beat": "solid"
+  },
+  {
+   "text": "as",
+   "start": 14.536,
+   "end": 14.621,
+   "beat": "solid"
+  },
+  {
+   "text": "one",
+   "start": 14.631,
+   "end": 14.896,
+   "beat": "solid"
+  },
+  {
+   "text": "giant",
+   "start": 14.907,
+   "end": 15.214,
+   "beat": "solid"
+  },
+  {
+   "text": "block",
+   "start": 15.225,
+   "end": 15.5,
+   "beat": "solid"
+  },
+  {
+   "text": "engineers",
+   "start": 15.669,
+   "end": 16.114,
+   "beat": "solid"
+  },
+  {
+   "text": "worked",
+   "start": 16.125,
+   "end": 16.411,
+   "beat": "solid"
+  },
+  {
+   "text": "out",
+   "start": 16.422,
+   "end": 16.644,
+   "beat": "solid"
+  },
+  {
+   "text": "it",
+   "start": 16.739,
+   "end": 16.803,
+   "beat": "solid"
+  },
+  {
+   "text": "would",
+   "start": 16.814,
+   "end": 16.93,
+   "beat": "solid"
+  },
+  {
+   "text": "take",
+   "start": 16.941,
+   "end": 17.11,
+   "beat": "solid"
+  },
+  {
+   "text": "about",
+   "start": 17.121,
+   "end": 17.364,
+   "beat": "solid"
+  },
+  {
+   "text": "a",
+   "start": 17.375,
+   "end": 17.407,
+   "beat": "solid"
+  },
+  {
+   "text": "hundred",
+   "start": 17.417,
+   "end": 17.693,
+   "beat": "solid"
+  },
+  {
+   "text": "and",
+   "start": 17.703,
+   "end": 17.756,
+   "beat": "solid"
+  },
+  {
+   "text": "twenty-five",
+   "start": 17.767,
+   "end": 18.307,
+   "beat": "solid"
+  },
+  {
+   "text": "years",
+   "start": 18.318,
+   "end": 18.572,
+   "beat": "solid"
+  },
+  {
+   "text": "to",
+   "start": 18.583,
+   "end": 18.657,
+   "beat": "solid"
+  },
+  {
+   "text": "cool",
+   "start": 18.667,
+   "end": 19.017,
+   "beat": "solid"
+  },
+  {
+   "text": "And",
+   "start": 19.982,
+   "end": 20.151,
+   "beat": "shrink"
+  },
+  {
+   "text": "as",
+   "start": 20.162,
+   "end": 20.236,
+   "beat": "shrink"
+  },
+  {
+   "text": "it",
+   "start": 20.247,
+   "end": 20.342,
+   "beat": "shrink"
+  },
+  {
+   "text": "cooled",
+   "start": 20.353,
+   "end": 20.586,
+   "beat": "shrink"
+  },
+  {
+   "text": "and",
+   "start": 20.596,
+   "end": 20.681,
+   "beat": "shrink"
+  },
+  {
+   "text": "shrank",
+   "start": 20.692,
+   "end": 21.01,
+   "beat": "shrink"
+  },
+  {
+   "text": "it",
+   "start": 21.243,
+   "end": 21.317,
+   "beat": "shrink"
+  },
+  {
+   "text": "would",
+   "start": 21.327,
+   "end": 21.454,
+   "beat": "shrink"
+  },
+  {
+   "text": "crack",
+   "start": 21.465,
+   "end": 21.698,
+   "beat": "shrink"
+  },
+  {
+   "text": "apart",
+   "start": 21.709,
+   "end": 22.196,
+   "beat": "shrink"
+  },
+  {
+   "text": "So",
+   "start": 23.17,
+   "end": 23.339,
+   "beat": "blocks"
+  },
+  {
+   "text": "they",
+   "start": 23.35,
+   "end": 23.488,
+   "beat": "blocks"
+  },
+  {
+   "text": "poured",
+   "start": 23.498,
+   "end": 23.742,
+   "beat": "blocks"
+  },
+  {
+   "text": "it",
+   "start": 23.753,
+   "end": 23.837,
+   "beat": "blocks"
+  },
+  {
+   "text": "in",
+   "start": 23.848,
+   "end": 23.943,
+   "beat": "blocks"
+  },
+  {
+   "text": "separate",
+   "start": 23.954,
+   "end": 24.303,
+   "beat": "blocks"
+  },
+  {
+   "text": "blocks",
+   "start": 24.314,
+   "end": 24.706,
+   "beat": "blocks"
+  },
+  {
+   "text": "like",
+   "start": 24.844,
+   "end": 25.056,
+   "beat": "blocks"
+  },
+  {
+   "text": "giant",
+   "start": 25.066,
+   "end": 25.395,
+   "beat": "blocks"
+  },
+  {
+   "text": "building",
+   "start": 25.405,
+   "end": 25.755,
+   "beat": "blocks"
+  },
+  {
+   "text": "bricks",
+   "start": 25.765,
+   "end": 26.125,
+   "beat": "blocks"
+  },
+  {
+   "text": "column",
+   "start": 26.295,
+   "end": 26.634,
+   "beat": "blocks"
+  },
+  {
+   "text": "by",
+   "start": 26.645,
+   "end": 26.782,
+   "beat": "blocks"
+  },
+  {
+   "text": "column",
+   "start": 26.793,
+   "end": 27.217,
+   "beat": "blocks"
+  },
+  {
+   "text": "Inside",
+   "start": 28.182,
+   "end": 28.775,
+   "beat": "pipes"
+  },
+  {
+   "text": "they",
+   "start": 28.902,
+   "end": 28.998,
+   "beat": "pipes"
+  },
+  {
+   "text": "laid",
+   "start": 29.008,
+   "end": 29.252,
+   "beat": "pipes"
+  },
+  {
+   "text": "steel",
+   "start": 29.262,
+   "end": 29.559,
+   "beat": "pipes"
+  },
+  {
+   "text": "pipes",
+   "start": 29.57,
+   "end": 29.983,
+   "beat": "pipes"
+  },
+  {
+   "text": "and",
+   "start": 30.121,
+   "end": 30.205,
+   "beat": "pipes"
+  },
+  {
+   "text": "pumped",
+   "start": 30.216,
+   "end": 30.481,
+   "beat": "pipes"
+  },
+  {
+   "text": "cold",
+   "start": 30.491,
+   "end": 30.746,
+   "beat": "pipes"
+  },
+  {
+   "text": "water",
+   "start": 30.756,
+   "end": 31.063,
+   "beat": "pipes"
+  },
+  {
+   "text": "through",
+   "start": 31.074,
+   "end": 31.286,
+   "beat": "pipes"
+  },
+  {
+   "text": "them",
+   "start": 31.296,
+   "end": 31.54,
+   "beat": "pipes"
+  },
+  {
+   "text": "The",
+   "start": 32.522,
+   "end": 32.639,
+   "beat": "cool"
+  },
+  {
+   "text": "water",
+   "start": 32.649,
+   "end": 32.967,
+   "beat": "cool"
+  },
+  {
+   "text": "carried",
+   "start": 32.977,
+   "end": 33.242,
+   "beat": "cool"
+  },
+  {
+   "text": "the",
+   "start": 33.253,
+   "end": 33.306,
+   "beat": "cool"
+  },
+  {
+   "text": "heat",
+   "start": 33.316,
+   "end": 33.55,
+   "beat": "cool"
+  },
+  {
+   "text": "away",
+   "start": 33.56,
+   "end": 33.952,
+   "beat": "cool"
+  },
+  {
+   "text": "Then",
+   "start": 34.918,
+   "end": 35.109,
+   "beat": "fill"
+  },
+  {
+   "text": "the",
+   "start": 35.119,
+   "end": 35.193,
+   "beat": "fill"
+  },
+  {
+   "text": "pipes",
+   "start": 35.204,
+   "end": 35.49,
+   "beat": "fill"
+  },
+  {
+   "text": "were",
+   "start": 35.501,
+   "end": 35.585,
+   "beat": "fill"
+  },
+  {
+   "text": "filled",
+   "start": 35.596,
+   "end": 35.893,
+   "beat": "fill"
+  },
+  {
+   "text": "with",
+   "start": 35.903,
+   "end": 36.02,
+   "beat": "fill"
+  },
+  {
+   "text": "concrete",
+   "start": 36.03,
+   "end": 36.443,
+   "beat": "fill"
+  },
+  {
+   "text": "too",
+   "start": 36.454,
+   "end": 36.772,
+   "beat": "fill"
+  },
+  {
+   "text": "The",
+   "start": 37.746,
+   "end": 37.894,
+   "beat": "done"
+  },
+  {
+   "text": "dam",
+   "start": 37.905,
+   "end": 38.159,
+   "beat": "done"
+  },
+  {
+   "text": "was",
+   "start": 38.17,
+   "end": 38.276,
+   "beat": "done"
+  },
+  {
+   "text": "finished",
+   "start": 38.286,
+   "end": 38.562,
+   "beat": "done"
+  },
+  {
+   "text": "in 1936",
+   "start": 38.572,
+   "end": 39.727,
+   "beat": "done"
+  },
+  {
+   "text": "ahead",
+   "start": 39.875,
+   "end": 40.087,
+   "beat": "done"
+  },
+  {
+   "text": "of",
+   "start": 40.098,
+   "end": 40.172,
+   "beat": "done"
+  },
+  {
+   "text": "schedule",
+   "start": 40.182,
+   "end": 40.68,
+   "beat": "done"
+  },
+  {
+   "text": "Would",
+   "start": 41.654,
+   "end": 41.802,
+   "beat": "cta"
+  },
+  {
+   "text": "you",
+   "start": 41.813,
+   "end": 41.898,
+   "beat": "cta"
+  },
+  {
+   "text": "have",
+   "start": 41.908,
+   "end": 42.035,
+   "beat": "cta"
+  },
+  {
+   "text": "trusted",
+   "start": 42.046,
+   "end": 42.364,
+   "beat": "cta"
+  },
+  {
+   "text": "it",
+   "start": 42.374,
+   "end": 42.565,
+   "beat": "cta"
+  },
+  {
+   "text": "Yes",
+   "start": 43.288,
+   "end": 43.585,
+   "beat": "cta"
+  },
+  {
+   "text": "or",
+   "start": 43.596,
+   "end": 43.691,
+   "beat": "cta"
+  },
+  {
+   "text": "no",
+   "start": 43.701,
+   "end": 43.987,
+   "beat": "cta"
+  },
+  {
+   "text": "in",
+   "start": 44.221,
+   "end": 44.295,
+   "beat": "cta"
+  },
+  {
+   "text": "the",
+   "start": 44.305,
+   "end": 44.358,
+   "beat": "cta"
+  },
+  {
+   "text": "comments",
+   "start": 44.369,
+   "end": 44.888,
+   "beat": "cta"
+  }
+ ]
+}

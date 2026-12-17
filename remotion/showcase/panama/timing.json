@@ -1,0 +1,775 @@
+{
+ "duration": 46.242,
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.15,
+   "end": 3.006
+  },
+  {
+   "id": "cross",
+   "start": 3.146,
+   "end": 5.21
+  },
+  {
+   "id": "oceans",
+   "start": 5.35,
+   "end": 8.494
+  },
+  {
+   "id": "french",
+   "start": 8.634,
+   "end": 11.442
+  },
+  {
+   "id": "gaveup",
+   "start": 11.582,
+   "end": 15.446
+  },
+  {
+   "id": "usa",
+   "start": 15.586,
+   "end": 20.722
+  },
+  {
+   "id": "opened",
+   "start": 20.862,
+   "end": 23.574
+  },
+  {
+   "id": "locks",
+   "start": 23.714,
+   "end": 29.738
+  },
+  {
+   "id": "lake",
+   "start": 29.878,
+   "end": 33.982
+  },
+  {
+   "id": "down",
+   "start": 34.122,
+   "end": 37.146
+  },
+  {
+   "id": "saves",
+   "start": 37.286,
+   "end": 41.966
+  },
+  {
+   "id": "cta",
+   "start": 42.106,
+   "end": 45.802
+  }
+ ],
+ "words": [
+  {
+   "text": "Ships",
+   "start": 0.25,
+   "end": 0.578,
+   "beat": "hook"
+  },
+  {
+   "text": "here",
+   "start": 0.589,
+   "end": 0.748,
+   "beat": "hook"
+  },
+  {
+   "text": "climb",
+   "start": 0.758,
+   "end": 1.055,
+   "beat": "hook"
+  },
+  {
+   "text": "a",
+   "start": 1.066,
+   "end": 1.108,
+   "beat": "hook"
+  },
+  {
+   "text": "staircase",
+   "start": 1.119,
+   "end": 1.553,
+   "beat": "hook"
+  },
+  {
+   "text": "made",
+   "start": 1.564,
+   "end": 1.765,
+   "beat": "hook"
+  },
+  {
+   "text": "of",
+   "start": 1.775,
+   "end": 1.839,
+   "beat": "hook"
+  },
+  {
+   "text": "water",
+   "start": 1.85,
+   "end": 2.284,
+   "beat": "hook"
+  },
+  {
+   "text": "To",
+   "start": 3.246,
+   "end": 3.373,
+   "beat": "cross"
+  },
+  {
+   "text": "cross",
+   "start": 3.384,
+   "end": 3.627,
+   "beat": "cross"
+  },
+  {
+   "text": "a",
+   "start": 3.638,
+   "end": 3.68,
+   "beat": "cross"
+  },
+  {
+   "text": "whole",
+   "start": 3.691,
+   "end": 3.945,
+   "beat": "cross"
+  },
+  {
+   "text": "continent",
+   "start": 3.956,
+   "end": 4.475,
+   "beat": "cross"
+  },
+  {
+   "text": "The",
+   "start": 5.45,
+   "end": 5.588,
+   "beat": "oceans"
+  },
+  {
+   "text": "Panama",
+   "start": 5.598,
+   "end": 5.937,
+   "beat": "oceans"
+  },
+  {
+   "text": "Canal",
+   "start": 5.948,
+   "end": 6.319,
+   "beat": "oceans"
+  },
+  {
+   "text": "links",
+   "start": 6.329,
+   "end": 6.541,
+   "beat": "oceans"
+  },
+  {
+   "text": "the",
+   "start": 6.552,
+   "end": 6.636,
+   "beat": "oceans"
+  },
+  {
+   "text": "Atlantic",
+   "start": 6.647,
+   "end": 7.081,
+   "beat": "oceans"
+  },
+  {
+   "text": "and",
+   "start": 7.092,
+   "end": 7.155,
+   "beat": "oceans"
+  },
+  {
+   "text": "the",
+   "start": 7.166,
+   "end": 7.23,
+   "beat": "oceans"
+  },
+  {
+   "text": "Pacific",
+   "start": 7.24,
+   "end": 7.759,
+   "beat": "oceans"
+  },
+  {
+   "text": "France",
+   "start": 8.734,
+   "end": 9.105,
+   "beat": "french"
+  },
+  {
+   "text": "started",
+   "start": 9.115,
+   "end": 9.454,
+   "beat": "french"
+  },
+  {
+   "text": "digging",
+   "start": 9.465,
+   "end": 9.698,
+   "beat": "french"
+  },
+  {
+   "text": "in 1881",
+   "start": 9.709,
+   "end": 10.704,
+   "beat": "french"
+  },
+  {
+   "text": "Disease",
+   "start": 11.682,
+   "end": 12.085,
+   "beat": "gaveup"
+  },
+  {
+   "text": "and",
+   "start": 12.095,
+   "end": 12.19,
+   "beat": "gaveup"
+  },
+  {
+   "text": "landslides",
+   "start": 12.201,
+   "end": 12.731,
+   "beat": "gaveup"
+  },
+  {
+   "text": "killed",
+   "start": 12.741,
+   "end": 12.985,
+   "beat": "gaveup"
+  },
+  {
+   "text": "thousands",
+   "start": 12.996,
+   "end": 13.387,
+   "beat": "gaveup"
+  },
+  {
+   "text": "of",
+   "start": 13.398,
+   "end": 13.472,
+   "beat": "gaveup"
+  },
+  {
+   "text": "workers",
+   "start": 13.483,
+   "end": 13.917,
+   "beat": "gaveup"
+  },
+  {
+   "text": "and",
+   "start": 14.044,
+   "end": 14.129,
+   "beat": "gaveup"
+  },
+  {
+   "text": "they",
+   "start": 14.14,
+   "end": 14.235,
+   "beat": "gaveup"
+  },
+  {
+   "text": "gave",
+   "start": 14.246,
+   "end": 14.468,
+   "beat": "gaveup"
+  },
+  {
+   "text": "up",
+   "start": 14.479,
+   "end": 14.712,
+   "beat": "gaveup"
+  },
+  {
+   "text": "The",
+   "start": 15.686,
+   "end": 15.792,
+   "beat": "usa"
+  },
+  {
+   "text": "United",
+   "start": 15.803,
+   "end": 16.194,
+   "beat": "usa"
+  },
+  {
+   "text": "States",
+   "start": 16.205,
+   "end": 16.491,
+   "beat": "usa"
+  },
+  {
+   "text": "took",
+   "start": 16.502,
+   "end": 16.682,
+   "beat": "usa"
+  },
+  {
+   "text": "over",
+   "start": 16.692,
+   "end": 16.968,
+   "beat": "usa"
+  },
+  {
+   "text": "and",
+   "start": 17.158,
+   "end": 17.264,
+   "beat": "usa"
+  },
+  {
+   "text": "first",
+   "start": 17.275,
+   "end": 17.593,
+   "beat": "usa"
+  },
+  {
+   "text": "fought",
+   "start": 17.603,
+   "end": 17.794,
+   "beat": "usa"
+  },
+  {
+   "text": "the",
+   "start": 17.805,
+   "end": 17.858,
+   "beat": "usa"
+  },
+  {
+   "text": "mosquitoes",
+   "start": 17.868,
+   "end": 18.366,
+   "beat": "usa"
+  },
+  {
+   "text": "spreading",
+   "start": 18.377,
+   "end": 18.694,
+   "beat": "usa"
+  },
+  {
+   "text": "yellow",
+   "start": 18.705,
+   "end": 18.959,
+   "beat": "usa"
+  },
+  {
+   "text": "fever",
+   "start": 18.97,
+   "end": 19.33,
+   "beat": "usa"
+  },
+  {
+   "text": "and",
+   "start": 19.341,
+   "end": 19.447,
+   "beat": "usa"
+  },
+  {
+   "text": "malaria",
+   "start": 19.457,
+   "end": 19.987,
+   "beat": "usa"
+  },
+  {
+   "text": "The",
+   "start": 20.962,
+   "end": 21.089,
+   "beat": "opened"
+  },
+  {
+   "text": "canal",
+   "start": 21.1,
+   "end": 21.47,
+   "beat": "opened"
+  },
+  {
+   "text": "opened",
+   "start": 21.481,
+   "end": 21.735,
+   "beat": "opened"
+  },
+  {
+   "text": "in 1914",
+   "start": 21.746,
+   "end": 22.837,
+   "beat": "opened"
+  },
+  {
+   "text": "Ships",
+   "start": 23.814,
+   "end": 24.164,
+   "beat": "locks"
+  },
+  {
+   "text": "sail",
+   "start": 24.174,
+   "end": 24.45,
+   "beat": "locks"
+  },
+  {
+   "text": "into",
+   "start": 24.46,
+   "end": 24.683,
+   "beat": "locks"
+  },
+  {
+   "text": "giant",
+   "start": 24.693,
+   "end": 25.032,
+   "beat": "locks"
+  },
+  {
+   "text": "locks",
+   "start": 25.043,
+   "end": 25.445,
+   "beat": "locks"
+  },
+  {
+   "text": "The",
+   "start": 26.169,
+   "end": 26.296,
+   "beat": "locks"
+  },
+  {
+   "text": "gates",
+   "start": 26.306,
+   "end": 26.561,
+   "beat": "locks"
+  },
+  {
+   "text": "close",
+   "start": 26.571,
+   "end": 26.963,
+   "beat": "locks"
+  },
+  {
+   "text": "water",
+   "start": 27.09,
+   "end": 27.366,
+   "beat": "locks"
+  },
+  {
+   "text": "flows",
+   "start": 27.376,
+   "end": 27.673,
+   "beat": "locks"
+  },
+  {
+   "text": "in",
+   "start": 27.684,
+   "end": 27.864,
+   "beat": "locks"
+  },
+  {
+   "text": "and",
+   "start": 28.075,
+   "end": 28.171,
+   "beat": "locks"
+  },
+  {
+   "text": "the",
+   "start": 28.181,
+   "end": 28.245,
+   "beat": "locks"
+  },
+  {
+   "text": "ship",
+   "start": 28.256,
+   "end": 28.478,
+   "beat": "locks"
+  },
+  {
+   "text": "rises",
+   "start": 28.489,
+   "end": 29.008,
+   "beat": "locks"
+  },
+  {
+   "text": "Step",
+   "start": 29.978,
+   "end": 30.317,
+   "beat": "lake"
+  },
+  {
+   "text": "by",
+   "start": 30.328,
+   "end": 30.476,
+   "beat": "lake"
+  },
+  {
+   "text": "step",
+   "start": 30.486,
+   "end": 30.825,
+   "beat": "lake"
+  },
+  {
+   "text": "they",
+   "start": 30.942,
+   "end": 31.037,
+   "beat": "lake"
+  },
+  {
+   "text": "climb",
+   "start": 31.048,
+   "end": 31.334,
+   "beat": "lake"
+  },
+  {
+   "text": "to",
+   "start": 31.345,
+   "end": 31.461,
+   "beat": "lake"
+  },
+  {
+   "text": "a",
+   "start": 31.472,
+   "end": 31.514,
+   "beat": "lake"
+  },
+  {
+   "text": "lake",
+   "start": 31.525,
+   "end": 31.715,
+   "beat": "lake"
+  },
+  {
+   "text": "twenty-six",
+   "start": 31.726,
+   "end": 32.245,
+   "beat": "lake"
+  },
+  {
+   "text": "metres",
+   "start": 32.256,
+   "end": 32.542,
+   "beat": "lake"
+  },
+  {
+   "text": "above",
+   "start": 32.552,
+   "end": 32.817,
+   "beat": "lake"
+  },
+  {
+   "text": "the",
+   "start": 32.828,
+   "end": 32.902,
+   "beat": "lake"
+  },
+  {
+   "text": "sea",
+   "start": 32.912,
+   "end": 33.262,
+   "beat": "lake"
+  },
+  {
+   "text": "Then",
+   "start": 34.222,
+   "end": 34.444,
+   "beat": "down"
+  },
+  {
+   "text": "they",
+   "start": 34.455,
+   "end": 34.55,
+   "beat": "down"
+  },
+  {
+   "text": "are",
+   "start": 34.561,
+   "end": 34.614,
+   "beat": "down"
+  },
+  {
+   "text": "lowered",
+   "start": 34.625,
+   "end": 34.942,
+   "beat": "down"
+  },
+  {
+   "text": "back",
+   "start": 34.953,
+   "end": 35.154,
+   "beat": "down"
+  },
+  {
+   "text": "down",
+   "start": 35.165,
+   "end": 35.472,
+   "beat": "down"
+  },
+  {
+   "text": "on",
+   "start": 35.599,
+   "end": 35.694,
+   "beat": "down"
+  },
+  {
+   "text": "the",
+   "start": 35.705,
+   "end": 35.779,
+   "beat": "down"
+  },
+  {
+   "text": "other",
+   "start": 35.79,
+   "end": 35.949,
+   "beat": "down"
+  },
+  {
+   "text": "side",
+   "start": 35.959,
+   "end": 36.404,
+   "beat": "down"
+  },
+  {
+   "text": "It",
+   "start": 37.386,
+   "end": 37.566,
+   "beat": "saves"
+  },
+  {
+   "text": "saves",
+   "start": 37.577,
+   "end": 37.863,
+   "beat": "saves"
+  },
+  {
+   "text": "ships",
+   "start": 37.873,
+   "end": 38.106,
+   "beat": "saves"
+  },
+  {
+   "text": "a",
+   "start": 38.117,
+   "end": 38.18,
+   "beat": "saves"
+  },
+  {
+   "text": "trip",
+   "start": 38.191,
+   "end": 38.382,
+   "beat": "saves"
+  },
+  {
+   "text": "of",
+   "start": 38.392,
+   "end": 38.456,
+   "beat": "saves"
+  },
+  {
+   "text": "about",
+   "start": 38.467,
+   "end": 38.7,
+   "beat": "saves"
+  },
+  {
+   "text": "thirteen",
+   "start": 38.71,
+   "end": 39.155,
+   "beat": "saves"
+  },
+  {
+   "text": "thousand",
+   "start": 39.166,
+   "end": 39.536,
+   "beat": "saves"
+  },
+  {
+   "text": "kilometres",
+   "start": 39.547,
+   "end": 40.045,
+   "beat": "saves"
+  },
+  {
+   "text": "around",
+   "start": 40.204,
+   "end": 40.511,
+   "beat": "saves"
+  },
+  {
+   "text": "South",
+   "start": 40.522,
+   "end": 40.765,
+   "beat": "saves"
+  },
+  {
+   "text": "America",
+   "start": 40.776,
+   "end": 41.242,
+   "beat": "saves"
+  },
+  {
+   "text": "Would",
+   "start": 42.206,
+   "end": 42.365,
+   "beat": "cta"
+  },
+  {
+   "text": "you",
+   "start": 42.376,
+   "end": 42.439,
+   "beat": "cta"
+  },
+  {
+   "text": "ride",
+   "start": 42.45,
+   "end": 42.651,
+   "beat": "cta"
+  },
+  {
+   "text": "a",
+   "start": 42.662,
+   "end": 42.693,
+   "beat": "cta"
+  },
+  {
+   "text": "ship",
+   "start": 42.704,
+   "end": 42.926,
+   "beat": "cta"
+  },
+  {
+   "text": "up",
+   "start": 42.937,
+   "end": 43.053,
+   "beat": "cta"
+  },
+  {
+   "text": "the",
+   "start": 43.064,
+   "end": 43.117,
+   "beat": "cta"
+  },
+  {
+   "text": "steps",
+   "start": 43.128,
+   "end": 43.594,
+   "beat": "cta"
+  },
+  {
+   "text": "Yes",
+   "start": 44.317,
+   "end": 44.582,
+   "beat": "cta"
+  },
+  {
+   "text": "or",
+   "start": 44.592,
+   "end": 44.688,
+   "beat": "cta"
+  },
+  {
+   "text": "no",
+   "start": 44.698,
+   "end": 45.069,
+   "beat": "cta"
+  }
+ ]
+}

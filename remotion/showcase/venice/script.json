@@ -1,0 +1,15 @@
+{ "voice": "en-GB-RyanNeural", "rate": "+18%", "gap": 0.14, "beats": [
+ { "id": "hook", "text": "This whole city stands on wooden poles." },
+ { "id": "millions", "text": "Millions of them." },
+ { "id": "lagoon", "text": "Venice is built on islands, in a muddy lagoon." },
+ { "id": "poles", "text": "Hundreds of years ago, builders hammered wooden poles deep into the mud." },
+ { "id": "stone", "text": "Then they laid wood and stone on top, and built their palaces on that." },
+ { "id": "rot", "text": "Underwater, with no oxygen, the wood does not rot." },
+ { "id": "hard", "text": "Over the centuries, it has hardened, almost like stone." },
+ { "id": "sinks", "text": "But the city slowly sinks, while the sea rises." },
+ { "id": "flood", "text": "High tides flood St Mark's Square again and again." },
+ { "id": "mose", "text": "So in 2020, giant barriers called MOSE rose from the seabed for the first time." },
+ { "id": "gates", "text": "Seventy-eight yellow gates fill with air, swing up, and hold back the sea." },
+ { "id": "still", "text": "And the old poles keep holding the city up." },
+ { "id": "cta", "text": "Would you live in a city on poles? Yes or no?" }
+]}

@@ -20,7 +20,10 @@ export function makeTiming(TIMING, tail = 0.7) {
   const BEAT = Object.fromEntries(TIMING.beats.map((b) => [b.id, b]));
   const WORDS = TIMING.words;
   const W = (id, word, n = 0) => {
-    const hits = WORDS.filter((w) => w.beat === id && w.text.toLowerCase().replace(/[^a-z0-9-]/g, "") === word.toLowerCase());
+    const c = (s) => s.toLowerCase().replace(/[^a-z0-9-]/g, "");
+    let hits = WORDS.filter((w) => w.beat === id && c(w.text) === c(word));
+    // edge-tts sometimes reports "In 1978" or "2-inch" as one boundary: match a part of it
+    if (!hits[n]) hits = WORDS.filter((w) => w.beat === id && w.text.split(/\s+/).some((p) => c(p) === c(word)));
     if (!hits[n]) throw new Error(`word ${word} not in beat ${id}`);
     return hits[n].start;
   };
